@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="CC 协议与署名怎么写的流程示意：许可指南 · CC 协议">
+<rect width="1280" height="720" fill="#FFF9EF"/>
+<rect x="28" y="24" width="1224" height="672" rx="28" fill="#FFFDF8" stroke="#1E2430" stroke-width="4"/>
+<text x="46" y="86" font-size="36" font-weight="900" fill="#1E2430">CC 协议与署名怎么写</text>
+<text x="46" y="132" font-size="20" fill="#566070">CC 协议与署名怎么写的流程示意：许可指南 · CC 协议</text>
+<g>
+<rect x="46" y="190" width="283.5" height="380" rx="22" fill="#FFE8D6" stroke="#1E2430" stroke-width="4"/>
+<circle cx="92" cy="236" r="24" fill="#FFE8D6" stroke="#1E2430" stroke-width="4"/>
+<text x="92" y="244" text-anchor="middle" font-size="24" font-weight="800" fill="#1E2430">1</text>
+<text x="72" y="302" font-size="25" font-weight="800" fill="#1E2430">认出协议版本</text>
+<text x="72" y="392" font-size="19" fill="#394150">确认是 CC0、CC </text><text x="72" y="422" font-size="19" fill="#394150">BY、BY-SA 还是</text><text x="72" y="452" font-size="19" fill="#394150"> BY-NC，版本号也</text>
+<rect x="72" y="520" width="231.5" height="8" rx="4" fill="#E86A3C"/>
+</g><path d="M331.5 380 L343.5 380" stroke="#1E2430" stroke-width="4" stroke-linecap="round"/><path d="M335.5 370 L345.5 380 L335.5 390" fill="none" stroke="#1E2430" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><g>
+<rect x="347.5" y="190" width="283.5" height="380" rx="22" fill="#E4F7EE" stroke="#1E2430" stroke-width="4"/>
+<circle cx="393.5" cy="236" r="24" fill="#E4F7EE" stroke="#1E2430" stroke-width="4"/>
+<text x="393.5" y="244" text-anchor="middle" font-size="24" font-weight="800" fill="#1E2430">2</text>
+<text x="373.5" y="302" font-size="25" font-weight="800" fill="#1E2430">写成 TASL</text>
+<text x="373.5" y="392" font-size="19" fill="#394150">Title、Autho</text><text x="373.5" y="422" font-size="19" fill="#394150">r、Source、Li</text><text x="373.5" y="452" font-size="19" fill="#394150">cense 四要素写全</text>
+<rect x="373.5" y="520" width="231.5" height="8" rx="4" fill="#1F9D78"/>
+</g><path d="M633 380 L645 380" stroke="#1E2430" stroke-width="4" stroke-linecap="round"/><path d="M637 370 L647 380 L637 390" fill="none" stroke="#1E2430" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><g>
+<rect x="649" y="190" width="283.5" height="380" rx="22" fill="#E8ECFF" stroke="#1E2430" stroke-width="4"/>
+<circle cx="695" cy="236" r="24" fill="#E8ECFF" stroke="#1E2430" stroke-width="4"/>
+<text x="695" y="244" text-anchor="middle" font-size="24" font-weight="800" fill="#1E2430">3</text>
+<text x="675" y="302" font-size="25" font-weight="800" fill="#1E2430">标改动</text>
+<text x="675" y="392" font-size="19" fill="#394150">写明裁剪、调色、混音或</text><text x="675" y="422" font-size="19" fill="#394150">改编。</text>
+<rect x="675" y="520" width="231.5" height="8" rx="4" fill="#4F62D9"/>
+</g><path d="M934.5 380 L946.5 380" stroke="#1E2430" stroke-width="4" stroke-linecap="round"/><path d="M938.5 370 L948.5 380 L938.5 390" fill="none" stroke="#1E2430" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><g>
+<rect x="950.5" y="190" width="283.5" height="380" rx="22" fill="#FFF4C7" stroke="#1E2430" stroke-width="4"/>
+<circle cx="996.5" cy="236" r="24" fill="#FFF4C7" stroke="#1E2430" stroke-width="4"/>
+<text x="996.5" y="244" text-anchor="middle" font-size="24" font-weight="800" fill="#1E2430">4</text>
+<text x="976.5" y="302" font-size="25" font-weight="800" fill="#1E2430">检查 SA/NC</text>
+<text x="976.5" y="392" font-size="19" fill="#394150">SA 看发行方式，NC</text><text x="976.5" y="422" font-size="19" fill="#394150"> 直接排除商业项目。</text>
+<rect x="976.5" y="520" width="231.5" height="8" rx="4" fill="#C79619"/>
+</g>
+<text x="46" y="682" font-size="17" fill="#566070">按阶段顺序执行；下载前以官方许可页为准。TVCN 原创图解。</text>
+</svg>

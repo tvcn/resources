@@ -1,24 +1,24 @@
 {
   "meta": {
     "title": "免费可商用视频素材库",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-27",
     "note": "本库只收录许可条款公开可查的素材来源，按 A/B/C/D 四级标注商用与署名要求，并保留官方许可链接。本站不托管素材文件，下载与最终使用请前往官方来源；许可可能更新，使用前请再次核对官方条款。",
-    "total": 105,
+    "total": 141,
     "categoryCounts": {
-      "video": 13,
-      "music": 12,
-      "sfx": 12,
-      "image": 20,
-      "font": 16,
-      "template": 11,
-      "asset3d": 7,
-      "texture": 6,
-      "icon": 8
+      "video": 14,
+      "music": 18,
+      "sfx": 17,
+      "image": 23,
+      "font": 20,
+      "template": 16,
+      "asset3d": 10,
+      "texture": 11,
+      "icon": 12
     },
     "levelCounts": {
-      "A": 48,
-      "C": 35,
-      "B": 21,
+      "A": 64,
+      "B": 33,
+      "C": 43,
       "D": 1
     }
   },
@@ -29,7 +29,7 @@
       "symbol": "🎬",
       "color": "#FF6B4A",
       "desc": "实拍空镜、公共领域影片、开源动画与航天影像。",
-      "count": 13
+      "count": 14
     },
     {
       "id": "music",
@@ -37,7 +37,7 @@
       "symbol": "🎵",
       "color": "#8B6CFF",
       "desc": "免版税配乐、CC0 公共领域音乐与署名免费曲库。",
-      "count": 12
+      "count": 18
     },
     {
       "id": "sfx",
@@ -45,7 +45,7 @@
       "symbol": "🔊",
       "color": "#4FA8FF",
       "desc": "转场、环境、游戏与拟音素材，注意非商用与署名区分。",
-      "count": 12
+      "count": 17
     },
     {
       "id": "image",
@@ -53,7 +53,7 @@
       "symbol": "🖼️",
       "color": "#36C98E",
       "desc": "实拍图、博物馆 CC0 藏品、公共领域艺术与 NASA 影像。",
-      "count": 20
+      "count": 23
     },
     {
       "id": "font",
@@ -61,7 +61,7 @@
       "symbol": "🔤",
       "color": "#FFC94D",
       "desc": "可商用中文字体与开源字体库，附许可要点。",
-      "count": 16
+      "count": 20
     },
     {
       "id": "template",
@@ -69,7 +69,7 @@
       "symbol": "🧩",
       "color": "#FF8FB8",
       "desc": "工程文件、UI 素材、视频模板与调色 LUT。",
-      "count": 11
+      "count": 16
     },
     {
       "id": "asset3d",
@@ -77,7 +77,7 @@
       "symbol": "🧊",
       "color": "#5B6CFF",
       "desc": "Blender、CC0 扫描、航天与博物馆 3D 模型资产。",
-      "count": 7
+      "count": 10
     },
     {
       "id": "texture",
@@ -85,7 +85,7 @@
       "symbol": "🧱",
       "color": "#D89B3C",
       "desc": "CC0 PBR 材质、地球影像、图案与合成背景。",
-      "count": 6
+      "count": 11
     },
     {
       "id": "icon",
@@ -93,7 +93,7 @@
       "symbol": "🎨",
       "color": "#FF9F43",
       "desc": "开源图标、Emoji 与可定制插画，适合包装和界面。",
-      "count": 8
+      "count": 12
     }
   ],
   "levels": [
@@ -103,7 +103,7 @@
       "short": "免署名商用",
       "desc": "许可明确允许商业使用且不强制署名，适合直接拿来做项目。",
       "color": "#36C98E",
-      "count": 48
+      "count": 64
     },
     {
       "id": "B",
@@ -111,7 +111,7 @@
       "short": "需署名商用",
       "desc": "可商用，但必须按许可保留作者署名、来源或许可声明。",
       "color": "#4FA8FF",
-      "count": 21
+      "count": 33
     },
     {
       "id": "C",
@@ -119,7 +119,7 @@
       "short": "有条件商用",
       "desc": "可商用但附带条件，或站点内混合许可需逐条核对，使用前务必读许可。",
       "color": "#FFC94D",
-      "count": 35
+      "count": 43
     },
     {
       "id": "D",
@@ -198,12 +198,15 @@
         "口播垫片"
       ],
       "caution": "不得原样转售或作为同类图库搬运；出现可识别人物肖像时需注意肖像权与敏感用途限制。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 403 反爬 / 许可页 403 反爬",
       "featured": true,
       "qualityTier": "curated",
       "licenseNameZh": "Pexels License",
-      "licenseNameEn": "Pexels License"
+      "licenseNameEn": "Pexels License",
+      "reviewStatus": "reachable-blocked",
+      "summaryEn": "Large royalty-free stock video library covering cities, nature, people, offices and everyday scenes; strong for short-film B-roll, ad backgrounds and talking-head cutaways.",
+      "cautionEn": "Do not resell clips unchanged or rebuild a competing stock library; identifiable people may add portrait rights and sensitive-use limits."
     },
     {
       "id": "pixabay-videos",
@@ -235,12 +238,15 @@
         "演示垫片"
       ],
       "caution": "不得将素材原样或轻微修改后独立分发/转售；注意页面单项标注的额外限制。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 403 反爬 / 许可页 403 反爬",
       "featured": true,
       "qualityTier": "curated",
       "licenseNameZh": "Pixabay Content License",
-      "licenseNameEn": "Pixabay Content License"
+      "licenseNameEn": "Pixabay Content License",
+      "reviewStatus": "reachable-blocked",
+      "summaryEn": "Broad free stock video catalogue with 4K and vertical clips under the Pixabay Content License; useful for quick social edits and background plates.",
+      "cautionEn": "Avoid redistributing clips as a standalone stock collection; check each clip for recognizable faces, brands or private property."
     },
     {
       "id": "mixkit-video",
@@ -272,12 +278,15 @@
         "社媒视频"
       ],
       "caution": "不得将素材重新分发或用于竞争性素材库；部分条目可能附带单独说明。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Mixkit Stock Video Free License",
-      "licenseNameEn": "Mixkit Stock Video Free License"
+      "licenseNameEn": "Mixkit Stock Video Free License",
+      "reviewStatus": "ok",
+      "summaryEn": "Curated free stock video from Mixkit with polished short clips and template-friendly shots; good for ads, intros and social hooks.",
+      "cautionEn": "Do not resell or redistribute raw clips; some clips may show models, logos or locations with separate rights."
     },
     {
       "id": "coverr",
@@ -309,12 +318,15 @@
         "演示背景"
       ],
       "caution": "视频可免费商用，但不得原样转售或重新打包成图库；画面中出现可识别人物、品牌标识或私有场所时，肖像权与商标权需另行确认。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Coverr License",
-      "licenseNameEn": "Coverr License"
+      "licenseNameEn": "Coverr License",
+      "reviewStatus": "ok",
+      "summaryEn": "Clean, cinematic free stock video aimed at websites, brand films and social backgrounds; easy to browse by mood and subject.",
+      "cautionEn": "No redistribution as stock; avoid implying endorsement by people, brands or locations shown."
     },
     {
       "id": "nasa-media",
@@ -348,12 +360,15 @@
         "课程演示"
       ],
       "caution": "一般不受版权保护，但 NASA 徽标、标识和第三方署名内容可能另有权利；不得暗示 NASA 背书。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": true,
       "qualityTier": "curated",
       "licenseNameZh": "NASA Media Usage Guidelines（公共领域）",
-      "licenseNameEn": "NASA Media Usage Guidelines (public domain)"
+      "licenseNameEn": "NASA Media Usage Guidelines (public domain)",
+      "reviewStatus": "ok",
+      "summaryEn": "NASA still and video library covering launches, Earth observation, missions and astronauts; strong for science explainers and space B-roll.",
+      "cautionEn": "NASA does not copyright most media, but its logo, insignia and identifiable people are restricted and NASA does not endorse commercial products."
     },
     {
       "id": "prelinger-archives",
@@ -386,12 +401,15 @@
         "纪录片引用"
       ],
       "caution": "请在每条详情页确认版权状态；部分片子可能包含第三方音乐、商标或人物肖像。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Public Domain（逐条核对）",
-      "licenseNameEn": "Public Domain (verify each item)"
+      "licenseNameEn": "Public Domain (verify each item)",
+      "reviewStatus": "ok",
+      "summaryEn": "Huge Internet Archive collection of ephemeral films, industrial shorts and mid-century documentary footage; rich for history and archival montage.",
+      "cautionEn": "Public domain must be verified item by item; some films contain third-party music, people or sponsor trademarks."
     },
     {
       "id": "archive-feature-films",
@@ -424,12 +442,15 @@
         "影像史教学"
       ],
       "caution": "同一合集内许可状态并不一致，必须逐条查看详情页的权利说明后再使用。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Public Domain / CC（逐条核对）",
-      "licenseNameEn": "Public Domain / CC (verify each item)"
+      "licenseNameEn": "Public Domain / CC (verify each item)",
+      "reviewStatus": "ok",
+      "summaryEn": "Internet Archive feature-film collection with public-domain and Creative Commons titles; useful for film-history clips and scholarly remix.",
+      "cautionEn": "Rights vary by title and restoration; verify each film’s licence and any added soundtrack or transfer copyright."
     },
     {
       "id": "blender-open-movies",
@@ -462,12 +483,15 @@
         "开源案例"
       ],
       "caution": "署名需保留作者与许可信息；角色与商标仍可能受商标权保护。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": true,
       "qualityTier": "curated",
       "licenseNameZh": "CC BY 4.0",
-      "licenseNameEn": "CC BY 4.0"
+      "licenseNameEn": "CC BY 4.0",
+      "reviewStatus": "ok",
+      "summaryEn": "Open movies produced by Blender Studio, from short films to features, released with production files under CC BY 4.0; ideal for CGI study and reused assets.",
+      "cautionEn": "Credit Blender Studio and the film correctly; character designs and music may have additional attribution notes."
     },
     {
       "id": "videvo",
@@ -497,12 +521,15 @@
         "商业项目备选"
       ],
       "caution": "Videvo 已并入 Freepik/Magnific 视频体系；免费与高级素材许可不同，免费条目通常需署名，使用前逐条核对页面许可标注与当前条款。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方条款页（Freepik/Magnific Legal Terms，2026-12-18 复核；Videvo 旧许可页已下线）",
+      "verifiedAt": "2026-12-27",
+      "verification": "2026-12-27 复核：videvo.net 仍跳转 Magnific（原 Freepik）视频体系；官网 FAQ 说明免费视频需署名、高级订阅可免署名；许可链接为 Freepik/Magnific 条款页；2026-12-27 外链复核：源站 403 反爬 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Videvo License（逐条核对）",
-      "licenseNameEn": "Videvo License (verify each clip)"
+      "licenseNameEn": "Videvo License (verify each clip)",
+      "reviewStatus": "reachable-blocked",
+      "summaryEn": "Free stock footage site mixing free and premium clips across nature, business and lifestyle; good for quick web and social backgrounds.",
+      "cautionEn": "Each clip carries its own licence; some require attribution or prohibit commercial use, so check before download."
     },
     {
       "id": "videezy",
@@ -532,12 +559,15 @@
         "补充素材"
       ],
       "caution": "免费素材通常要求署名，部分素材限制转售或再分发，以条目页为准。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Videezy Free License（逐条核对）",
-      "licenseNameEn": "Videezy Free License (verify each clip)"
+      "licenseNameEn": "Videezy Free License (verify each clip)",
+      "reviewStatus": "ok",
+      "summaryEn": "Free and premium stock video community with aerial, city and abstract clips; useful for low-budget projects needing variety.",
+      "cautionEn": "Free clips often require attribution and ban resale; check whether a clip is free or premium before use."
     },
     {
       "id": "pixabay-music",
@@ -569,12 +599,15 @@
         "直播背景音乐"
       ],
       "caution": "不得原样转售或重新分发音乐文件；个别曲目可能附带 Content ID 说明。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 403 反爬 / 许可页 403 反爬",
       "featured": true,
       "qualityTier": "curated",
       "licenseNameZh": "Pixabay Content License",
-      "licenseNameEn": "Pixabay Content License"
+      "licenseNameEn": "Pixabay Content License",
+      "reviewStatus": "reachable-blocked",
+      "summaryEn": "Free downloadable music tracks and loops under the Pixabay Content License; practical for social videos, podcasts and simple brand cuts.",
+      "cautionEn": "Do not upload tracks to streaming or Content ID systems as your own; avoid using recognizable artist names or cover art without rights."
     },
     {
       "id": "freepd",
@@ -606,12 +639,15 @@
         "展览循环"
       ],
       "caution": "网站仍可能要求不转售素材本身；部分曲目改编自公版作品。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "CC0 1.0",
-      "licenseNameEn": "CC0 1.0"
+      "licenseNameEn": "CC0 1.0",
+      "reviewStatus": "ok",
+      "summaryEn": "Public-domain-style CC0 music collection spanning cinematic, electronic and acoustic moods; safe for commercial projects without attribution.",
+      "cautionEn": "Even CC0 tracks should be saved with the source page; some compositions may be arrangements of older works with separate recording rights."
     },
     {
       "id": "incompetech",
@@ -644,12 +680,15 @@
         "播客"
       ],
       "caution": "必须按页面要求署名（作者、曲名、来源与许可链接），否则需购买许可。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": true,
       "qualityTier": "curated",
       "licenseNameZh": "CC BY 4.0",
-      "licenseNameEn": "CC BY 4.0"
+      "licenseNameEn": "CC BY 4.0",
+      "reviewStatus": "ok",
+      "summaryEn": "Kevin MacLeod’s large production-music library, familiar in online video and podcasts; broad mood coverage under CC BY 4.0.",
+      "cautionEn": "Credit “Kevin MacLeod (incompetech.com), CC BY 4.0” and keep the licence link; do not claim the music as original."
     },
     {
       "id": "bensound",
@@ -679,12 +718,15 @@
         "演示视频"
       ],
       "caution": "免费许可必须署名；部分用途（如电视、付费广告）可能需要购买对应授权。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Bensound Free License",
-      "licenseNameEn": "Bensound Free License"
+      "licenseNameEn": "Bensound Free License",
+      "reviewStatus": "ok",
+      "summaryEn": "Polished royalty-free music cues for corporate, vlog and ad use; free tier available under the Bensound Free License.",
+      "cautionEn": "Free-tier tracks require credit and have limits on commercial formats; some tracks need a paid licence for client or broadcast work."
     },
     {
       "id": "uppbeat",
@@ -715,12 +757,15 @@
         "Vlog"
       ],
       "caution": "免费档通常有每月曲目数量限制并需署名/信用码；部分曲目仅对付费用户开放。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 429 反爬 / 许可页 429 反爬",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Uppbeat Free License",
-      "licenseNameEn": "Uppbeat Free License"
+      "licenseNameEn": "Uppbeat Free License",
+      "reviewStatus": "reachable-blocked",
+      "summaryEn": "Modern royalty-free music library designed for creators, with free tracks and clear mood browsing; convenient for social and YouTube.",
+      "cautionEn": "Free tracks require attribution and may trigger platform claims if the credit is missing; check per-track terms and account limits."
     },
     {
       "id": "free-music-archive",
@@ -753,12 +798,15 @@
         "播客"
       ],
       "caution": "逐曲确认许可；CC BY-NC 曲目不可商用，CC BY-SA 可能要求衍生作品相同方式共享。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "CC 系列（逐曲核对）",
-      "licenseNameEn": "CC series (verify each track)"
+      "licenseNameEn": "CC series (verify each track)",
+      "reviewStatus": "ok",
+      "summaryEn": "Vast curated archive of Creative Commons, public-domain and netlabel music; excellent for niche moods and independent projects.",
+      "cautionEn": "Each track has its own CC variant or licence; check whether non-commercial, share-alike or attribution terms apply."
     },
     {
       "id": "ccmixter",
@@ -792,12 +840,15 @@
         "教学案例"
       ],
       "caution": "逐曲查看许可与署名要求，部分曲目禁止商用或要求相同方式共享。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "CC 系列（逐曲核对）",
-      "licenseNameEn": "CC series (verify each track)"
+      "licenseNameEn": "CC series (verify each track)",
+      "reviewStatus": "ok",
+      "summaryEn": "Community remix platform with acappellas, instrumentals and remixed tracks under Creative Commons; good for custom edits and podcast beds.",
+      "cautionEn": "Check each track’s exact CC version; some are non-commercial or share-alike, and remixes may inherit upstream credits."
     },
     {
       "id": "musopen",
@@ -830,12 +881,15 @@
         "课堂背景"
       ],
       "caution": "作品本身多为公版，但具体录音可能采用 CC BY 或 CC BY-NC；逐曲确认后再商用。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 403 反爬 / 许可页 403 反爬",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Public Domain / CC（逐曲核对）",
-      "licenseNameEn": "Public Domain / CC (verify each track)"
+      "licenseNameEn": "Public Domain / CC (verify each track)",
+      "reviewStatus": "reachable-blocked",
+      "summaryEn": "Recordings and sheet music of classical works, with many public-domain recordings and educational licences; strong for documentary and period scoring.",
+      "cautionEn": "Rights differ between composition, performance and recording; verify each recording’s licence, not just the composer’s public-domain status."
     },
     {
       "id": "chosic",
@@ -865,12 +919,15 @@
         "短视频配乐"
       ],
       "caution": "网站自身是目录，不同曲目来源许可不同（CC BY、CC0、免费署名等），必须点进曲目页核对。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "按曲目标注（逐曲核对）",
-      "licenseNameEn": "Per-track license labels (verify each track)"
+      "licenseNameEn": "Per-track license labels (verify each track)",
+      "reviewStatus": "ok",
+      "summaryEn": "Music discovery site aggregating Creative Commons and free-licence tracks with mood and genre filters; handy for finding alternatives fast.",
+      "cautionEn": "Chosic is an aggregator, not the rights holder; follow the original track’s licence and credit requirements."
     },
     {
       "id": "youtube-audio-library",
@@ -899,12 +956,15 @@
         "YouTube 视频"
       ],
       "caution": "仅限在 YouTube 平台内使用；站外使用、变现限制等需按官方条款确认。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方帮助页可达（support.google.com/youtube/answer/3376882）；YouTube Studio 音频库入口需登录账号访问，脚本无法直接核验；2026-12-27 外链复核：源站 需登录 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "YouTube Audio Library 条款",
-      "licenseNameEn": "YouTube Audio Library terms"
+      "licenseNameEn": "YouTube Audio Library terms",
+      "reviewStatus": "needs-login",
+      "summaryEn": "YouTube Studio’s built-in music and sound-effects library, cleared for use in YouTube videos; convenient for creators publishing on the platform.",
+      "cautionEn": "Terms apply inside YouTube and may not cover downloads, other platforms or client work; check the licence shown per track and avoid Content ID registration."
     },
     {
       "id": "mixkit-sfx",
@@ -937,12 +997,15 @@
         "UI 演示"
       ],
       "caution": "音效可免署名商用，但不得单独转售、重新打包发行或注册为独家素材；请以官方 Mixkit Sound Effects Free License 原文为准。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": true,
       "qualityTier": "curated",
       "licenseNameZh": "Mixkit Sound Effects Free License",
-      "licenseNameEn": "Mixkit Sound Effects Free License"
+      "licenseNameEn": "Mixkit Sound Effects Free License",
+      "reviewStatus": "ok",
+      "summaryEn": "Free sound-effect library from Mixkit with clean transitions, whooshes, UI ticks and everyday foley; quick for social and explainer edits.",
+      "cautionEn": "Do not resell effects as a pack; some sounds are derivative of third-party recordings, so avoid claiming exclusive ownership."
     },
     {
       "id": "pixabay-sfx",
@@ -975,12 +1038,15 @@
         "小游戏"
       ],
       "caution": "遵循 Pixabay Content License：不得原样转售或作为同类素材库分发；含可识别人声、音乐片段或第三方录制的音效需逐条核对。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 403 反爬 / 许可页 403 反爬",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Pixabay Content License",
-      "licenseNameEn": "Pixabay Content License"
+      "licenseNameEn": "Pixabay Content License",
+      "reviewStatus": "reachable-blocked",
+      "summaryEn": "Free sound effects and ambience under the Pixabay Content License, covering interfaces, nature, transport and household sounds.",
+      "cautionEn": "Do not redistribute raw sounds as a competing library; check whether a sound contains identifiable music or branded audio."
     },
     {
       "id": "opengameart-cc0-audio",
@@ -1013,12 +1079,15 @@
         "趣味转场"
       ],
       "caution": "站内许可混合，只使用明确标注 CC0 的条目。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "CC0 1.0（逐条筛选）",
-      "licenseNameEn": "CC0 1.0 (filter item by item)"
+      "licenseNameEn": "CC0 1.0 (filter item by item)",
+      "reviewStatus": "ok",
+      "summaryEn": "OpenGameArt’s CC0 audio and music subset offers game-ready effects, loops and retro sounds without attribution; ideal for prototypes and game jams.",
+      "cautionEn": "Filter strictly for CC0 items; other items on the site use CC BY or CC BY-SA and are not covered by this entry."
     },
     {
       "id": "kenney-audio",
@@ -1051,12 +1120,15 @@
         "互动课件"
       ],
       "caution": "CC0 1.0 可商用、免署名、可修改，但不得暗示 Kenney 为你的作品背书；建议在团队台账中保留来源与许可快照。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "CC0 1.0",
-      "licenseNameEn": "CC0 1.0"
+      "licenseNameEn": "CC0 1.0",
+      "reviewStatus": "ok",
+      "summaryEn": "Kenney’s CC0 audio packs deliver crisp UI, impact, coin and interface sounds in consistent styles; very fast for game and motion-graphics prototyping.",
+      "cautionEn": "CC0 allows commercial use, but do not present the packs as your own original library or resell unchanged bundles."
     },
     {
       "id": "freesound",
@@ -1090,12 +1162,15 @@
         "特殊音效"
       ],
       "caution": "必须按条目许可使用：CC BY 需署名，CC BY-NC 不可商用，部分采样涉及隐私或他人权利。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "CC 系列（逐条核对）",
-      "licenseNameEn": "CC series (verify each sound)"
+      "licenseNameEn": "CC series (verify each sound)",
+      "reviewStatus": "ok",
+      "summaryEn": "Collaborative database of field recordings, foley and synthesized sounds under a mix of Creative Commons licences; strong for detailed sound design.",
+      "cautionEn": "Licences vary per sound, including non-commercial and share-alike; check the individual sound page and credit the uploader."
     },
     {
       "id": "zapsplat",
@@ -1106,7 +1181,7 @@
       "sourceName": "Zapsplat",
       "sourceUrl": "https://www.zapsplat.com/",
       "licenseName": "Zapsplat Standard License",
-      "licenseUrl": "https://www.zapsplat.com/license-terms/",
+      "licenseUrl": "https://www.zapsplat.com/license/",
       "licenseLevel": "C",
       "commercialUse": "conditional",
       "attribution": "conditional",
@@ -1128,12 +1203,15 @@
         "游戏"
       ],
       "caution": "免费账户许可通常要求署名且限制部分用途；商业广播、转售素材等需升级授权。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页（https://www.zapsplat.com/license/ 现跳转至标准许可页 standard-license）复核；2026-12-27 外链复核更新许可链接",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Zapsplat Standard License",
-      "licenseNameEn": "Zapsplat Standard License"
+      "licenseNameEn": "Zapsplat Standard License",
+      "reviewStatus": "ok",
+      "summaryEn": "Large production sound-effects and music library with a free tier under the Zapsplat Standard License; broad coverage of foley, ambience and transitions.",
+      "cautionEn": "Free accounts need attribution and have restrictions on redistribution and some commercial uses; review the current standard licence."
     },
     {
       "id": "bbc-sfx",
@@ -1166,12 +1244,15 @@
         "声音研究"
       ],
       "caution": "仅限个人、教育或研究等非商业用途；商业项目请勿使用。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "RemArc / BBC 非商用许可",
-      "licenseNameEn": "RemArc / BBC non-commercial license"
+      "licenseNameEn": "RemArc / BBC non-commercial license",
+      "reviewStatus": "ok",
+      "summaryEn": "Historic and modern BBC sound-effects collection available for personal, educational and research listening; valuable for study and archival reference.",
+      "cautionEn": "Non-commercial licence only; do not use in monetised videos, client work or commercial productions without separate permission."
     },
     {
       "id": "soundbible",
@@ -1202,12 +1283,15 @@
         "环境补声"
       ],
       "caution": "每个音效页会写明许可；部分条目要求署名，不能整站默认当成免署名素材。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "逐条核对（PD / CC BY）",
-      "licenseNameEn": "Public Domain / CC BY (verify each item)"
+      "licenseNameEn": "Public Domain / CC BY (verify each item)",
+      "reviewStatus": "ok",
+      "summaryEn": "Community sound-effect site with public-domain and CC BY recordings, useful for quick effects and classroom audio projects.",
+      "cautionEn": "Each sound has its own licence; verify whether it is public domain or requires attribution before publishing."
     },
     {
       "id": "99sounds",
@@ -1239,12 +1323,15 @@
         "游戏"
       ],
       "caution": "免费包通常允许商用，但禁止转售或再分发原始文件；具体以每个包内许可说明为准。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "99Sounds Free License",
-      "licenseNameEn": "99Sounds Free License"
+      "licenseNameEn": "99Sounds Free License",
+      "reviewStatus": "ok",
+      "summaryEn": "Curated free sound packs from independent sound designers, covering cinematic textures, foley and game audio; strong for layered sound design.",
+      "cautionEn": "Free licence usually forbids resale or redistribution as standalone packs; credit and usage terms vary by pack."
     },
     {
       "id": "archive-sfx",
@@ -1278,12 +1365,15 @@
         "声音研究"
       ],
       "caution": "同一条目可能包含第三方音乐或演讲版权；使用前查看 rights 字段。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "逐条核对（Public Domain / CC）",
-      "licenseNameEn": "Public Domain / CC (verify each item)"
+      "licenseNameEn": "Public Domain / CC (verify each item)",
+      "reviewStatus": "ok",
+      "summaryEn": "Internet Archive collection of historical sound effects, radio, speeches and field recordings; rich for documentary atmosphere and period audio.",
+      "cautionEn": "Check each recording’s rights; some items are public domain, others are uploaded with uncertain or third-party rights."
     },
     {
       "id": "unsplash",
@@ -1315,12 +1405,15 @@
         "广告视觉"
       ],
       "caution": "不得汇编成竞争性图库；可识别人物、商标与艺术品可能涉及额外权利。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 401 反爬 / 许可页 401 反爬",
       "featured": true,
       "qualityTier": "curated",
       "licenseNameZh": "Unsplash License",
-      "licenseNameEn": "Unsplash License"
+      "licenseNameEn": "Unsplash License",
+      "reviewStatus": "reachable-blocked",
+      "summaryEn": "High-quality free photo library with a strong editorial and lifestyle look; excellent for thumbnails, moodboards and article headers.",
+      "cautionEn": "Do not sell unaltered photos or build a competing stock service; identifiable people, brands and private property may need additional clearance."
     },
     {
       "id": "pexels-photos",
@@ -1353,12 +1446,15 @@
         "演示文稿"
       ],
       "caution": "不得转售未修改的原图；人物与品牌露出需避免暗示代言。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 403 反爬 / 许可页 403 反爬",
       "featured": true,
       "qualityTier": "curated",
       "licenseNameZh": "Pexels License",
-      "licenseNameEn": "Pexels License"
+      "licenseNameEn": "Pexels License",
+      "reviewStatus": "reachable-blocked",
+      "summaryEn": "Large free photo library covering people, work, travel and food; consistent quality for social posts, presentations and course covers.",
+      "cautionEn": "No resale or redistribution as stock; watch portrait, trademark and sensitive-use limits for people and logos."
     },
     {
       "id": "pixabay-images",
@@ -1392,12 +1488,15 @@
         "背景"
       ],
       "caution": "不得原样转售或作为同类图库搬运；含可识别人物、商标、艺术作品的图片不在通用许可覆盖内，商用前需另行确认肖像权与第三方版权。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 403 反爬 / 许可页 403 反爬",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Pixabay Content License",
-      "licenseNameEn": "Pixabay Content License"
+      "licenseNameEn": "Pixabay Content License",
+      "reviewStatus": "reachable-blocked",
+      "summaryEn": "Broad free image collection with photos, vectors and illustrations under the Pixabay Content License; useful for quick design and blog visuals.",
+      "cautionEn": "Do not redistribute files as a stock library; check recognizable brands, people and artwork within images."
     },
     {
       "id": "burst-shopify",
@@ -1429,12 +1528,15 @@
         "社媒"
       ],
       "caution": "Burst 照片分 CC0 与 Shopify Some Rights Reserved 两类许可，逐张查看图片页许可标记；可商用与修改，但不得转售原图或用于竞争性图库；图中品牌商品、模特与商标不附带授权，敏感用途请自行取得额外许可。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Burst License",
-      "licenseNameEn": "Burst License"
+      "licenseNameEn": "Burst License",
+      "reviewStatus": "ok",
+      "summaryEn": "Shopify’s Burst library focuses on small-business, product and e-commerce lifestyle photos; practical for store promos and social ads.",
+      "cautionEn": "Free commercial use, but do not resell photos as stock or imply endorsement by the people or brands shown."
     },
     {
       "id": "kaboompics",
@@ -1445,7 +1547,7 @@
       "sourceName": "Kaboompics",
       "sourceUrl": "https://kaboompics.com/",
       "licenseName": "Kaboompics License",
-      "licenseUrl": "https://kaboompics.com/page/license",
+      "licenseUrl": "https://kaboompics.com/page/license-and-faq",
       "licenseLevel": "A",
       "commercialUse": "yes",
       "attribution": "none",
@@ -1466,12 +1568,15 @@
         "情绪板"
       ],
       "caution": "允许商用与修改，但不得将照片原样转售或堆砌成图库；涉及人物肖像、品牌标识与私有场所的画面需注意额外授权限制。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可与 FAQ 页（/page/license-and-faq 可达；旧 /page/license 已失效）复核；2026-12-27 外链复核更新许可链接",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Kaboompics License",
-      "licenseNameEn": "Kaboompics License"
+      "licenseNameEn": "Kaboompics License",
+      "reviewStatus": "ok",
+      "summaryEn": "Lifestyle and interior photo collection with warm, minimal styling; good for blogs, moodboards and feminine brand aesthetics.",
+      "cautionEn": "Check per-photo terms for commercial use and attribution; avoid reselling raw files or using people in sensitive contexts."
     },
     {
       "id": "stocksnap",
@@ -1503,12 +1608,15 @@
         "演示文稿"
       ],
       "caution": "CC0 1.0 免署名可商用；若画面包含可识别人物肖像、商标或受保护艺术品，相关权利不在 CC0 覆盖范围，需另行评估。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "CC0 1.0",
-      "licenseNameEn": "CC0 1.0"
+      "licenseNameEn": "CC0 1.0",
+      "reviewStatus": "ok",
+      "summaryEn": "CC0 stock-photo library with a clean, modern look across business, nature and lifestyle; no attribution required.",
+      "cautionEn": "Do not resell unchanged photos; models or trademarks inside the image may still carry separate rights."
     },
     {
       "id": "rawpixel-public-domain",
@@ -1541,12 +1649,15 @@
         "拼贴"
       ],
       "caution": "公版作品本身可用，但网站可能对高清扫描文件附加使用条款；部分素材需注册或付费下载。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Public Domain（逐条核对）",
-      "licenseNameEn": "Public Domain (verify each item)"
+      "licenseNameEn": "Public Domain (verify each item)",
+      "reviewStatus": "ok",
+      "summaryEn": "Rawpixel’s public-domain collection of vintage art, posters, illustrations and historical photos; rich for heritage-style design.",
+      "cautionEn": "Some assets are free public domain while others sit behind a paid licence; verify the specific asset label before use."
     },
     {
       "id": "smithsonian-open-access",
@@ -1580,12 +1691,15 @@
         "教育材料"
       ],
       "caution": "仅使用明确标注 CC0 的条目；请逐条查看作品页的权利声明，第三方作品与肖像权可能仍受限制，且不得暗示史密森学会背书。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 403 反爬 / 许可页 200",
       "featured": true,
       "qualityTier": "curated",
       "licenseNameZh": "CC0 1.0",
-      "licenseNameEn": "CC0 1.0"
+      "licenseNameEn": "CC0 1.0",
+      "reviewStatus": "reachable-blocked",
+      "summaryEn": "Smithsonian Open Access provides CC0 images and data from museums, archives and research centres; excellent for history, science and culture visuals.",
+      "cautionEn": "CC0 covers the museum image, but cultural sensitivity, trademarks and rights in depicted artworks or people may still apply."
     },
     {
       "id": "met-open-access",
@@ -1617,12 +1731,15 @@
         "海报设计"
       ],
       "caution": "仅使用作品页明确标为 Open Access（CC0）的图像；部分藏品仍可能涉及第三方权利，请保留作品页链接，且不得暗示大都会博物馆背书。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 429 反爬 / 许可页 429 反爬",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "CC0 1.0（Open Access 条目）",
-      "licenseNameEn": "CC0 1.0 (Open Access items)"
+      "licenseNameEn": "CC0 1.0 (Open Access items)",
+      "reviewStatus": "reachable-blocked",
+      "summaryEn": "The Metropolitan Museum of Art Open Access images of public-domain artworks under CC0; ideal for art history, thumbnails and classroom decks.",
+      "cautionEn": "Only works marked Open Access are CC0; check the object page because some modern works and photographs remain copyrighted."
     },
     {
       "id": "artic-open-access",
@@ -1655,12 +1772,15 @@
         "封面"
       ],
       "caution": "仅标注 CC0 的开放获取图像可自由使用；涉及现代作品、摄影作品或可识别人物时需逐条核对，且不得暗示博物馆为你的内容背书。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 403 反爬 / 许可页 403 反爬",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "CC0 1.0",
-      "licenseNameEn": "CC0 1.0"
+      "licenseNameEn": "CC0 1.0",
+      "reviewStatus": "reachable-blocked",
+      "summaryEn": "Art Institute of Chicago open-access images of public-domain works under CC0; strong for art, design and Chicago-related stories.",
+      "cautionEn": "Confirm the Open Access status on each object page; do not assume all museum images or texts are CC0."
     },
     {
       "id": "cma-open-access",
@@ -1693,12 +1813,15 @@
         "展览海报"
       ],
       "caution": "仅使用明确采用 CC0 的条目；请留意馆方对元数据与署名惯例的要求，现代作品与人物肖像可能需要额外核查。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "CC0 1.0",
-      "licenseNameEn": "CC0 1.0"
+      "licenseNameEn": "CC0 1.0",
+      "reviewStatus": "ok",
+      "summaryEn": "Cleveland Museum of Art Open Access images and metadata under CC0 for public-domain works; useful for art and cultural explainers.",
+      "cautionEn": "Check each object record for Open Access status and respect cultural-sensitivity notes for certain artifacts."
     },
     {
       "id": "nypl-digital",
@@ -1732,12 +1855,15 @@
         "复古设计"
       ],
       "caution": "同一站点混合公版与受限内容，需查看每个条目的 rights 说明。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Public Domain / 逐条核对",
-      "licenseNameEn": "Public Domain / verify each item"
+      "licenseNameEn": "Public Domain / verify each item",
+      "reviewStatus": "ok",
+      "summaryEn": "New York Public Library Digital Collections with maps, photographs, posters and manuscripts; many public-domain items, others rights-restricted.",
+      "cautionEn": "Rights vary item by item; read the item’s rights statement and do not treat all library scans as public domain."
     },
     {
       "id": "wikimedia-commons",
@@ -1772,12 +1898,15 @@
         "知识视频"
       ],
       "caution": "必须逐条阅读文件页许可与署名要求；部分 CC BY-SA 素材要求相同方式共享。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Public Domain / CC 系列（逐条核对）",
-      "licenseNameEn": "Public Domain / CC series (verify each file)"
+      "licenseNameEn": "Public Domain / CC series (verify each file)",
+      "reviewStatus": "ok",
+      "summaryEn": "Massive community archive of public-domain and CC-licensed images, audio and video; likely the broadest source for historical and encyclopedic visuals.",
+      "cautionEn": "Every file has its own licence and attribution requirements; verify the file page, author, source and any personality or trademark restrictions."
     },
     {
       "id": "openverse",
@@ -1809,12 +1938,15 @@
         "创意灵感"
       ],
       "caution": "聚合结果仍需回到原始来源页核对许可与署名信息，不要只看搜索结果缩略图。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 403 反爬 / 许可页 403 反爬",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "CC 系列（按筛选逐条核对）",
-      "licenseNameEn": "CC series (filter and verify each item)"
+      "licenseNameEn": "CC series (filter and verify each item)",
+      "reviewStatus": "reachable-blocked",
+      "summaryEn": "Openverse searches CC-licensed and public-domain images across many sources; convenient for discovering reusable visuals with licence filters.",
+      "cautionEn": "Openverse is a search layer; confirm the original source page and licence, since metadata can be incomplete or changed."
     },
     {
       "id": "nasa-images",
@@ -1847,12 +1979,15 @@
         "太空主题设计"
       ],
       "caution": "不得使用 NASA 徽标暗示官方背书；第三方署名素材除外。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "NASA Media Usage Guidelines（公共领域）",
-      "licenseNameEn": "NASA Media Usage Guidelines (public domain)"
+      "licenseNameEn": "NASA Media Usage Guidelines (public domain)",
+      "reviewStatus": "ok",
+      "summaryEn": "NASA Image Library with high-resolution Earth, space, mission and astronaut images; strong for science communication and space-themed motion graphics.",
+      "cautionEn": "NASA insignia, logos and identifiable people are restricted; do not imply NASA endorsement or use images to mislead."
     },
     {
       "id": "pxhere",
@@ -1883,12 +2018,15 @@
         "文章配图"
       ],
       "caution": "使用前确认条目页仍标注 CC0，并避免将可识别人物用于敏感或诽谤性语境。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 403 反爬 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "CC0 1.0",
-      "licenseNameEn": "CC0 1.0"
+      "licenseNameEn": "CC0 1.0",
+      "reviewStatus": "reachable-blocked",
+      "summaryEn": "CC0 photo library with varied user-contributed photos across nature, city and objects; quick for no-attribution commercial use.",
+      "cautionEn": "CC0 applies to copyright only; recognizable people, trademarks and private locations may still need permission."
     },
     {
       "id": "google-fonts",
@@ -1922,12 +2060,15 @@
         "品牌基础字体"
       ],
       "caution": "需保留字体版权与许可声明；不同字体许可不同，字体名称本身可能涉及商标。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": true,
       "qualityTier": "curated",
       "licenseNameZh": "OFL / Apache 2.0（按字体）",
-      "licenseNameEn": "OFL / Apache 2.0 (per font)"
+      "licenseNameEn": "OFL / Apache 2.0 (per font)",
+      "reviewStatus": "ok",
+      "summaryEn": "Google Fonts hosts open-source font families under OFL or Apache licences, easy to embed in web and video projects; huge range of Latin and CJK choices.",
+      "cautionEn": "Licence varies by family; keep the font’s licence file and do not resell font files or use reserved font names incorrectly."
     },
     {
       "id": "fontsource",
@@ -1959,12 +2100,15 @@
         "离线项目"
       ],
       "caution": "遵循对应字体原始许可；打包工具本身采用 MIT 许可。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "按字体许可（OFL / Apache 等）",
-      "licenseNameEn": "Per-font license (OFL / Apache etc.)"
+      "licenseNameEn": "Per-font license (OFL / Apache etc.)",
+      "reviewStatus": "ok",
+      "summaryEn": "Fontsource packages open-source fonts for self-hosting with npm and CDN, making licence files and weights easy to manage.",
+      "cautionEn": "Check each package’s licence (OFL, Apache and others); self-hosting does not remove attribution or reserved-name rules."
     },
     {
       "id": "noto-sans-sc",
@@ -1998,12 +2142,15 @@
         "界面"
       ],
       "caution": "需保留版权与 OFL 声明；不得单独出售字体文件。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": true,
       "qualityTier": "curated",
       "licenseNameZh": "SIL Open Font License 1.1",
-      "licenseNameEn": "SIL Open Font License 1.1"
+      "licenseNameEn": "SIL Open Font License 1.1",
+      "reviewStatus": "ok",
+      "summaryEn": "Noto Sans SC (Source Han Sans Simplified Chinese) is a comprehensive sans-serif family with broad weights, ideal for subtitles, UI and body text.",
+      "cautionEn": "SIL OFL 1.1 allows commercial use and embedding, but do not resell the font by itself or use reserved font names on modified versions."
     },
     {
       "id": "noto-serif-sc",
@@ -2037,12 +2184,15 @@
         "文化类视频"
       ],
       "caution": "需保留版权与 OFL 声明；不得单独出售字体文件。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "SIL Open Font License 1.1",
-      "licenseNameEn": "SIL Open Font License 1.1"
+      "licenseNameEn": "SIL Open Font License 1.1",
+      "reviewStatus": "ok",
+      "summaryEn": "Noto Serif SC (Source Han Serif Simplified Chinese) offers a full serif family for titles, editorial layouts and traditional-feeling brand work.",
+      "cautionEn": "SIL OFL 1.1 permits commercial use; keep the licence notice with distributed font files and avoid selling the font standalone."
     },
     {
       "id": "source-han-sans",
@@ -2076,12 +2226,15 @@
         "字幕"
       ],
       "caution": "保留 OFL 声明与版权信息；修改后发布需遵循 OFL 条件。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "SIL Open Font License 1.1",
-      "licenseNameEn": "SIL Open Font License 1.1"
+      "licenseNameEn": "SIL Open Font License 1.1",
+      "reviewStatus": "ok",
+      "summaryEn": "Source Han Sans is Adobe’s pan-CJK sans-serif family with matched Japanese, Korean and Chinese glyph sets; reliable for multilingual video graphics.",
+      "cautionEn": "SIL OFL 1.1 requires keeping copyright and licence notices; modified versions must not use reserved font names."
     },
     {
       "id": "source-han-serif",
@@ -2115,12 +2268,15 @@
         "文化设计"
       ],
       "caution": "保留 OFL 声明与版权信息。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "SIL Open Font License 1.1",
-      "licenseNameEn": "SIL Open Font License 1.1"
+      "licenseNameEn": "SIL Open Font License 1.1",
+      "reviewStatus": "ok",
+      "summaryEn": "Source Han Serif gives a pan-CJK serif family with consistent weights across languages; suited to documentary titles, books and formal brand systems.",
+      "cautionEn": "SIL OFL 1.1 allows commercial use and embedding but not standalone resale; retain licence files."
     },
     {
       "id": "smiley-sans",
@@ -2154,12 +2310,15 @@
         "活动海报"
       ],
       "caution": "保留 OFL 声明；斜体字形并非所有场景都适合长文。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": true,
       "qualityTier": "curated",
       "licenseNameZh": "SIL Open Font License 1.1",
-      "licenseNameEn": "SIL Open Font License 1.1"
+      "licenseNameEn": "SIL Open Font License 1.1",
+      "reviewStatus": "ok",
+      "summaryEn": "Smiley Sans (DingTalk JinBuTi) is a lively Chinese display sans with condensed, poster-like forms; great for short-video covers and event titles.",
+      "cautionEn": "SIL OFL 1.1 permits commercial use; check that the latest release still uses OFL and keep the licence file with distributed assets."
     },
     {
       "id": "lxgw-wenkai",
@@ -2192,12 +2351,15 @@
         "片头题字"
       ],
       "caution": "保留 OFL 声明；字数多导致字体文件较大，网页使用建议按需子集化。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "SIL Open Font License 1.1",
-      "licenseNameEn": "SIL Open Font License 1.1"
+      "licenseNameEn": "SIL Open Font License 1.1",
+      "reviewStatus": "ok",
+      "summaryEn": "LXGW WenKai is a warm Chinese Kai-style font family derived from open-source Klee One; works well for cultural, food and lifestyle titles.",
+      "cautionEn": "SIL OFL 1.1 applies; do not resell the font files or use reserved names on modified versions."
     },
     {
       "id": "sarasa-gothic",
@@ -2230,12 +2392,15 @@
         "中英混排"
       ],
       "caution": "保留 OFL 声明；不同变体名称较多，下载前看清编码与地区字形。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "SIL Open Font License 1.1",
-      "licenseNameEn": "SIL Open Font License 1.1"
+      "licenseNameEn": "SIL Open Font License 1.1",
+      "reviewStatus": "ok",
+      "summaryEn": "Sarasa Gothic is a monospaced-friendly pan-CJK family combining Inter and Iosevka with Chinese, Japanese and Korean glyphs; excellent for code and subtitles.",
+      "cautionEn": "SIL OFL 1.1 allows commercial use and embedding; keep the licence notice when distributing the font files."
     },
     {
       "id": "harmonyos-sans",
@@ -2268,12 +2433,15 @@
         "品牌演示"
       ],
       "caution": "使用前阅读官方许可：通常允许免费商用，但不得修改字形、单独出售或用于敏感假冒场景。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "HarmonyOS Sans 字体许可协议",
-      "licenseNameEn": "HarmonyOS Sans Font License"
+      "licenseNameEn": "HarmonyOS Sans Font License",
+      "reviewStatus": "ok",
+      "summaryEn": "HarmonyOS Sans is a clean modern Chinese sans-serif released by Huawei for UI and display use; good for tech and product videos.",
+      "cautionEn": "Use is governed by the HarmonyOS Sans font licence, not OFL; read the official terms for commercial use, modification and redistribution."
     },
     {
       "id": "misans",
@@ -2306,12 +2474,15 @@
         "视频字幕"
       ],
       "caution": "以官方许可协议为准；不要单独售卖字体文件或修改后冒名发布。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "MiSans 字体知识产权许可协议",
-      "licenseNameEn": "MiSans Font License"
+      "licenseNameEn": "MiSans Font License",
+      "reviewStatus": "ok",
+      "summaryEn": "MiSans is Xiaomi’s multi-weight Chinese sans-serif with a neutral, readable look for interfaces, captions and titles.",
+      "cautionEn": "Governed by the MiSans font licence; check official terms for commercial use, embedding and redistribution before shipping."
     },
     {
       "id": "blender-studio-assets",
@@ -2345,12 +2516,15 @@
         "三维合成"
       ],
       "caution": "署名并注明是否修改；角色与品牌标识不得用于误导性背书。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": true,
       "qualityTier": "curated",
       "licenseNameZh": "CC BY 4.0",
-      "licenseNameEn": "CC BY 4.0"
+      "licenseNameEn": "CC BY 4.0",
+      "reviewStatus": "ok",
+      "summaryEn": "Blender Studio shares production files, rigs and assets from its open films under CC BY 4.0; valuable for learning 3D workflow and building scenes.",
+      "cautionEn": "Credit Blender Studio and the original production; some included music, textures or characters may carry separate attribution terms."
     },
     {
       "id": "kenney-assets",
@@ -2385,12 +2559,15 @@
         "小游戏"
       ],
       "caution": "CC0 1.0 可商用、免署名、可修改，但不得暗示 Kenney 背书；资源包中若含第三方字体、商标或署名素材，需按各自许可单独核对。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": true,
       "qualityTier": "curated",
       "licenseNameZh": "CC0 1.0",
-      "licenseNameEn": "CC0 1.0"
+      "licenseNameEn": "CC0 1.0",
+      "reviewStatus": "ok",
+      "summaryEn": "Kenney’s huge CC0 library of 2D, 3D, UI, audio and game kits with cohesive cartoon styles; fastest route to consistent game prototypes.",
+      "cautionEn": "CC0 allows commercial use, but do not resell or redistribute the raw packs as your own asset library."
     },
     {
       "id": "opengameart-assets",
@@ -2425,12 +2602,15 @@
         "互动内容"
       ],
       "caution": "逐条查看许可与署名要求；CC BY-SA 素材可能要求衍生作品相同方式共享。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "CC 系列（逐条核对）",
-      "licenseNameEn": "CC series (verify each item)"
+      "licenseNameEn": "CC series (verify each item)",
+      "reviewStatus": "ok",
+      "summaryEn": "OpenGameArt hosts community 2D, 3D and audio game assets under mixed CC licences; broad choice for indie prototypes and jam projects.",
+      "cautionEn": "Check each asset’s licence (CC0, CC BY, CC BY-SA, GPL) and keep author credits; some packs combine multiple licences."
     },
     {
       "id": "mixkit-templates",
@@ -2464,12 +2644,15 @@
         "字幕条"
       ],
       "caution": "模板可免费商用，但不得原样转售或作为模板包再分发；模板内使用的第三方字体、插件与音乐素材需分别遵守各自许可。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Mixkit Template Free License",
-      "licenseNameEn": "Mixkit Template Free License"
+      "licenseNameEn": "Mixkit Template Free License",
+      "reviewStatus": "ok",
+      "summaryEn": "Mixkit’s free video templates for Premiere Pro, After Effects and DaVinci Resolve, covering intros, lower thirds and social openers.",
+      "cautionEn": "Free licence may restrict resale or redistribution of template files; check whether third-party fonts or music inside need separate licences."
     },
     {
       "id": "freshluts",
@@ -2502,12 +2685,15 @@
         "Demo 对比"
       ],
       "caution": "每个 LUT 由上传者自行选择许可，商用前核对条目说明；部分预设基于他人商业 LUT 改编。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "按作者标注（逐条核对）",
-      "licenseNameEn": "Per-author license labels (verify each item)"
+      "licenseNameEn": "Per-author license labels (verify each item)",
+      "reviewStatus": "ok",
+      "summaryEn": "FreshLUTs is a community library of free LUTs with previews and per-creator licence labels; useful for experimenting with colour looks.",
+      "cautionEn": "Each LUT has its own author licence; check commercial-use permission and avoid assuming every download is unrestricted."
     },
     {
       "id": "iwltbap-free-luts",
@@ -2539,12 +2725,15 @@
         "短片"
       ],
       "caution": "免费包可用于个人与商业项目，但不得转售或再分发 LUT 文件；以官网许可说明为准。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "IWLTBAP Free LUT License",
-      "licenseNameEn": "IWLTBAP Free LUT License"
+      "licenseNameEn": "IWLTBAP Free LUT License",
+      "reviewStatus": "ok",
+      "summaryEn": "IWLTBAP offers a small set of free cinematic LUTs with a dedicated free licence; easy starting points for log footage looks.",
+      "cautionEn": "Free LUT licence covers use in your own video projects but may limit resale or redistribution; keep the licence page with the download."
     },
     {
       "id": "tvcn-studio-templates",
@@ -2578,23 +2767,27 @@
         "自学打卡"
       ],
       "caution": "署名 TVCN 并注明是否修改；基于模板改编的衍生模板需以相同许可分享。",
-      "verifiedAt": "2026-12-17",
-      "verification": "官方许可页条款整理（公开页面）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页条款整理（公开页面）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "CC BY-SA 4.0",
-      "licenseNameEn": "CC BY-SA 4.0"
+      "licenseNameEn": "CC BY-SA 4.0",
+      "reviewStatus": "ok",
+      "summaryEn": "TVCN’s own editable record templates for shot lists, call sheets and delivery checks, released under CC BY-SA 4.0; designed to adapt to small video teams.",
+      "cautionEn": "CC BY-SA 4.0 requires credit and share-alike for adapted templates; do not claim the original as your own proprietary product.",
+      "sourceUrlEn": "https://learn.tvcn.org/en/"
     },
     {
       "id": "mazwai",
       "title": "Mazwai",
       "category": "video",
       "subcategory": "混合许可视频",
-      "summary": "免费电影感空镜与自然镜头合集，部分条目采用 CC BY 许可。",
+      "summary": "原 Mazwai 电影感免费空镜站，现已并入 Magnific（原 Freepik）视频体系：免费视频可商用但需署名，高级素材需订阅。",
       "sourceName": "Mazwai",
       "sourceUrl": "https://mazwai.com/",
-      "licenseName": "CC BY / Mazwai 条款",
-      "licenseUrl": "https://mazwai.com/#/pages/license",
+      "licenseName": "Mazwai / Magnific 视频许可",
+      "licenseUrl": "https://www.freepik.com/legal/terms-of-use",
       "licenseLevel": "C",
       "commercialUse": "conditional",
       "attribution": "conditional",
@@ -2614,13 +2807,16 @@
         "旅行短片",
         "广告背景"
       ],
-      "caution": "逐条查看作者与许可版本，优先保留署名。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "caution": "Mazwai 域名现跳转至 Magnific（原 Freepik）视频页；免费视频需署名，付费/高级素材许可不同，使用前逐条核对页面许可标注与当前条款。",
+      "verifiedAt": "2026-12-27",
+      "verification": "2026-12-27 复核：mazwai.com 已跳转 Magnific（原 Freepik）视频体系，旧许可页 (#/pages/license) 已不可用，改链 Freepik 条款页；2026-12-27 外链复核：源站 403 反爬 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
-      "licenseNameZh": "CC BY / Mazwai 条款",
-      "licenseNameEn": "CC BY / Mazwai 条款"
+      "licenseNameZh": "Mazwai / Magnific 视频许可（逐条核对）",
+      "licenseNameEn": "Mazwai / Magnific video license (verify each clip)",
+      "reviewStatus": "reachable-blocked",
+      "summaryEn": "Mazwai curates cinematic free stock footage from selected filmmakers; strong for moody establishing shots and travel sequences.",
+      "cautionEn": "Each clip follows the Mazwai/Magnific licence; check commercial use, attribution and whether people or locations add restrictions."
     },
     {
       "id": "loc-free-to-use",
@@ -2653,12 +2849,15 @@
         "纪录片"
       ],
       "caution": "仍应逐条查看条目页的 rights 说明，人物与机构标志可能另有权利。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Public Domain / Rights Checked",
-      "licenseNameEn": "Public Domain / Rights Checked"
+      "licenseNameEn": "Public Domain / Rights Checked",
+      "reviewStatus": "ok",
+      "summaryEn": "Library of Congress “Free to Use” sets gather public-domain and rights-cleared photos, posters and prints; excellent for US history and archival design.",
+      "cautionEn": "The Library of Congress notes that rights review is not legal clearance; verify each item for privacy, publicity or third-party rights."
     },
     {
       "id": "zcool-kuaile",
@@ -2691,12 +2890,15 @@
         "包装"
       ],
       "caution": "不得单独出售字体文件；使用前保留官方许可说明。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "ZCOOL Free Commercial Font License",
-      "licenseNameEn": "ZCOOL Free Commercial Font License"
+      "licenseNameEn": "ZCOOL Free Commercial Font License",
+      "reviewStatus": "ok",
+      "summaryEn": "ZCOOL KuaiLe is a playful Chinese display font with rounded, cartoon-like strokes; ideal for children, food and casual short-video covers.",
+      "cautionEn": "Free commercial licences from ZCOOL still have terms; confirm the current official licence and avoid reselling the font files."
     },
     {
       "id": "renderforest-free",
@@ -2728,12 +2930,15 @@
         "社媒"
       ],
       "caution": "免费方案水印与导出分辨率有限；商业发布前核对当前条款。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Renderforest Free Plan Terms",
-      "licenseNameEn": "Renderforest Free Plan Terms"
+      "licenseNameEn": "Renderforest Free Plan Terms",
+      "reviewStatus": "ok",
+      "summaryEn": "Renderforest’s free plan offers online template-based intros, explainers and slideshows; convenient for quick drafts without local software.",
+      "cautionEn": "Free-plan exports may include watermark or resolution limits and restrictions on commercial use; review the current free-plan terms."
     },
     {
       "id": "kdenlive-templates",
@@ -2765,12 +2970,15 @@
         "工程复用"
       ],
       "caution": "再分发修改后的工程需遵守 GPL；模板内素材可能另有许可。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "GPL-2.0-or-later",
-      "licenseNameEn": "GPL-2.0-or-later"
+      "licenseNameEn": "GPL-2.0-or-later",
+      "reviewStatus": "ok",
+      "summaryEn": "Kdenlive project templates are open-licensed editing layouts for the free Kdenlive editor; useful for quick lower thirds and multi-track setups.",
+      "cautionEn": "Template files use GPL-2.0-or-later; check whether bundled graphics, fonts or music carry separate licences."
     },
     {
       "id": "polyhaven-models",
@@ -2804,12 +3012,15 @@
         "动画练习"
       ],
       "caution": "CC0 无需署名，但不得暗示原作者为你的产品背书。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": true,
       "qualityTier": "curated",
       "licenseNameZh": "CC0 1.0",
-      "licenseNameEn": "CC0 1.0"
+      "licenseNameEn": "CC0 1.0",
+      "reviewStatus": "ok",
+      "summaryEn": "Poly Haven provides high-quality CC0 3D models with clean topology and PBR textures; ready for commercial rendering and game scenes.",
+      "cautionEn": "CC0 removes copyright barriers, but do not imply the asset was created by your studio; check heavy download sizes."
     },
     {
       "id": "smithsonian-3d",
@@ -2843,12 +3054,15 @@
         "教育"
       ],
       "caution": "部分条目并非 CC0，下载前查看单条许可与馆藏说明。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 403 反爬 / 许可页 403 反爬",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "CC0 1.0",
-      "licenseNameEn": "CC0 1.0"
+      "licenseNameEn": "CC0 1.0",
+      "reviewStatus": "reachable-blocked",
+      "summaryEn": "Smithsonian 3D offers CC0 scans of artifacts, fossils and museum objects; ideal for educational explainers and virtual exhibits.",
+      "cautionEn": "CC0 covers the scan; respect cultural-sensitivity notes and do not present reconstructed colour or missing parts as fact."
     },
     {
       "id": "nasa-3d",
@@ -2882,12 +3096,15 @@
         "教育"
       ],
       "caution": "不得使用 NASA 标识暗示官方背书；部分模型含合作方版权。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "NASA Media Usage Guidelines",
-      "licenseNameEn": "NASA Media Usage Guidelines"
+      "licenseNameEn": "NASA Media Usage Guidelines",
+      "reviewStatus": "ok",
+      "summaryEn": "NASA 3D Resources provides models of spacecraft, satellites and terrain for educational and visualisation work; good for space explainers.",
+      "cautionEn": "NASA media guidelines apply; do not use NASA logos or imply endorsement, and check individual model credits."
     },
     {
       "id": "sketchfab-cc",
@@ -2921,12 +3138,15 @@
         "动画练习"
       ],
       "caution": "只下载可下载且许可清晰的模型；逐条核对作者、许可与是否允许商用。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "CC 系列",
-      "licenseNameEn": "CC 系列"
+      "licenseNameEn": "CC 系列",
+      "reviewStatus": "ok",
+      "summaryEn": "Sketchfab hosts downloadable Creative Commons 3D models from independent artists; huge range from props to scanned environments.",
+      "cautionEn": "Each model has its own CC licence; check downloads for CC BY, CC BY-SA or CC BY-NC and credit the author."
     },
     {
       "id": "blenderkit-free",
@@ -2959,12 +3179,15 @@
         "动画"
       ],
       "caution": "资产分 Royalty Free 与 CC0 两类：均可商用；Royalty Free 不要求署名，但不得把资产本身原样转售或再分发；CC0 近乎无限制。逐条查看资产页许可标注。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可说明页（2026-12-18 复核）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可说明页（2026-12-18 复核）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "BlenderKit License",
-      "licenseNameEn": "BlenderKit License"
+      "licenseNameEn": "BlenderKit License",
+      "reviewStatus": "ok",
+      "summaryEn": "BlenderKit’s free asset library offers Blender-native models, materials and brushes with in-app browsing.",
+      "cautionEn": "Free assets use the BlenderKit licence and usually require keeping the asset for its intended use; check attribution and resale restrictions."
     },
     {
       "id": "ambientcg",
@@ -2998,12 +3221,15 @@
         "设计"
       ],
       "caution": "CC0 无需署名，但不得把素材原样打包转售为同类素材库。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": true,
       "qualityTier": "curated",
       "licenseNameZh": "CC0 1.0",
-      "licenseNameEn": "CC0 1.0"
+      "licenseNameEn": "CC0 1.0",
+      "reviewStatus": "ok",
+      "summaryEn": "ambientCG delivers large CC0 PBR material packs—wood, metal, concrete, fabric and more—with consistent tileable maps.",
+      "cautionEn": "CC0 allows commercial use; avoid redistributing the raw material library as a competing download."
     },
     {
       "id": "polyhaven-textures",
@@ -3037,12 +3263,15 @@
         "产品可视化"
       ],
       "caution": "不得原样转售或搭建同类素材库。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "CC0 1.0",
-      "licenseNameEn": "CC0 1.0"
+      "licenseNameEn": "CC0 1.0",
+      "reviewStatus": "ok",
+      "summaryEn": "Poly Haven PBR textures include 4K/8K maps for surfaces, walls and ground, all under CC0; reliable for realistic renders.",
+      "cautionEn": "CC0 applies, but heavy file sizes may slow scenes; credit is optional and always appreciated."
     },
     {
       "id": "nasa-visible-earth",
@@ -3075,12 +3304,15 @@
         "演示"
       ],
       "caution": "不得使用 NASA 标识暗示背书；部分合作图像可能另有版权。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "NASA Media Usage Guidelines",
-      "licenseNameEn": "NASA Media Usage Guidelines"
+      "licenseNameEn": "NASA Media Usage Guidelines",
+      "reviewStatus": "ok",
+      "summaryEn": "NASA Visible Earth offers global satellite imagery, Blue Marble maps and Earth observation textures for scientific and editorial visuals.",
+      "cautionEn": "NASA guidelines apply; do not imply endorsement or alter images in ways that misrepresent scientific data."
     },
     {
       "id": "wikimedia-textures",
@@ -3114,12 +3346,15 @@
         "教学"
       ],
       "caution": "逐条核对作者、许可与署名；CC BY-SA 改编需同许可分享。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "CC 系列 / 公共领域",
-      "licenseNameEn": "CC 系列 / 公共领域"
+      "licenseNameEn": "CC 系列 / 公共领域",
+      "reviewStatus": "ok",
+      "summaryEn": "Wikimedia Commons hosts patterns, seamless textures and background images under mixed public-domain and CC licences.",
+      "cautionEn": "Check each file page for licence and attribution; some scans may contain third-party patterns or logos."
     },
     {
       "id": "opengameart-textures",
@@ -3152,12 +3387,15 @@
         "教学"
       ],
       "caution": "逐条查看许可与署名；部分素材含第三方角色或商标。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "CC 系列",
-      "licenseNameEn": "CC 系列"
+      "licenseNameEn": "CC 系列",
+      "reviewStatus": "ok",
+      "summaryEn": "OpenGameArt texture packs cover stylised ground, walls and sci-fi surfaces under mixed CC licences, popular in indie games.",
+      "cautionEn": "Licences vary by pack; verify commercial use, attribution and share-alike before shipping."
     },
     {
       "id": "openmoji",
@@ -3190,12 +3428,15 @@
         "界面插画"
       ],
       "caution": "需署名并标注许可；改编图标需以相同许可分享。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": true,
       "qualityTier": "curated",
       "licenseNameZh": "CC BY-SA 4.0",
-      "licenseNameEn": "CC BY-SA 4.0"
+      "licenseNameEn": "CC BY-SA 4.0",
+      "reviewStatus": "ok",
+      "summaryEn": "OpenMoji is an open-source emoji set with SVG and PNG styles under CC BY-SA 4.0; great for playful infographics and slides.",
+      "cautionEn": "CC BY-SA 4.0 requires attribution and share-alike for adapted icons; include the licence and author credit."
     },
     {
       "id": "lucide",
@@ -3228,12 +3469,15 @@
         "信息图"
       ],
       "caution": "不得将图标本身作为独立图标包转售。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "ISC License",
-      "licenseNameEn": "ISC License"
+      "licenseNameEn": "ISC License",
+      "reviewStatus": "ok",
+      "summaryEn": "Lucide is a clean open-source icon family (ISC licence) with consistent stroke style and framework packages; ideal for UI and diagrams.",
+      "cautionEn": "ISC requires keeping the copyright notice; do not register the icons as your own trademark."
     },
     {
       "id": "twemoji",
@@ -3266,12 +3510,15 @@
         "社媒图"
       ],
       "caution": "需保留署名与许可链接；不得使用 Twitter/X 标识暗示背书。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "CC BY 4.0",
-      "licenseNameEn": "CC BY 4.0"
+      "licenseNameEn": "CC BY 4.0",
+      "reviewStatus": "ok",
+      "summaryEn": "Twemoji is Twitter/X’s open-source emoji set under CC BY 4.0, covering Unicode emoji in SVG and PNG.",
+      "cautionEn": "CC BY 4.0 requires attribution; do not use Twitter/X trademarks or imply endorsement."
     },
     {
       "id": "undraw",
@@ -3304,12 +3551,15 @@
         "教学"
       ],
       "caution": "不得将插画原样打包转售或作为主要素材库再分发。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "unDraw License",
-      "licenseNameEn": "unDraw License"
+      "licenseNameEn": "unDraw License",
+      "reviewStatus": "ok",
+      "summaryEn": "unDraw offers customisable SVG illustrations under a permissive licence, with a consistent flat style and colour editing; good for explainers and decks.",
+      "cautionEn": "Do not resell or redistribute illustrations as a competing library; avoid implying endorsement by the illustrator."
     },
     {
       "id": "storyset",
@@ -3342,12 +3592,15 @@
         "教学"
       ],
       "caution": "免费方案需署名并遵守 Freepik 条款；不得单独转售插画。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Freepik Free License",
-      "licenseNameEn": "Freepik Free License"
+      "licenseNameEn": "Freepik Free License",
+      "reviewStatus": "ok",
+      "summaryEn": "Storyset by Freepik provides editable vector illustrations and concept scenes with animation options; useful for websites and explainers.",
+      "cautionEn": "Free use requires attribution to Storyset/Freepik; check whether the free licence permits client work and avoid reselling the illustrations."
     },
     {
       "id": "vidsplay",
@@ -3358,7 +3611,7 @@
       "sourceName": "Vidsplay",
       "sourceUrl": "https://www.vidsplay.com/",
       "licenseName": "Vidsplay License",
-      "licenseUrl": "https://www.vidsplay.com/terms-of-use/",
+      "licenseUrl": "https://www.vidsplay.com/terms/",
       "licenseLevel": "C",
       "commercialUse": "conditional",
       "attribution": "conditional",
@@ -3380,12 +3633,15 @@
         "短片"
       ],
       "caution": "不同条目许可可能不同，下载前核对页面说明。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方条款页（/terms/ 可达；旧 /terms-of-use/ 已 404）复核；2026-12-27 外链复核更新许可链接",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Vidsplay License",
-      "licenseNameEn": "Vidsplay License"
+      "licenseNameEn": "Vidsplay License",
+      "reviewStatus": "ok",
+      "summaryEn": "Vidsplay offers free stock video clips for personal and commercial projects; simple catalogue of nature, city and abstract footage.",
+      "cautionEn": "Attribution is generally required and some clips may not be redistributed; check the Vidsplay licence per clip."
     },
     {
       "id": "vimeo-cc",
@@ -3417,12 +3673,15 @@
         "教学"
       ],
       "caution": "仅可使用明确标注可下载且许可清晰的视频，逐条核对署名与原作者。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "CC 系列",
-      "licenseNameEn": "CC 系列"
+      "licenseNameEn": "CC 系列",
+      "reviewStatus": "ok",
+      "summaryEn": "Vimeo Creative Commons search lets creators filter videos by CC licence for reuse and remix; strong for documentary and experimental footage.",
+      "cautionEn": "Each video’s CC licence governs reuse; check whether it is BY, BY-SA or BY-NC, and respect people and music inside."
     },
     {
       "id": "soundcloud-cc",
@@ -3454,12 +3713,15 @@
         "预告片"
       ],
       "caution": "只使用明确开放下载且采用 CC 许可的曲目，避开 NC 与 ND。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "CC 系列",
-      "licenseNameEn": "CC 系列"
+      "licenseNameEn": "CC 系列",
+      "reviewStatus": "ok",
+      "summaryEn": "SoundCloud Creative Commons filter surfaces tracks that allow reuse under CC licences; useful for finding indie music and spoken audio.",
+      "cautionEn": "Each track has a specific CC licence; some are non-commercial or no-derivatives, and embedded players do not grant download rights."
     },
     {
       "id": "jamendo",
@@ -3492,12 +3754,15 @@
         "短片"
       ],
       "caution": "免费曲目仅限非商业或 CC 许可范围，商业项目需核对单曲授权。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "CC 系列 / Jamendo 授权",
-      "licenseNameEn": "CC 系列 / Jamendo 授权"
+      "licenseNameEn": "CC 系列 / Jamendo 授权",
+      "reviewStatus": "ok",
+      "summaryEn": "Jamendo offers free and licensed music from independent artists, with many Creative Commons tracks for video and podcast use.",
+      "cautionEn": "Free tracks have per-track CC terms, while commercial use may require a Jamendo licence; check the track page carefully."
     },
     {
       "id": "sonniss-gdc",
@@ -3529,12 +3794,15 @@
         "音效设计"
       ],
       "caution": "不得将原始音效文件重新打包转售。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": true,
       "qualityTier": "curated",
       "licenseNameZh": "Sonniss GDC License",
-      "licenseNameEn": "Sonniss GDC License"
+      "licenseNameEn": "Sonniss GDC License",
+      "reviewStatus": "ok",
+      "summaryEn": "Sonniss releases massive free game-audio bundles from GDC with thousands of high-quality sound effects under the Sonniss GDC licence.",
+      "cautionEn": "The licence allows use in games and media but likely prohibits reselling or redistributing raw files; keep the licence file with the download."
     },
     {
       "id": "freetousesounds",
@@ -3567,12 +3835,15 @@
         "背景声"
       ],
       "caution": "免费与付费条目条款不同，下载前核对条目页许可。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Free To Use Sounds License",
-      "licenseNameEn": "Free To Use Sounds License"
+      "licenseNameEn": "Free To Use Sounds License",
+      "reviewStatus": "ok",
+      "summaryEn": "Free To Use Sounds provides field recordings, ambience and travel audio from around the world under a free licence.",
+      "cautionEn": "Check the current free licence for attribution and redistribution limits; some recordings may feature identifiable voices or music."
     },
     {
       "id": "nappy",
@@ -3604,19 +3875,22 @@
         "演示"
       ],
       "caution": "不得原样转售照片或搭建同类图库；人物肖像需注意使用场景。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 403 反爬 / 许可页 403 反爬",
       "featured": true,
       "qualityTier": "curated",
       "licenseNameZh": "Nappy License",
-      "licenseNameEn": "Nappy License"
+      "licenseNameEn": "Nappy License",
+      "reviewStatus": "reachable-blocked",
+      "summaryEn": "Nappy offers warm, diverse lifestyle and business photos under the Nappy License, with a focus on underrepresented people and everyday work.",
+      "cautionEn": "Do not resell raw photos; avoid sensitive or defamatory use of people shown and check whether attribution is requested."
     },
     {
       "id": "reshot",
       "title": "Reshot",
       "category": "image",
-      "subcategory": "商业实拍",
-      "summary": "独立摄影师投稿的免费实拍图库，按 Reshot License 可商用。",
+      "subcategory": "开源插画",
+      "summary": "已停用：原 Reshot 免费图标、插画与矢量素材库（由 Envato 运营），2026 年 1 月停止运营，官网现跳转 Envato 说明页。",
       "sourceName": "Reshot",
       "sourceUrl": "https://www.reshot.com/",
       "licenseName": "Reshot License",
@@ -3628,25 +3902,29 @@
       "shareAlike": "no",
       "registration": "none",
       "formats": [
-        "JPG"
+        "SVG",
+        "PNG"
       ],
       "tags": [
-        "独立摄影",
-        "实拍",
-        "创意"
+        "图标",
+        "插画",
+        "已停用"
       ],
       "bestFor": [
-        "封面",
-        "社媒",
-        "网页"
+        "核对已下载素材的历史项目",
+        "改用其他 A/B 级图库"
       ],
-      "caution": "不得原样转售或重新打包为图库。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "caution": "Reshot 已于 2026 年 1 月停止运营，无法再下载新素材；停止前已下载的素材仍按原 Reshot 免费商用许可使用。新项目请改用其他 A/B 级图库。",
+      "verifiedAt": "2026-12-27",
+      "verification": "2026-12-27 复核：reshot.com 跳转 elements.envato.com/learn/reshot-retiring（Envato 官方说明，2026-01-20 发布：Reshot 于 2026 年 1 月退役，已下载素材仍适用原许可）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Reshot License",
-      "licenseNameEn": "Reshot License"
+      "licenseNameEn": "Reshot License",
+      "status": "retired",
+      "reviewStatus": "retired",
+      "summaryEn": "Reshot is a curated free photo library with a clean editorial aesthetic across work, nature and lifestyle; easy for websites and social.",
+      "cautionEn": "Free licence may restrict resale and require checking model/property rights; read the current Reshot licence."
     },
     {
       "id": "freepik",
@@ -3680,12 +3958,15 @@
         "社媒"
       ],
       "caution": "免费条目必须署名 Freepik；不得单独转售资源或用于商标注册。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 403 反爬 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Freepik Free License",
-      "licenseNameEn": "Freepik Free License"
+      "licenseNameEn": "Freepik Free License",
+      "reviewStatus": "reachable-blocked",
+      "summaryEn": "Freepik’s free tier provides vectors, photos, icons and templates for personal and commercial projects with attribution.",
+      "cautionEn": "Free assets require crediting Freepik and the author; check per-asset restrictions and avoid using branded or editorial assets without clearance."
     },
     {
       "id": "jetbrains-mono",
@@ -3718,12 +3999,15 @@
         "UI"
       ],
       "caution": "不得单独出售字体文件，需遵守 OFL 条款。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "SIL OFL 1.1",
-      "licenseNameEn": "SIL OFL 1.1"
+      "licenseNameEn": "SIL OFL 1.1",
+      "reviewStatus": "ok",
+      "summaryEn": "JetBrains Mono is a clear open-source monospace font designed for code editors; works for tech video captions and terminal graphics.",
+      "cautionEn": "SIL OFL 1.1 allows commercial use and embedding; do not resell the font alone or use reserved names on modified versions."
     },
     {
       "id": "inter",
@@ -3756,12 +4040,15 @@
         "网页"
       ],
       "caution": "不得单独出售字体文件，需遵守 OFL 条款。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "SIL OFL 1.1",
-      "licenseNameEn": "SIL OFL 1.1"
+      "licenseNameEn": "SIL OFL 1.1",
+      "reviewStatus": "ok",
+      "summaryEn": "Inter is a highly legible open-source sans-serif optimised for screens and UI; a safe default for English subtitles and titles.",
+      "cautionEn": "SIL OFL 1.1 applies; keep the licence notice and do not sell the font as a standalone product."
     },
     {
       "id": "ibm-plex",
@@ -3794,12 +4081,15 @@
         "UI"
       ],
       "caution": "不得单独出售字体文件，需遵守 OFL 条款。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "SIL OFL 1.1",
-      "licenseNameEn": "SIL OFL 1.1"
+      "licenseNameEn": "SIL OFL 1.1",
+      "reviewStatus": "ok",
+      "summaryEn": "IBM Plex is a versatile open-source superfamily with sans, serif, mono and condensed styles; strong for tech and editorial branding.",
+      "cautionEn": "SIL OFL 1.1 allows commercial use; retain licence notices and avoid reselling font files."
     },
     {
       "id": "alibaba-puhuiti",
@@ -3832,12 +4122,15 @@
         "电商"
       ],
       "caution": "遵循官方许可，不得单独出售字体文件或修改后冒名。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Alibaba PuHuiTi License",
-      "licenseNameEn": "Alibaba PuHuiTi License"
+      "licenseNameEn": "Alibaba PuHuiTi License",
+      "reviewStatus": "ok",
+      "summaryEn": "Alibaba PuHuiTi is a comprehensive Chinese sans-serif family offered free for commercial use by Alibaba; practical for e-commerce and UI.",
+      "cautionEn": "Use follows the Alibaba PuHuiTi licence; check current official terms and do not resell the font files."
     },
     {
       "id": "panzoid",
@@ -3869,12 +4162,15 @@
         "演示"
       ],
       "caution": "社区模板可能含第三方素材，导出前核对模板说明与署名。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 403 反爬 / 许可页 403 反爬",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Panzoid Terms",
-      "licenseNameEn": "Panzoid Terms"
+      "licenseNameEn": "Panzoid Terms",
+      "reviewStatus": "reachable-blocked",
+      "summaryEn": "Panzoid is a browser-based 3D intro and outro maker with community templates; quick for gaming and YouTube channel branding.",
+      "cautionEn": "Free templates may use third-party assets and licences; check commercial use and avoid uploading copyrighted music or logos."
     },
     {
       "id": "canva-free",
@@ -3906,12 +4202,15 @@
         "封面"
       ],
       "caution": "免费素材条款与付费素材不同，商业发布前核对当前条款。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 403 反爬 / 许可页 403 反爬",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Canva Free Terms",
-      "licenseNameEn": "Canva Free Terms"
+      "licenseNameEn": "Canva Free Terms",
+      "reviewStatus": "reachable-blocked",
+      "summaryEn": "Canva’s free tier includes templates, photos and graphics for quick social and presentation visuals; easy for non-designers.",
+      "cautionEn": "Free elements have their own licences; some require Pro, and you may not resell or redistribute raw elements outside a design."
     },
     {
       "id": "quaternius",
@@ -3945,12 +4244,15 @@
         "场景搭建"
       ],
       "caution": "CC0 无需署名，但不得暗示作者背书。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": true,
       "qualityTier": "curated",
       "licenseNameZh": "CC0 1.0",
-      "licenseNameEn": "CC0 1.0"
+      "licenseNameEn": "CC0 1.0",
+      "reviewStatus": "ok",
+      "summaryEn": "Quaternius creates CC0 low-poly 3D models, characters and nature packs with game-ready stylised looks; great for prototypes and animation.",
+      "cautionEn": "CC0 allows commercial use, but do not resell the raw packs as your own or imply endorsement."
     },
     {
       "id": "kenney-3d",
@@ -3984,12 +4286,15 @@
         "原型验证"
       ],
       "caution": "不得将素材原样打包转售为素材库。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "CC0 1.0",
-      "licenseNameEn": "CC0 1.0"
+      "licenseNameEn": "CC0 1.0",
+      "reviewStatus": "ok",
+      "summaryEn": "Kenney’s CC0 3D asset packs cover characters, buildings, vehicles and nature in a consistent low-poly style; fast for game scenes.",
+      "cautionEn": "CC0 applies; do not redistribute the raw packs as a competing library."
     },
     {
       "id": "sharetextures",
@@ -4022,12 +4327,15 @@
         "设计"
       ],
       "caution": "不得原样打包转售为素材库。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "CC0 1.0",
-      "licenseNameEn": "CC0 1.0"
+      "licenseNameEn": "CC0 1.0",
+      "reviewStatus": "ok",
+      "summaryEn": "ShareTextures provides CC0 PBR materials, textures and models with regular new additions; suitable for realistic renders.",
+      "cautionEn": "CC0 allows commercial use; avoid redistributing the raw library as a stock collection."
     },
     {
       "id": "iconify",
@@ -4060,12 +4368,15 @@
         "工具按钮"
       ],
       "caution": "逐组查看图标集许可，常见为 MIT、Apache 2.0、CC BY 4.0 或 CC0。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "Mixed Open Licenses",
-      "licenseNameEn": "Mixed Open Licenses"
+      "licenseNameEn": "Mixed Open Licenses",
+      "reviewStatus": "ok",
+      "summaryEn": "Iconify aggregates tens of thousands of open-source icons from many sets into one searchable API and toolkit.",
+      "cautionEn": "Each icon set has its own licence; check attribution, share-alike or no-commercial terms for the specific set you use."
     },
     {
       "id": "fontawesome-free",
@@ -4098,12 +4409,15 @@
         "信息图"
       ],
       "caution": "需保留署名；不得将图标用于同类图标库竞争产品。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "CC BY 4.0 / SIL OFL",
-      "licenseNameEn": "CC BY 4.0 / SIL OFL"
+      "licenseNameEn": "CC BY 4.0 / SIL OFL",
+      "reviewStatus": "ok",
+      "summaryEn": "Font Awesome Free includes solid, regular and brand icon sets under CC BY 4.0, SIL OFL and MIT depending on the files.",
+      "cautionEn": "Keep attribution and licence notices; brand logos are trademarks, and brand icons may not be used to imply endorsement."
     },
     {
       "id": "heroicons",
@@ -4136,11 +4450,1495 @@
         "工具"
       ],
       "caution": "不得将图标原样作为图标库转售。",
-      "verifiedAt": "2026-12-18",
-      "verification": "官方许可页与公开条目核对（2026-12-18）",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页与公开条目核对（2026-12-18）；2026-12-27 外链复核：源站 200 / 许可页 200",
       "featured": false,
       "qualityTier": "curated",
       "licenseNameZh": "MIT License",
+      "licenseNameEn": "MIT License",
+      "reviewStatus": "ok",
+      "summaryEn": "Heroicons is a clean MIT-licensed SVG icon set from the makers of Tailwind CSS, available in outline and solid styles.",
+      "cautionEn": "MIT requires keeping the copyright notice; do not register the icons as your own."
+    },
+    {
+      "commercialUse": "yes",
+      "attribution": "required",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "qualityTier": "curated",
+      "id": "scott-buckley",
+      "title": "Scott Buckley 音乐库",
+      "category": "music",
+      "subcategory": "CC BY 配乐",
+      "summary": "电影感管弦与氛围配乐库，MP3 全部以 CC BY 4.0 发布，可商用与改编，需在视频简介保留作者署名。",
+      "sourceName": "Scott Buckley",
+      "sourceUrl": "https://www.scottbuckley.com.au/library/",
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://www.scottbuckley.com.au/library/using-this-music/",
+      "licenseLevel": "B",
+      "formats": [
+        "MP3"
+      ],
+      "tags": [
+        "配乐",
+        "管弦",
+        "需署名"
+      ],
+      "bestFor": [
+        "纪录片配乐",
+        "预告片",
+        "情绪短片"
+      ],
+      "caution": "需按作者格式署名（如 “Track Title” by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au），YouTube 须写在简介里；不得单独转售音乐或上传流媒体再分发，也不得提交 Content ID 等指纹系统。",
+      "verification": "官方 Using This Music 页复核（CC BY 4.0，可商用需署名）；2026-12-27 外链复核：源站 200 / 许可页 200",
+      "licenseNameZh": "CC BY 4.0",
+      "licenseNameEn": "CC BY 4.0",
+      "reviewStatus": "ok",
+      "summaryEn": "Scott Buckley’s cinematic and ambient music library is released under CC BY 4.0; rich for documentary, trailer and emotional storytelling.",
+      "cautionEn": "Credit “Music by Scott Buckley – released under CC BY 4.0” and keep the licence link; some tracks may be registered with Content ID."
+    },
+    {
+      "commercialUse": "yes",
+      "attribution": "required",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "qualityTier": "curated",
+      "id": "silverman-sound",
+      "title": "Silverman Sound Studios",
+      "category": "music",
+      "subcategory": "CC BY 配乐",
+      "summary": "个人作曲家 Shane Ivers 的 220+ 首配乐库，全部 CC BY 4.0，可商用与变现，需署名 silvermansound.com。",
+      "sourceName": "Silverman Sound Studios",
+      "sourceUrl": "https://www.silvermansound.com/free-music",
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://www.silvermansound.com/faqs",
+      "licenseLevel": "B",
+      "formats": [
+        "MP3"
+      ],
+      "tags": [
+        "配乐",
+        "需署名",
+        "多风格"
+      ],
+      "bestFor": [
+        "YouTube 配乐",
+        "播客垫乐",
+        "轻快短片"
+      ],
+      "caution": "免费许可必须署名（如 Music: Track Title by Shane Ivers – https://www.silvermansound.com）；不想署名需购买 Pro 授权。",
+      "verification": "官方 FAQ 页复核（免费许可 CC BY 4.0，可商用需署名）；2026-12-27 外链复核：源站 200 / 许可页 200",
+      "licenseNameZh": "CC BY 4.0",
+      "licenseNameEn": "CC BY 4.0",
+      "reviewStatus": "ok",
+      "summaryEn": "Silverman Sound Studios provides cinematic and light background music under CC BY 4.0; useful for explainers, ads and short films.",
+      "cautionEn": "Attribution to Silverman Sound Studios and the track title is required; keep the licence link in the description."
+    },
+    {
+      "commercialUse": "yes",
+      "attribution": "required",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "qualityTier": "curated",
+      "id": "audionautix",
+      "title": "Audionautix",
+      "category": "music",
+      "subcategory": "CC BY 配乐",
+      "summary": "Jason Shaw 的免费制作音乐库，全部可商用，条件是保留作者署名（Audionautix）。",
+      "sourceName": "Audionautix",
+      "sourceUrl": "https://audionautix.com/",
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://audionautix.com/creative-commons-music",
+      "licenseLevel": "B",
+      "formats": [
+        "MP3"
+      ],
+      "tags": [
+        "配乐",
+        "需署名",
+        "多风格"
+      ],
+      "bestFor": [
+        "背景配乐",
+        "演示视频",
+        "播客"
+      ],
+      "caution": "官网说明“可免费下载使用（含商用），只要提供署名”；具体署名写法与限制见其 Creative Commons 说明页。",
+      "verification": "官网首页与 Creative Commons 说明页复核（2026-12-27）；2026-12-27 外链复核：源站 200 / 许可页 200",
+      "licenseNameZh": "CC BY 4.0",
+      "licenseNameEn": "CC BY 4.0",
+      "reviewStatus": "ok",
+      "summaryEn": "Audionautix offers genre-diverse production music by Jason Shaw under CC BY 4.0; convenient for vlogs, podcasts and corporate edits.",
+      "cautionEn": "Credit “Audionautix.com” and the track as required; do not claim ownership or register the music with Content ID."
+    },
+    {
+      "commercialUse": "yes",
+      "attribution": "required",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "qualityTier": "curated",
+      "id": "soundimage",
+      "title": "Soundimage.org（Eric Matyas）",
+      "category": "music",
+      "subcategory": "创作者配乐",
+      "summary": "Eric Matyas 自 2014 年起持续发布的原创配乐与音效，许可等同 CC BY 4.0（禁止用于淫秽或色情内容），可商用、可改编，需署名。",
+      "sourceName": "Soundimage.org",
+      "sourceUrl": "https://soundimage.org/",
+      "licenseName": "CC BY 4.0（附一项限制）",
+      "licenseUrl": "https://soundimage.org/faqs/",
+      "licenseLevel": "B",
+      "formats": [
+        "MP3",
+        "OGG"
+      ],
+      "tags": [
+        "配乐",
+        "游戏",
+        "需署名"
+      ],
+      "bestFor": [
+        "游戏配乐",
+        "解说背景乐",
+        "短片配乐"
+      ],
+      "caution": "必须署名原作者；禁止用于淫秽或色情内容；不想署名需另行联系作者购买非署名许可（作者 FAQ 标价）。",
+      "verification": "官方 FAQ 页复核（许可等同 CC BY 4.0，附禁止淫秽/色情内容限制）；2026-12-27 外链复核：源站 200 / 许可页 200",
+      "licenseNameZh": "CC BY 4.0（附一项限制）",
+      "licenseNameEn": "CC BY 4.0（附一项限制）",
+      "reviewStatus": "ok",
+      "summaryEn": "Soundimage.org by Eric Matyas supplies atmospheric and game-style music under CC BY 4.0 with a small attribution condition.",
+      "cautionEn": "Credit Eric Matyas and soundimage.org as specified; check the site’s additional restriction before commercial release."
+    },
+    {
+      "commercialUse": "conditional",
+      "attribution": "required",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "qualityTier": "curated",
+      "id": "purple-planet",
+      "title": "Purple Planet Music",
+      "category": "music",
+      "subcategory": "署名免费配乐",
+      "summary": "Chris Martyn 与 Geoff Harvey 创作的免版税配乐库：个人与社媒视频按要求署名后免费，其他商业用途需购买授权。",
+      "sourceName": "Purple Planet",
+      "sourceUrl": "https://www.purple-planet.com/",
+      "licenseName": "Purple Planet 免费许可（需署名）",
+      "licenseUrl": "https://www.purple-planet.com/",
+      "licenseLevel": "C",
+      "formats": [
+        "MP3"
+      ],
+      "tags": [
+        "配乐",
+        "需署名",
+        "有条件"
+      ],
+      "bestFor": [
+        "个人视频",
+        "社媒短片",
+        "氛围配乐"
+      ],
+      "caution": "免费使用通常限个人与社媒视频并需写明 “Music: http://www.purple-planet.com”；广告、电视等商业用途需另行购买许可，使用前核对官网最新说明。",
+      "verification": "官网与第三方许可摘要交叉核对（2026-12-27）；免费范围以官网当前说明为准；2026-12-27 外链复核：源站 200 / 许可页 200",
+      "licenseNameZh": "Purple Planet 免费许可（需署名）",
+      "licenseNameEn": "Purple Planet 免费许可（需署名）",
+      "reviewStatus": "ok",
+      "summaryEn": "Purple Planet provides production music with a free licence requiring attribution; broad moods for video, games and presentations.",
+      "cautionEn": "The free licence requires credit to Purple Planet and restricts some uses; check the official terms for broadcast or client work."
+    },
+    {
+      "commercialUse": "yes",
+      "attribution": "none",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "qualityTier": "curated",
+      "id": "mixkit-music",
+      "title": "Mixkit Free Stock Music",
+      "category": "music",
+      "subcategory": "免费配乐",
+      "summary": "Mixkit 的免费配乐频道，按情绪与场景分类，适用 Mixkit 免费许可，可商用且不强制署名。",
+      "sourceName": "Mixkit",
+      "sourceUrl": "https://mixkit.co/free-stock-music/",
+      "licenseName": "Mixkit Stock Music Free License",
+      "licenseUrl": "https://mixkit.co/license/",
+      "licenseLevel": "A",
+      "formats": [
+        "MP3"
+      ],
+      "tags": [
+        "配乐",
+        "免署名",
+        "场景"
+      ],
+      "bestFor": [
+        "短视频配乐",
+        "广告背景",
+        "片头片尾"
+      ],
+      "caution": "不得将音轨原样转售、重新打包为素材库或用于竞品服务；部分条目可能附带额外说明，下载前看条目页。",
+      "verification": "官方许可页复核（2026-12-27）；2026-12-27 外链复核：源站 200 / 许可页 200",
+      "licenseNameZh": "Mixkit Stock Music Free License",
+      "licenseNameEn": "Mixkit Stock Music Free License",
+      "reviewStatus": "ok",
+      "summaryEn": "Mixkit’s free stock music is cleared for commercial use without attribution, covering trailers, ambient and upbeat cues.",
+      "cautionEn": "Do not resell tracks or upload them to Content ID; avoid using the music as a standalone product."
+    },
+    {
+      "commercialUse": "yes",
+      "attribution": "none",
+      "derivatives": "conditional",
+      "shareAlike": "no",
+      "registration": "none",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "qualityTier": "curated",
+      "id": "pacdv",
+      "title": "PacDV Free Sound Effects",
+      "category": "sfx",
+      "subcategory": "免费音效",
+      "summary": "自 2001 年提供的免版税音效，覆盖环境、家居、人声、机械、交通等，可免费用于视频、电影与多媒体制作。",
+      "sourceName": "PacDV",
+      "sourceUrl": "https://www.pacdv.com/sounds/",
+      "licenseName": "PacDV Free Sound Effects Terms",
+      "licenseUrl": "https://www.pacdv.com/sounds/",
+      "licenseLevel": "A",
+      "formats": [
+        "WAV"
+      ],
+      "tags": [
+        "音效",
+        "免署名",
+        "环境声"
+      ],
+      "bestFor": [
+        "环境声垫底",
+        "拟音补点",
+        "片头音效"
+      ],
+      "caution": "可免费用于视频、电影、音频与多媒体制作，但不得转售、再许可、上传到其他网站供人下载或直链音频文件。",
+      "verification": "官网首页使用条款复核（2026-12-27）；2026-12-27 外链复核：源站 200 / 许可页 200",
+      "licenseNameZh": "PacDV Free Sound Effects Terms",
+      "licenseNameEn": "PacDV Free Sound Effects Terms",
+      "reviewStatus": "ok",
+      "summaryEn": "PacDV offers a small, long-running library of free sound effects for film, video and games, with straightforward terms.",
+      "cautionEn": "Check the PacDV terms for attribution and redistribution; do not resell raw sounds as a library."
+    },
+    {
+      "commercialUse": "yes",
+      "attribution": "none",
+      "derivatives": "conditional",
+      "shareAlike": "no",
+      "registration": "none",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "qualityTier": "curated",
+      "id": "soundjay",
+      "title": "SoundJay",
+      "category": "sfx",
+      "subcategory": "免费音效",
+      "summary": "免费免版税音效站，涵盖背景、按钮、机械、自然、家居与交通等，网站说明可在项目中免费使用。",
+      "sourceName": "SoundJay",
+      "sourceUrl": "https://www.soundjay.com/",
+      "licenseName": "SoundJay Terms of Use",
+      "licenseUrl": "https://www.soundjay.com/tos.html",
+      "licenseLevel": "A",
+      "formats": [
+        "WAV"
+      ],
+      "tags": [
+        "音效",
+        "免署名",
+        "UI 音效"
+      ],
+      "bestFor": [
+        "UI 与按钮音",
+        "环境声",
+        "转场音效"
+      ],
+      "caution": "不得把音效发布到其他网站供下载、直链单个音频文件或转售；下载前阅读其 Terms of Use。",
+      "verification": "官网首页与 Terms of Use 链接复核（2026-12-27）；2026-12-27 外链复核：源站 200 / 许可页 200",
+      "licenseNameZh": "SoundJay Terms of Use",
+      "licenseNameEn": "SoundJay Terms of Use",
+      "reviewStatus": "ok",
+      "summaryEn": "SoundJay provides a practical library of free sound effects and production music with simple terms of use.",
+      "cautionEn": "Free use may require attribution and prohibits redistributing sounds as a stock collection; check per-sound notes."
+    },
+    {
+      "commercialUse": "conditional",
+      "attribution": "conditional",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "qualityTier": "curated",
+      "id": "freesfx",
+      "title": "freeSFX.co.uk",
+      "category": "sfx",
+      "subcategory": "音效库",
+      "summary": "英国免费音效站，官方 FAQ 说明可用于商业与非商业的广播及多媒体制作，具体限制见最终用户许可协议。",
+      "sourceName": "freeSFX.co.uk",
+      "sourceUrl": "https://www.freesfx.co.uk/",
+      "licenseName": "freeSFX End User Licence Agreement",
+      "licenseUrl": "https://www.freesfx.co.uk/faq.aspx",
+      "licenseLevel": "C",
+      "formats": [
+        "WAV",
+        "MP3"
+      ],
+      "tags": [
+        "音效",
+        "有条件",
+        "成套"
+      ],
+      "bestFor": [
+        "短片音效",
+        "广播风格音效",
+        "教学示例"
+      ],
+      "caution": "官方 FAQ 说明可在商业、非商业与广播制作中使用，但附有 EULA 限制（如禁止转售/再分发）；使用前阅读其 End User Licence Agreement 原文。",
+      "verification": "官方 FAQ 页复核（2026-12-27，条款以 EULA 原文为准）；2026-12-27 外链复核：源站 200 / 许可页 200",
+      "licenseNameZh": "freeSFX End User Licence Agreement",
+      "licenseNameEn": "freeSFX End User Licence Agreement",
+      "reviewStatus": "ok",
+      "summaryEn": "freeSFX offers a wide library of free sound effects and music for film, TV and games under an end-user licence.",
+      "cautionEn": "Free licence may require credit and restrict redistribution; check the EULA for commercial and broadcast use."
+    },
+    {
+      "commercialUse": "conditional",
+      "attribution": "required",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "qualityTier": "curated",
+      "id": "orangefreesounds",
+      "title": "Orange Free Sounds",
+      "category": "sfx",
+      "subcategory": "混合许可音效",
+      "summary": "免费音效与背景音乐集合，逐文件标注许可：部分为 CC BY 4.0（可商用），不少为 CC BY-NC 4.0（仅非商用）。",
+      "sourceName": "Orange Free Sounds",
+      "sourceUrl": "https://orangefreesounds.com/",
+      "licenseName": "CC BY / CC BY-NC（逐条核对）",
+      "licenseUrl": "https://orangefreesounds.com/",
+      "licenseLevel": "C",
+      "formats": [
+        "MP3",
+        "WAV"
+      ],
+      "tags": [
+        "音效",
+        "混合许可",
+        "需署名"
+      ],
+      "bestFor": [
+        "非商用人声/环境声",
+        "逐条核对后的商业项目"
+      ],
+      "caution": "许可逐文件不同：只有页面标注 CC BY 的条目可用于商业项目，CC BY-NC 条目仅限非商用；所有条目均需署名并注明改动。",
+      "verification": "官网逐文件许可标注与第三方许可复核交叉核对（2026-12-27）；2026-12-27 外链复核：源站 200 / 许可页 200",
+      "licenseNameZh": "CC BY / CC BY-NC（逐条核对）",
+      "licenseNameEn": "CC BY / CC BY-NC（逐条核对）",
+      "reviewStatus": "ok",
+      "summaryEn": "Orange Free Sounds provides free sound effects and music under CC BY or CC BY-NC depending on the item.",
+      "cautionEn": "Check whether each item is CC BY or NC; credit the site/author and avoid commercial use of NC items."
+    },
+    {
+      "commercialUse": "conditional",
+      "attribution": "conditional",
+      "derivatives": "allowed",
+      "shareAlike": "conditional",
+      "registration": "none",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "qualityTier": "curated",
+      "id": "wikimedia-commons-audio",
+      "title": "Wikimedia Commons Audio",
+      "category": "sfx",
+      "subcategory": "公共领域声音",
+      "summary": "维基共享资源的声音与音效集合，逐文件标注公共领域或 CC 许可，可找到历史录音、环境声与拟音，需逐条核对。",
+      "sourceName": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/Category:Audio_files",
+      "licenseName": "Public Domain / CC series",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+      "licenseLevel": "C",
+      "formats": [
+        "OGG",
+        "WAV",
+        "MP3",
+        "FLAC"
+      ],
+      "tags": [
+        "音效",
+        "公共领域",
+        "混合许可"
+      ],
+      "bestFor": [
+        "历史录音",
+        "环境声",
+        "公共领域素材"
+      ],
+      "caution": "逐文件核对许可（CC0、CC BY、CC BY-SA 或公共领域）；CC BY-SA 的改编需同许可发布；部分录音另有来源馆藏要求。",
+      "verification": "Commons:Licensing 与分类页复核（2026-12-27）；2026-12-27 外链复核：源站 429 反爬 / 许可页 200",
+      "licenseNameZh": "Public Domain / CC series",
+      "licenseNameEn": "Public Domain / CC series",
+      "reviewStatus": "reachable-blocked",
+      "summaryEn": "Wikimedia Commons audio includes public-domain recordings, spoken voice and CC-licensed music and effects; broad historical and language coverage.",
+      "cautionEn": "Every file has its own licence and attribution; verify the file page and any personality or trademark rights in the recording."
+    },
+    {
+      "commercialUse": "conditional",
+      "attribution": "none",
+      "derivatives": "allowed",
+      "shareAlike": "conditional",
+      "registration": "none",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "qualityTier": "curated",
+      "id": "lottiefiles",
+      "title": "LottieFiles",
+      "category": "template",
+      "subcategory": "2D / UI 资源包",
+      "summary": "免费 Lottie 动画素材平台，公开下载文件适用 Lottie Simple License：可商用、不强制署名，但分发与改编需沿用同条款。",
+      "sourceName": "LottieFiles",
+      "sourceUrl": "https://lottiefiles.com/",
+      "licenseName": "Lottie Simple License",
+      "licenseUrl": "https://lottiefiles.com/page/license",
+      "licenseLevel": "C",
+      "formats": [
+        "JSON",
+        "LOTTIE"
+      ],
+      "tags": [
+        "动画",
+        "Lottie",
+        "UI"
+      ],
+      "bestFor": [
+        "片头小动画",
+        "字幕图标",
+        "网页与 APP 动效"
+      ],
+      "caution": "Lottie Simple License 允许免费下载、修改与商用，不强制署名（鼓励署名），但再分发需附同条款；不得批量抓取搭建竞品库；Lottie+ 付费素材不适用该免费许可。",
+      "verification": "官方 Lottie Simple License 原文复核（2026-12-27）；2026-12-27 外链复核：源站 200 / 许可页 200",
+      "licenseNameZh": "Lottie Simple License",
+      "licenseNameEn": "Lottie Simple License",
+      "reviewStatus": "ok",
+      "summaryEn": "LottieFiles hosts lightweight JSON animations for web and apps, with a large free library and preview tools.",
+      "cautionEn": "Free animations use the Lottie Simple License; check author terms, and do not resell animations as your own."
+    },
+    {
+      "commercialUse": "yes",
+      "attribution": "required",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "qualityTier": "curated",
+      "id": "slidescarnival",
+      "title": "SlidesCarnival",
+      "category": "template",
+      "subcategory": "在线模板",
+      "summary": "免费演示文稿模板站，模板以 CC BY 4.0 发布，可用于个人与商业项目，需保留 SlidesCarnival 署名。",
+      "sourceName": "SlidesCarnival",
+      "sourceUrl": "https://www.slidescarnival.com/",
+      "licenseName": "CC BY 4.0",
+      "licenseUrl": "https://www.slidescarnival.com/terms-of-use",
+      "licenseLevel": "B",
+      "formats": [
+        "PPTX",
+        "SVG",
+        "PNG"
+      ],
+      "tags": [
+        "演示模板",
+        "PPT",
+        "需署名"
+      ],
+      "bestFor": [
+        "教学课件",
+        "视频内图表页",
+        "项目汇报"
+      ],
+      "caution": "免费模板需保留 SlidesCarnival 署名（可放末页链接）；不得转售或再分发未修改的模板文件；模板内图片/字体可能另有许可，见其版权页。",
+      "verification": "官方条款 Templates License 小节复核（2026-12-27，CC BY 4.0）；2026-12-27 外链复核：源站 200 / 许可页 200",
+      "licenseNameZh": "CC BY 4.0",
+      "licenseNameEn": "CC BY 4.0",
+      "reviewStatus": "ok",
+      "summaryEn": "SlidesCarnival offers free presentation templates under CC BY 4.0, with colourful layouts and editable graphics.",
+      "cautionEn": "Credit SlidesCarnival as required; do not resell the templates or remove attribution."
+    },
+    {
+      "commercialUse": "yes",
+      "attribution": "required",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "qualityTier": "curated",
+      "id": "slidesgo",
+      "title": "SlidesGo",
+      "category": "template",
+      "subcategory": "在线模板",
+      "summary": "大型免费幻灯片模板库，免费用户可商用但必须保留模板内的 Slidesgo 署名页，每月下载次数有限，高级版可去署名。",
+      "sourceName": "Slidesgo",
+      "sourceUrl": "https://slidesgo.com/",
+      "licenseName": "Slidesgo Terms — free tier",
+      "licenseUrl": "https://slidesgo.com/terms-conditions",
+      "licenseLevel": "B",
+      "formats": [
+        "PPTX",
+        "GSLIDES"
+      ],
+      "tags": [
+        "演示模板",
+        "需署名",
+        "教育"
+      ],
+      "bestFor": [
+        "课程演示",
+        "汇报页",
+        "信息图页面"
+      ],
+      "caution": "免费用户必须保留 credits 页署名，不能删除署名页；不得转售或重新分发模板；Premium 订阅可去署名，模板内第三方素材需另看说明。",
+      "verification": "官方条款与 FAQ 复核（2026-12-27，免费层需署名）；2026-12-27 外链复核：源站 200 / 许可页 200",
+      "licenseNameZh": "Slidesgo Terms — free tier",
+      "licenseNameEn": "Slidesgo Terms — free tier",
+      "reviewStatus": "ok",
+      "summaryEn": "Slidesgo provides free Google Slides, PowerPoint and Canva templates with modern layouts and illustrations.",
+      "cautionEn": "Free-tier terms require attribution and limit resale; some templates use Freepik assets with separate conditions."
+    },
+    {
+      "commercialUse": "yes",
+      "attribution": "required",
+      "derivatives": "allowed",
+      "shareAlike": "yes",
+      "registration": "none",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "qualityTier": "curated",
+      "id": "lutify-free-luts",
+      "title": "Lutify.me Free LUTs",
+      "category": "template",
+      "subcategory": "调色 LUT",
+      "summary": "Lutify.me 免费提供 5 个电影感 LUT（Cine World Pro、Commercial Pro 等），以 CC BY-SA 4.0 发布，可商用并需署名。",
+      "sourceName": "Lutify.me",
+      "sourceUrl": "https://lutify.me/free-luts/",
+      "licenseName": "CC BY-SA 4.0",
+      "licenseUrl": "https://lutify.me/license/",
+      "licenseLevel": "B",
+      "formats": [
+        "CUBE"
+      ],
+      "tags": [
+        "LUT",
+        "调色",
+        "需署名"
+      ],
+      "bestFor": [
+        "夜景与胶片感调色",
+        "短片统一风格",
+        "学习调色流程"
+      ],
+      "caution": "免费下载适用 CC BY-SA 4.0：可商用、需署名并注明改动；改编后的 LUT 需以同许可分享；需注册免费 fylm.ai Lite 账号下载，付费 LUT 不在此许可内。",
+      "verification": "官方 License 页复核（2026-12-27，CC BY-SA 4.0）；2026-12-27 外链复核：源站 200 / 许可页 200",
+      "licenseNameZh": "CC BY-SA 4.0",
+      "licenseNameEn": "CC BY-SA 4.0",
+      "reviewStatus": "ok",
+      "summaryEn": "Lutify.me offers free LUTs released under CC BY-SA 4.0, suitable for quick cinematic looks on log footage.",
+      "cautionEn": "Credit Lutify.me and share adaptations under the same licence; do not resell the LUT files."
+    },
+    {
+      "commercialUse": "yes",
+      "attribution": "required",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "qualityTier": "curated",
+      "id": "presentationgo",
+      "title": "PresentationGO",
+      "category": "template",
+      "subcategory": "在线模板",
+      "summary": "免费 PPT / Google Slides 模板与图表库，可用于个人、教育与商业演示，需保留 PresentationGO 署名。",
+      "sourceName": "PresentationGO",
+      "sourceUrl": "https://www.presentationgo.com/",
+      "licenseName": "PresentationGO Terms (attribution)",
+      "licenseUrl": "https://www.presentationgo.com/terms-conditions/",
+      "licenseLevel": "B",
+      "formats": [
+        "PPTX",
+        "POTX",
+        "GSLIDES"
+      ],
+      "tags": [
+        "演示模板",
+        "图表",
+        "需署名"
+      ],
+      "bestFor": [
+        "数据图表页",
+        "时间线页",
+        "课程讲义"
+      ],
+      "caution": "公开使用须注明 “Template by PresentationGO – www.presentationgo.com”；不得转售、再分发模板或直链下载文件；模板内第三方图片可能另有署名要求。",
+      "verification": "官方 Terms and Conditions 与 FAQ 复核（2026-12-27）；2026-12-27 外链复核：源站 200 / 许可页 200",
+      "licenseNameZh": "PresentationGO Terms (attribution)",
+      "licenseNameEn": "PresentationGO Terms (attribution)",
+      "reviewStatus": "ok",
+      "summaryEn": "PresentationGO offers free diagram and infographic templates for PowerPoint and Google Slides, with editable shapes.",
+      "cautionEn": "Free use requires attribution to PresentationGO; do not resell templates or remove credits."
+    },
+    {
+      "commercialUse": "yes",
+      "attribution": "required",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "qualityTier": "curated",
+      "id": "zcool-xiaowei",
+      "title": "ZCOOL XiaoWei（站酷小薇体）",
+      "category": "font",
+      "subcategory": "中文宋体",
+      "summary": "站酷与设计师合作发布的免费中文宋体风格字体，SIL OFL 1.1 开源许可，可商用与再分发，适合标题与小段落。",
+      "sourceName": "Google Fonts",
+      "sourceUrl": "https://fonts.google.com/specimen/ZCOOL+XiaoWei",
+      "licenseName": "SIL Open Font License 1.1",
+      "licenseUrl": "https://openfontlicense.org/",
+      "licenseLevel": "B",
+      "formats": [
+        "TTF",
+        "WOFF2"
+      ],
+      "tags": [
+        "中文字体",
+        "宋体",
+        "OFL"
+      ],
+      "bestFor": [
+        "古风标题",
+        "书籍感字幕",
+        "文化类封面"
+      ],
+      "caution": "OFL 允许商用与嵌入，但不得单独出售字体文件；再分发需保留版权与许可声明；字形覆盖以字体页字符集为准。",
+      "verification": "Google Fonts 字体页与 OFL 1.1 复核（2026-12-27）；2026-12-27 外链复核：源站 200 / 许可页 200",
+      "licenseNameZh": "SIL Open Font License 1.1",
+      "licenseNameEn": "SIL Open Font License 1.1",
+      "reviewStatus": "ok",
+      "summaryEn": "ZCOOL XiaoWei is an elegant Chinese display font with thin, literary strokes; suited to cultural posters, poetry and book titles.",
+      "cautionEn": "SIL OFL 1.1 allows commercial use; keep the licence file and avoid selling the font standalone."
+    },
+    {
+      "commercialUse": "yes",
+      "attribution": "required",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "qualityTier": "curated",
+      "id": "ma-shan-zheng",
+      "title": "Ma Shan Zheng（马善政楷书）",
+      "category": "font",
+      "subcategory": "中文楷体",
+      "summary": "手写毛笔楷书风格的开源中文字体，SIL OFL 1.1 许可，可商用，适合国风标题与片名，不适合长正文。",
+      "sourceName": "Google Fonts",
+      "sourceUrl": "https://fonts.google.com/specimen/Ma+Shan+Zheng",
+      "licenseName": "SIL Open Font License 1.1",
+      "licenseUrl": "https://openfontlicense.org/",
+      "licenseLevel": "B",
+      "formats": [
+        "TTF",
+        "WOFF2"
+      ],
+      "tags": [
+        "中文字体",
+        "楷书",
+        "OFL"
+      ],
+      "bestFor": [
+        "国风片名",
+        "书法感字幕",
+        "文化类海报"
+      ],
+      "caution": "OFL 允许商用，但不得单独出售字体；手写体笔画粗细变化大，小字号字幕需测试可读性；覆盖率以字体页为准。",
+      "verification": "Google Fonts 字体页与 OFL 1.1 复核（2026-12-27）；2026-12-27 外链复核：源站 200 / 许可页 200",
+      "licenseNameZh": "SIL Open Font License 1.1",
+      "licenseNameEn": "SIL Open Font License 1.1",
+      "reviewStatus": "ok",
+      "summaryEn": "Ma Shan Zheng is a brush-style Chinese calligraphy font based on a historical style; strong for festival and traditional titles.",
+      "cautionEn": "SIL OFL 1.1 applies; do not resell font files or use reserved names on modified versions."
+    },
+    {
+      "commercialUse": "yes",
+      "attribution": "required",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "qualityTier": "curated",
+      "id": "zcool-qingke-huangyou",
+      "title": "ZCOOL QingKe HuangYou（站酷庆科黄油体）",
+      "category": "font",
+      "subcategory": "中文标题体",
+      "summary": "圆润粗壮的中文标题美术字，SIL OFL 1.1 开源许可，可商用，适合短视频标题与封面大字。",
+      "sourceName": "Google Fonts",
+      "sourceUrl": "https://fonts.google.com/specimen/ZCOOL+QingKe+HuangYou",
+      "licenseName": "SIL Open Font License 1.1",
+      "licenseUrl": "https://openfontlicense.org/",
+      "licenseLevel": "B",
+      "formats": [
+        "TTF",
+        "WOFF2"
+      ],
+      "tags": [
+        "中文字体",
+        "标题体",
+        "OFL"
+      ],
+      "bestFor": [
+        "短视频大标题",
+        "封面字",
+        "活动海报"
+      ],
+      "caution": "OFL 允许商用，但不得单独出售字体文件；标题体字重单一，长文与小字不适用；字形覆盖以字体页为准。",
+      "verification": "Google Fonts 字体页与 OFL 1.1 复核（2026-12-27）；2026-12-27 外链复核：源站 200 / 许可页 200",
+      "licenseNameZh": "SIL Open Font License 1.1",
+      "licenseNameEn": "SIL Open Font License 1.1",
+      "reviewStatus": "ok",
+      "summaryEn": "ZCOOL QingKe HuangYou is a bold, rounded Chinese display font with a retro poster feel; good for food and event titles.",
+      "cautionEn": "SIL OFL 1.1 allows commercial use; retain the licence notice when distributing fonts."
+    },
+    {
+      "commercialUse": "yes",
+      "attribution": "required",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "qualityTier": "curated",
+      "id": "long-cang",
+      "title": "Long Cang（龙藏体）",
+      "category": "font",
+      "subcategory": "中文楷体",
+      "summary": "硬笔行楷风格的开源中文字体，SIL OFL 1.1 许可，可商用，适合文艺字幕、手写卡片与片尾。",
+      "sourceName": "Google Fonts",
+      "sourceUrl": "https://fonts.google.com/specimen/Long+Cang",
+      "licenseName": "SIL Open Font License 1.1",
+      "licenseUrl": "https://openfontlicense.org/",
+      "licenseLevel": "B",
+      "formats": [
+        "TTF",
+        "WOFF2"
+      ],
+      "tags": [
+        "中文字体",
+        "行楷",
+        "OFL"
+      ],
+      "bestFor": [
+        "文艺字幕",
+        "手写感卡片",
+        "生活类短片"
+      ],
+      "caution": "OFL 允许商用，但不得单独出售字体；手写风格字距不均，正式字幕需逐句检查可读性；覆盖率以字体页为准。",
+      "verification": "Google Fonts 字体页与 OFL 1.1 复核（2026-12-27）；2026-12-27 外链复核：源站 200 / 许可页 200",
+      "licenseNameZh": "SIL Open Font License 1.1",
+      "licenseNameEn": "SIL Open Font License 1.1",
+      "reviewStatus": "ok",
+      "summaryEn": "Long Cang is a handwritten Chinese script font with loose brush energy; useful for personal, food and cultural titles.",
+      "cautionEn": "SIL OFL 1.1 applies; keep the licence file and avoid reselling the font standalone."
+    },
+    {
+      "commercialUse": "conditional",
+      "attribution": "conditional",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "qualityTier": "curated",
+      "id": "poly-pizza",
+      "title": "Poly Pizza",
+      "category": "asset3d",
+      "subcategory": "混合许可 3D 模型",
+      "summary": "一万多个低多边形 3D 模型聚合库，可直接下载 GLB，每个模型单独标注 CC0 或 CC BY 许可，适合游戏与动画原型。",
+      "sourceName": "Poly Pizza",
+      "sourceUrl": "https://poly.pizza/",
+      "licenseName": "CC0 1.0 / CC BY 3.0（逐模型标注）",
+      "licenseUrl": "https://poly.pizza/",
+      "licenseLevel": "C",
+      "formats": [
+        "GLB"
+      ],
+      "tags": [
+        "低多边形",
+        "3D 模型",
+        "逐条核对"
+      ],
+      "bestFor": [
+        "游戏原型",
+        "动画场景",
+        "低模背景道具"
+      ],
+      "caution": "以每个模型页的 Licence 字段为准：CC0 可免署名商用，CC BY 需按给出的署名文字注明作者与链接；不能按作者推断许可，优先选 CC0 模型。",
+      "verification": "站点结构与逐模型许可字段复核（2026-12-27，第三方核查 2026-09/12 结论一致）；2026-12-27 外链复核：源站 200 / 许可页 200",
+      "licenseNameZh": "CC0 1.0 / CC BY 3.0（逐模型标注）",
+      "licenseNameEn": "CC0 1.0 / CC BY 3.0（逐模型标注）",
+      "reviewStatus": "ok",
+      "summaryEn": "Poly Pizza aggregates low-poly 3D models from multiple creators, many CC0 and some CC BY; quick for stylised scenes and games.",
+      "cautionEn": "Licences vary per model; check whether it is CC0 or CC BY 3.0 and credit the creator when required."
+    },
+    {
+      "commercialUse": "yes",
+      "attribution": "none",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "qualityTier": "curated",
+      "id": "threedscans",
+      "title": "Three D Scans",
+      "category": "asset3d",
+      "subcategory": "博物馆 3D 扫描",
+      "summary": "艺术家 Oliver Laric 与多家博物馆合作的雕塑 3D 扫描档案，作者声明不对扫描件主张版权，可自由使用。",
+      "sourceName": "Three D Scans",
+      "sourceUrl": "https://threedscans.com/",
+      "licenseName": "无版权限制声明（作者公开声明）",
+      "licenseUrl": "https://threedscans.com/",
+      "licenseLevel": "A",
+      "formats": [
+        "STL",
+        "OBJ"
+      ],
+      "tags": [
+        "雕塑",
+        "3D 扫描",
+        "博物馆"
+      ],
+      "bestFor": [
+        "艺术史解说",
+        "雕塑光影练习",
+        "展览视觉"
+      ],
+      "caution": "扫描对象为公版雕塑，作者声明不主张版权并允许自由传播；模型面数很高需重拓扑；个别馆藏可能有使用语境要求，下载页为准。",
+      "verification": "站点与作者公开声明复核（2026-12-27）；无独立许可页，以作者声明为准；2026-12-27 外链复核：源站 200 / 许可页 200",
+      "licenseNameZh": "无版权限制声明（作者公开声明）",
+      "licenseNameEn": "无版权限制声明（作者公开声明）",
+      "reviewStatus": "ok",
+      "summaryEn": "Three D Scans publishes high-resolution 3D scans of public-domain sculptures from museums; excellent for art and history visuals.",
+      "cautionEn": "The site states scans are free of copyright restrictions, but verify the specific scan page and respect museum attribution requests."
+    },
+    {
+      "commercialUse": "conditional",
+      "attribution": "conditional",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "qualityTier": "curated",
+      "id": "gltf-sample-assets",
+      "title": "Khronos glTF Sample Assets",
+      "category": "asset3d",
+      "subcategory": "混合许可 3D 模型",
+      "summary": "Khronos 官方 glTF 示例资产库（GitHub），覆盖 PBR 材质、动画与扩展测试模型，每个模型自带许可文件，常见 CC0 与 CC BY 4.0。",
+      "sourceName": "Khronos Group",
+      "sourceUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets",
+      "licenseName": "逐模型 LICENSE（CC0 / CC BY 4.0 等）",
+      "licenseUrl": "https://github.com/KhronosGroup/glTF-Sample-Assets",
+      "licenseLevel": "C",
+      "formats": [
+        "GLB",
+        "GLTF",
+        "BIN"
+      ],
+      "tags": [
+        "glTF",
+        "PBR",
+        "测试模型"
+      ],
+      "bestFor": [
+        "渲染器与材质测试",
+        "3D 教学示例",
+        "带动画模型参考"
+      ],
+      "caution": "每个模型目录内单独 LICENSE，使用前逐条核对（常见 CC0 / CC BY 4.0）；部分模型含品牌或第三方素材，不得直接用作商标或暗示背书。",
+      "verification": "GitHub 仓库结构与逐模型许可机制复核（2026-12-27）；2026-12-27 外链复核：源站 200 / 许可页 200",
+      "licenseNameZh": "逐模型 LICENSE（CC0 / CC BY 4.0 等）",
+      "licenseNameEn": "逐模型 LICENSE（CC0 / CC BY 4.0 等）",
+      "reviewStatus": "ok",
+      "summaryEn": "Khronos glTF Sample Assets provides reference models and scenes for testing 3D engines and pipelines; small and well-specified.",
+      "cautionEn": "Each model has its own LICENSE file (CC0, CC BY 4.0 and others); check before commercial redistribution."
+    },
+    {
+      "commercialUse": "yes",
+      "attribution": "none",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "qualityTier": "curated",
+      "id": "cgbookcase",
+      "title": "CGbookcase",
+      "category": "texture",
+      "subcategory": "开放许可纹理",
+      "summary": "个人制作的 PBR 材质贴图库，官网声明 100% 免费、无使用限制，提供完整贴图通道，适合 3D 渲染与合成。",
+      "sourceName": "CGbookcase",
+      "sourceUrl": "https://www.cgbookcase.com/",
+      "licenseName": "CGbookcase License（免费无限制）",
+      "licenseUrl": "https://www.cgbookcase.com/",
+      "licenseLevel": "A",
+      "formats": [
+        "JPG",
+        "PNG"
+      ],
+      "tags": [
+        "PBR",
+        "材质",
+        "免署名"
+      ],
+      "bestFor": [
+        "3D 渲染材质",
+        "合成背景",
+        "Blender/UE 练习"
+      ],
+      "caution": "官网声明免费且无限制，但不应将原始贴图打包转售为竞品素材库；具体以官网说明为准。",
+      "verification": "官网首页许可声明复核（2026-12-27）；2026-12-27 外链复核：源站 200 / 许可页 200",
+      "licenseNameZh": "CGbookcase License（免费无限制）",
+      "licenseNameEn": "CGbookcase License（免费无限制）",
+      "reviewStatus": "ok",
+      "summaryEn": "CGbookcase offers free PBR materials and textures under its own unrestricted licence, covering natural and man-made surfaces.",
+      "cautionEn": "Do not redistribute the raw library as a competing stock site; check the licence page for any attribution request."
+    },
+    {
+      "commercialUse": "yes",
+      "attribution": "none",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "qualityTier": "curated",
+      "id": "lostandtaken",
+      "title": "Lost and Taken",
+      "category": "texture",
+      "subcategory": "开放许可纹理",
+      "summary": "老牌免费高解析纹理摄影库，以纸张、做旧、布料、木材与 grunge 见长，可免署名用于个人与商业项目。",
+      "sourceName": "Lost and Taken",
+      "sourceUrl": "https://lostandtaken.com/",
+      "licenseName": "Lost and Taken License（免署名商用）",
+      "licenseUrl": "https://lostandtaken.com/",
+      "licenseLevel": "A",
+      "formats": [
+        "JPG"
+      ],
+      "tags": [
+        "纹理",
+        "纸张",
+        "做旧"
+      ],
+      "bestFor": [
+        "做旧叠加",
+        "纸张与打印质感",
+        "海报背景"
+      ],
+      "caution": "可免署名用于个人与商业项目，但不得把原始纹理重新分发或打包出售；部分合作内容可能另有说明，下载页为准。",
+      "verification": "官网与第三方许可摘要交叉核对（2026-12-27）；站点无独立许可页；2026-12-27 外链复核：源站 200 / 许可页 200",
+      "licenseNameZh": "Lost and Taken License（免署名商用）",
+      "licenseNameEn": "Lost and Taken License（免署名商用）",
+      "reviewStatus": "ok",
+      "summaryEn": "Lost and Taken specialises in high-resolution vintage paper, grunge and texture photos with a free commercial licence.",
+      "cautionEn": "Do not resell the textures as a stock collection; check current terms for attribution and redistribution."
+    },
+    {
+      "commercialUse": "yes",
+      "attribution": "none",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "verifiedAt": "2026-12-27",
+      "featured": false,
+      "qualityTier": "curated",
+      "id": "3dtextures",
+      "title": "3DTextures.me",
+      "category": "texture",
+      "subcategory": "CC0 纹理",
+      "summary": "持续更新的免费无缝 PBR 材质库，逐条标注 CC0，提供漫反射、法线、粗糙度、置换等完整贴图，适合 Blender、Unreal 与 Unity。",
+      "sourceName": "3DTextures.me",
+      "sourceUrl": "https://3dtextures.me/",
+      "licenseName": "CC0 1.0",
+      "licenseUrl": "https://3dtextures.me/",
+      "licenseLevel": "A",
+      "formats": [
+        "JPG",
+        "PNG"
+      ],
+      "tags": [
+        "CC0",
+        "无缝纹理",
+        "PBR"
+      ],
+      "bestFor": [
+        "无缝 PBR 材质",
+        "游戏与动画场景",
+        "建筑可视化"
+      ],
+      "caution": "条目页以 CC0 标签发布；可商用免署名，仍不得把原始贴图打包转售为素材库；下载前确认条目页的 CC0 标注。",
+      "verification": "官网条目 CC0 标签与首页说明复核（2026-12-27）；2026-12-27 外链复核：源站 200 / 许可页 200",
+      "licenseNameZh": "CC0 1.0",
+      "licenseNameEn": "CC0 1.0",
+      "reviewStatus": "ok",
+      "summaryEn": "3DTextures.me provides CC0 PBR textures with detailed surface maps for realistic rendering.",
+      "cautionEn": "CC0 allows commercial use; avoid redistributing the raw texture library as your own."
+    },
+    {
+      "id": "polyhaven-hdris",
+      "title": "Poly Haven HDRIs",
+      "titleEn": "Poly Haven HDRIs",
+      "category": "texture",
+      "subcategory": "HDRI 环境贴图",
+      "summary": "CC0 高清 HDRI 环境贴图库，覆盖天空、室内、森林与工作室光，适合 3D 渲染与虚拟制片背景。",
+      "summaryEn": "CC0 HDRI environment maps from Poly Haven covering skies, interiors, forests and studio lighting; ideal for 3D rendering, reflections and virtual-production backgrounds.",
+      "sourceName": "Poly Haven",
+      "sourceUrl": "https://polyhaven.com/hdris",
+      "licenseName": "CC0 1.0",
+      "licenseUrl": "https://polyhaven.com/license",
+      "licenseLevel": "A",
+      "commercialUse": "yes",
+      "attribution": "none",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "formats": [
+        "HDR",
+        "EXR"
+      ],
+      "tags": [
+        "HDRI",
+        "环境光",
+        "CC0",
+        "虚拟制片"
+      ],
+      "bestFor": [
+        "3D 灯光与反射",
+        "虚拟制片背景",
+        "建筑可视化"
+      ],
+      "caution": "CC0 可商用免署名；文件体积大，下载前看分辨率与动态范围；不要将原始 HDRI 打包转售。",
+      "cautionEn": "CC0 allows commercial use without attribution; files are large, so check resolution and dynamic range, and do not resell the raw HDRI collection.",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页（CC0）条款整理；2026-12-27 本地复核",
+      "featured": false,
+      "qualityTier": "curated",
+      "reviewStatus": "reachable",
+      "licenseNameZh": "CC0 1.0（公共领域贡献）",
+      "licenseNameEn": "CC0 1.0"
+    },
+    {
+      "id": "ambientcg-hdris",
+      "title": "ambientCG HDRIs",
+      "titleEn": "ambientCG HDRIs",
+      "category": "texture",
+      "subcategory": "HDRI 环境贴图",
+      "summary": "ambientCG 的 CC0 HDRI 与 PBR 套件，统一命名、分辨率清晰，适合批量下载做材质与环境光测试。",
+      "summaryEn": "CC0 HDRI and PBR sets from ambientCG with consistent naming and clear resolutions; convenient for bulk downloads and lighting/material tests.",
+      "sourceName": "ambientCG",
+      "sourceUrl": "https://ambientcg.com/",
+      "licenseName": "CC0 1.0",
+      "licenseUrl": "https://docs.ambientcg.com/license/",
+      "licenseLevel": "A",
+      "commercialUse": "yes",
+      "attribution": "none",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "formats": [
+        "HDR",
+        "EXR",
+        "ZIP"
+      ],
+      "tags": [
+        "HDRI",
+        "环境",
+        "CC0",
+        "PBR"
+      ],
+      "bestFor": [
+        "统一环境光测试",
+        "PBR 材质配套",
+        "3D 场景打光"
+      ],
+      "caution": "CC0 可商用；不要整库搬运或作为素材站再分发；下载时核对文件许可说明。",
+      "cautionEn": "CC0 for commercial use; do not mirror or redistribute the whole library as a stock site, and check the licence note on each download.",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方 CC0 许可页整理；2026-12-27 本地复核",
+      "featured": false,
+      "qualityTier": "curated",
+      "reviewStatus": "reachable",
+      "licenseNameZh": "CC0 1.0（公共领域贡献）",
+      "licenseNameEn": "CC0 1.0"
+    },
+    {
+      "id": "dareful",
+      "title": "Dareful",
+      "titleEn": "Dareful",
+      "category": "video",
+      "subcategory": "实拍视频",
+      "summary": "4K 免费实拍视频库，覆盖自然、城市与航拍，适合需要高分辨率的广告与纪录片空镜。",
+      "summaryEn": "Free 4K stock footage covering nature, cities and aerial views; suited to ads and documentary B-roll that need higher resolution.",
+      "sourceName": "Dareful",
+      "sourceUrl": "https://dareful.com/",
+      "licenseName": "Dareful License",
+      "licenseUrl": "https://dareful.com/",
+      "licenseLevel": "A",
+      "commercialUse": "yes",
+      "attribution": "none",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "formats": [
+        "MP4"
+      ],
+      "tags": [
+        "4K",
+        "航拍",
+        "自然"
+      ],
+      "bestFor": [
+        "4K 广告空镜",
+        "纪录片 B-roll",
+        "城市与自然背景"
+      ],
+      "caution": "可商用免署名，但不得转售或作为图库再分发；核对单条素材页面是否有额外限制。",
+      "cautionEn": "Commercial use without attribution, but no resale or stock-library redistribution; check each clip page for extra limits.",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方许可页整理；2026-12-27 本地复核",
+      "featured": false,
+      "qualityTier": "curated",
+      "reviewStatus": "reachable",
+      "licenseNameZh": "Dareful 免费许可（可商用）",
+      "licenseNameEn": "Dareful License"
+    },
+    {
+      "id": "rijksmuseum",
+      "title": "Rijksmuseum",
+      "titleEn": "Rijksmuseum",
+      "category": "image",
+      "subcategory": "博物馆开放数据",
+      "summary": "荷兰国立博物馆开放馆藏，包含伦勃朗等艺术家的高清公有领域图像，适合艺术与文化类内容。",
+      "summaryEn": "Rijksmuseum open collection with high-resolution public-domain artworks and historical objects, including Rembrandt; strong for art and cultural stories.",
+      "sourceName": "Rijksmuseum",
+      "sourceUrl": "https://www.rijksmuseum.nl/en/rijksstudio",
+      "licenseName": "Public Domain / Open Data",
+      "licenseUrl": "https://www.rijksmuseum.nl/en/research/conduct-research/data",
+      "licenseLevel": "A",
+      "commercialUse": "yes",
+      "attribution": "none",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "formats": [
+        "JPG",
+        "TIFF"
+      ],
+      "tags": [
+        "博物馆",
+        "公版",
+        "艺术"
+      ],
+      "bestFor": [
+        "艺术史配图",
+        "文化海报",
+        "纪录片资料"
+      ],
+      "caution": "仅限标注为公有领域的作品；部分藏品或摄影可能有单独版权，使用前看对象页。",
+      "cautionEn": "Only works marked public domain are covered; some objects or photographs may carry separate rights, so check the object page.",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方开放数据页整理；2026-12-27 本地复核",
+      "featured": false,
+      "qualityTier": "curated",
+      "reviewStatus": "reachable",
+      "licenseNameZh": "公共领域 / 开放数据",
+      "licenseNameEn": "Public Domain / Open Data"
+    },
+    {
+      "id": "getty-open-content",
+      "title": "Getty Open Content",
+      "titleEn": "Getty Open Content",
+      "category": "image",
+      "subcategory": "博物馆开放数据",
+      "summary": "盖蒂博物馆开放内容计划，提供公有领域艺术品与档案照片的高清下载。",
+      "summaryEn": "Getty Open Content provides high-resolution downloads of public-domain artworks and archival photographs from the Getty collection.",
+      "sourceName": "Getty Museum",
+      "sourceUrl": "https://www.getty.edu/art/collection/",
+      "licenseName": "Getty Open Content Program",
+      "licenseUrl": "https://www.getty.edu/about/opencontent.html",
+      "licenseLevel": "A",
+      "commercialUse": "yes",
+      "attribution": "none",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "formats": [
+        "JPG"
+      ],
+      "tags": [
+        "博物馆",
+        "公版",
+        "艺术"
+      ],
+      "bestFor": [
+        "艺术配图",
+        "课程封面",
+        "历史资料"
+      ],
+      "caution": "仅限标记为 Open Content 的条目；不要用盖蒂名称暗示 endorsement。",
+      "cautionEn": "Only items marked Open Content are covered; do not imply endorsement by the Getty.",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方 Open Content 页整理；2026-12-27 本地复核",
+      "featured": false,
+      "qualityTier": "curated",
+      "reviewStatus": "reachable",
+      "licenseNameZh": "盖蒂开放内容计划（公共领域）",
+      "licenseNameEn": "Getty Open Content Program"
+    },
+    {
+      "id": "europeana",
+      "title": "Europeana",
+      "titleEn": "Europeana",
+      "category": "image",
+      "subcategory": "开放许可聚合",
+      "summary": "欧洲文化机构聚合平台，汇集博物馆、图书馆与档案馆的图像与音视频，许可逐条标注。",
+      "summaryEn": "European aggregator of museum, library and archive images and media, with per-item licence labels from public domain to Creative Commons.",
+      "sourceName": "Europeana",
+      "sourceUrl": "https://www.europeana.eu/",
+      "licenseName": "Public Domain / CC (verify each item)",
+      "licenseUrl": "https://www.europeana.eu/en/rights",
+      "licenseLevel": "C",
+      "commercialUse": "conditional",
+      "attribution": "conditional",
+      "derivatives": "conditional",
+      "shareAlike": "conditional",
+      "registration": "none",
+      "formats": [
+        "JPG",
+        "PDF"
+      ],
+      "tags": [
+        "聚合",
+        "欧洲",
+        "档案"
+      ],
+      "bestFor": [
+        "欧洲文化资料",
+        "历史档案",
+        "艺术配图"
+      ],
+      "caution": "聚合平台按单条标注许可；需逐条核对权利人、许可类型与是否可商用。",
+      "cautionEn": "Licences are labelled per item; check the rights holder, licence type and commercial-use status for every record.",
+      "verifiedAt": "2026-12-27",
+      "verification": "官方 rights 页整理；2026-12-27 本地复核",
+      "featured": false,
+      "qualityTier": "curated",
+      "reviewStatus": "reachable",
+      "licenseNameZh": "公共领域 / CC 许可（逐条核对）",
+      "licenseNameEn": "Public Domain / CC (verify each item)"
+    },
+    {
+      "id": "tabler-icons",
+      "title": "Tabler Icons",
+      "titleEn": "Tabler Icons",
+      "category": "icon",
+      "subcategory": "开源线性图标",
+      "summary": "MIT 许可的开源线性图标库，超过数千个 UI 图标，支持 SVG 与框架组件，风格统一。",
+      "summaryEn": "MIT-licensed open-source icon family with thousands of consistent line icons in SVG and framework packages; ideal for UI, diagrams and explainer graphics.",
+      "sourceName": "Tabler",
+      "sourceUrl": "https://tabler.io/icons",
+      "licenseName": "MIT License",
+      "licenseUrl": "https://github.com/tabler/tabler-icons/blob/main/LICENSE",
+      "licenseLevel": "A",
+      "commercialUse": "yes",
+      "attribution": "none",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "formats": [
+        "SVG",
+        "PNG"
+      ],
+      "tags": [
+        "图标",
+        "MIT",
+        "UI"
+      ],
+      "bestFor": [
+        "界面与信息图",
+        "视频图表",
+        "网页组件"
+      ],
+      "caution": "MIT 需保留版权声明；图标不得作为商标注册或使人误认为官方授权。",
+      "cautionEn": "MIT requires keeping the copyright notice; do not register icons as trademarks or imply official endorsement.",
+      "verifiedAt": "2026-12-27",
+      "verification": "LICENSE 文件整理；2026-12-27 本地复核",
+      "featured": false,
+      "qualityTier": "curated",
+      "reviewStatus": "reachable",
+      "licenseNameZh": "MIT 许可证",
+      "licenseNameEn": "MIT License"
+    },
+    {
+      "id": "phosphor-icons",
+      "title": "Phosphor Icons",
+      "titleEn": "Phosphor Icons",
+      "category": "icon",
+      "subcategory": "开源图标",
+      "summary": "MIT 许可的灵活图标家族，提供细/粗/填充多种字重，适合界面与信息图统一视觉。",
+      "summaryEn": "MIT-licensed icon family with thin, regular, bold and fill weights, giving UI and infographics a consistent visual system.",
+      "sourceName": "Phosphor",
+      "sourceUrl": "https://phosphoricons.com/",
+      "licenseName": "MIT License",
+      "licenseUrl": "https://github.com/phosphor-icons/core/blob/main/LICENSE",
+      "licenseLevel": "A",
+      "commercialUse": "yes",
+      "attribution": "none",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "formats": [
+        "SVG",
+        "TTF"
+      ],
+      "tags": [
+        "图标",
+        "MIT",
+        "UI"
+      ],
+      "bestFor": [
+        "界面图标",
+        "信息图",
+        "演示文稿"
+      ],
+      "caution": "MIT 保留版权声明；不要将图标本身作为品牌标识注册。",
+      "cautionEn": "Keep the MIT copyright notice; do not register the icons themselves as your brand marks.",
+      "verifiedAt": "2026-12-27",
+      "verification": "LICENSE 文件整理；2026-12-27 本地复核",
+      "featured": false,
+      "qualityTier": "curated",
+      "reviewStatus": "reachable",
+      "licenseNameZh": "MIT 许可证",
+      "licenseNameEn": "MIT License"
+    },
+    {
+      "id": "remixicon",
+      "title": "Remix Icon",
+      "titleEn": "Remix Icon",
+      "category": "icon",
+      "subcategory": "开源图标",
+      "summary": "Apache 2.0 许可的开源中性风格图标库，覆盖系统、商业、媒体等常用图标。",
+      "summaryEn": "Apache 2.0-licensed neutral-style icon set covering system, business, media and editor icons; easy to drop into web and video graphics.",
+      "sourceName": "Remix Icon",
+      "sourceUrl": "https://remixicon.com/",
+      "licenseName": "Apache License 2.0",
+      "licenseUrl": "https://github.com/Remix-Design/RemixIcon/blob/master/License",
+      "licenseLevel": "A",
+      "commercialUse": "yes",
+      "attribution": "none",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "formats": [
+        "SVG",
+        "PNG"
+      ],
+      "tags": [
+        "图标",
+        "Apache",
+        "UI"
+      ],
+      "bestFor": [
+        "网页与 App",
+        "信息图",
+        "视频包装"
+      ],
+      "caution": "Apache 2.0 需保留版权与许可声明；不得暗示作者为你的产品背书。",
+      "cautionEn": "Apache 2.0 requires keeping copyright and licence notices; do not imply the authors endorse your product.",
+      "verifiedAt": "2026-12-27",
+      "verification": "LICENSE 文件整理；2026-12-27 本地复核",
+      "featured": false,
+      "qualityTier": "curated",
+      "reviewStatus": "reachable",
+      "licenseNameZh": "Apache 2.0 许可证",
+      "licenseNameEn": "Apache License 2.0"
+    },
+    {
+      "id": "bootstrap-icons",
+      "title": "Bootstrap Icons",
+      "titleEn": "Bootstrap Icons",
+      "category": "icon",
+      "subcategory": "开源图标",
+      "summary": "Bootstrap 官方 MIT 图标库，覆盖常见 UI 与品牌图标，提供 SVG 与图标字体。",
+      "summaryEn": "Bootstrap’s official MIT icon library with common UI and brand icons in SVG and icon-font formats.",
+      "sourceName": "Bootstrap",
+      "sourceUrl": "https://icons.getbootstrap.com/",
+      "licenseName": "MIT License",
+      "licenseUrl": "https://github.com/twbs/icons/blob/main/LICENSE",
+      "licenseLevel": "A",
+      "commercialUse": "yes",
+      "attribution": "none",
+      "derivatives": "allowed",
+      "shareAlike": "no",
+      "registration": "none",
+      "formats": [
+        "SVG",
+        "WOFF2"
+      ],
+      "tags": [
+        "图标",
+        "MIT",
+        "Bootstrap"
+      ],
+      "bestFor": [
+        "网页界面",
+        "幻灯片",
+        "说明图"
+      ],
+      "caution": "MIT 保留版权声明；品牌类图标仍受商标法约束。",
+      "cautionEn": "Keep the MIT notice; brand icons remain subject to trademark law.",
+      "verifiedAt": "2026-12-27",
+      "verification": "LICENSE 文件整理；2026-12-27 本地复核",
+      "featured": false,
+      "qualityTier": "curated",
+      "reviewStatus": "reachable",
+      "licenseNameZh": "MIT 许可证",
       "licenseNameEn": "MIT License"
     }
   ],
