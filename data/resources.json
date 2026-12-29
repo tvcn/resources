@@ -206,7 +206,16 @@
       "licenseNameEn": "Pexels License",
       "reviewStatus": "reachable-blocked",
       "summaryEn": "Large royalty-free stock video library covering cities, nature, people, offices and everyday scenes; strong for short-film B-roll, ad backgrounds and talking-head cutaways.",
-      "cautionEn": "Do not resell clips unchanged or rebuild a competing stock library; identifiable people may add portrait rights and sensitive-use limits."
+      "cautionEn": "Do not resell clips unchanged or rebuild a competing stock library; identifiable people may add portrait rights and sensitive-use limits.",
+      "graphFormats": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "pixabay-videos",
@@ -246,7 +255,16 @@
       "licenseNameEn": "Pixabay Content License",
       "reviewStatus": "reachable-blocked",
       "summaryEn": "Broad free stock video catalogue with 4K and vertical clips under the Pixabay Content License; useful for quick social edits and background plates.",
-      "cautionEn": "Avoid redistributing clips as a standalone stock collection; check each clip for recognizable faces, brands or private property."
+      "cautionEn": "Avoid redistributing clips as a standalone stock collection; check each clip for recognizable faces, brands or private property.",
+      "graphFormats": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "mixkit-video",
@@ -286,7 +304,16 @@
       "licenseNameEn": "Mixkit Stock Video Free License",
       "reviewStatus": "ok",
       "summaryEn": "Curated free stock video from Mixkit with polished short clips and template-friendly shots; good for ads, intros and social hooks.",
-      "cautionEn": "Do not resell or redistribute raw clips; some clips may show models, logos or locations with separate rights."
+      "cautionEn": "Do not resell or redistribute raw clips; some clips may show models, logos or locations with separate rights.",
+      "graphFormats": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "coverr",
@@ -326,7 +353,16 @@
       "licenseNameEn": "Coverr License",
       "reviewStatus": "ok",
       "summaryEn": "Clean, cinematic free stock video aimed at websites, brand films and social backgrounds; easy to browse by mood and subject.",
-      "cautionEn": "No redistribution as stock; avoid implying endorsement by people, brands or locations shown."
+      "cautionEn": "No redistribution as stock; avoid implying endorsement by people, brands or locations shown.",
+      "graphFormats": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "nasa-media",
@@ -368,7 +404,16 @@
       "licenseNameEn": "NASA Media Usage Guidelines (public domain)",
       "reviewStatus": "ok",
       "summaryEn": "NASA still and video library covering launches, Earth observation, missions and astronauts; strong for science explainers and space B-roll.",
-      "cautionEn": "NASA does not copyright most media, but its logo, insignia and identifiable people are restricted and NASA does not endorse commercial products."
+      "cautionEn": "NASA does not copyright most media, but its logo, insignia and identifiable people are restricted and NASA does not endorse commercial products.",
+      "graphFormats": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "prelinger-archives",
@@ -409,7 +454,16 @@
       "licenseNameEn": "Public Domain (verify each item)",
       "reviewStatus": "ok",
       "summaryEn": "Huge Internet Archive collection of ephemeral films, industrial shorts and mid-century documentary footage; rich for history and archival montage.",
-      "cautionEn": "Public domain must be verified item by item; some films contain third-party music, people or sponsor trademarks."
+      "cautionEn": "Public domain must be verified item by item; some films contain third-party music, people or sponsor trademarks.",
+      "graphFormats": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "archive-feature-films",
@@ -450,7 +504,16 @@
       "licenseNameEn": "Public Domain / CC (verify each item)",
       "reviewStatus": "ok",
       "summaryEn": "Internet Archive feature-film collection with public-domain and Creative Commons titles; useful for film-history clips and scholarly remix.",
-      "cautionEn": "Rights vary by title and restoration; verify each film’s licence and any added soundtrack or transfer copyright."
+      "cautionEn": "Rights vary by title and restoration; verify each film’s licence and any added soundtrack or transfer copyright.",
+      "graphFormats": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "blender-open-movies",
@@ -491,7 +554,16 @@
       "licenseNameEn": "CC BY 4.0",
       "reviewStatus": "ok",
       "summaryEn": "Open movies produced by Blender Studio, from short films to features, released with production files under CC BY 4.0; ideal for CGI study and reused assets.",
-      "cautionEn": "Credit Blender Studio and the film correctly; character designs and music may have additional attribution notes."
+      "cautionEn": "Credit Blender Studio and the film correctly; character designs and music may have additional attribution notes.",
+      "graphFormats": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "videvo",
@@ -529,7 +601,16 @@
       "licenseNameEn": "Videvo License (verify each clip)",
       "reviewStatus": "reachable-blocked",
       "summaryEn": "Free stock footage site mixing free and premium clips across nature, business and lifestyle; good for quick web and social backgrounds.",
-      "cautionEn": "Each clip carries its own licence; some require attribution or prohibit commercial use, so check before download."
+      "cautionEn": "Each clip carries its own licence; some require attribution or prohibit commercial use, so check before download.",
+      "graphFormats": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "videezy",
@@ -567,7 +648,16 @@
       "licenseNameEn": "Videezy Free License (verify each clip)",
       "reviewStatus": "ok",
       "summaryEn": "Free and premium stock video community with aerial, city and abstract clips; useful for low-budget projects needing variety.",
-      "cautionEn": "Free clips often require attribution and ban resale; check whether a clip is free or premium before use."
+      "cautionEn": "Free clips often require attribution and ban resale; check whether a clip is free or premium before use.",
+      "graphFormats": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "pixabay-music",
@@ -607,7 +697,16 @@
       "licenseNameEn": "Pixabay Content License",
       "reviewStatus": "reachable-blocked",
       "summaryEn": "Free downloadable music tracks and loops under the Pixabay Content License; practical for social videos, podcasts and simple brand cuts.",
-      "cautionEn": "Do not upload tracks to streaming or Content ID systems as your own; avoid using recognizable artist names or cover art without rights."
+      "cautionEn": "Do not upload tracks to streaming or Content ID systems as your own; avoid using recognizable artist names or cover art without rights.",
+      "graphFormats": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "id": "freepd",
@@ -647,7 +746,16 @@
       "licenseNameEn": "CC0 1.0",
       "reviewStatus": "ok",
       "summaryEn": "Public-domain-style CC0 music collection spanning cinematic, electronic and acoustic moods; safe for commercial projects without attribution.",
-      "cautionEn": "Even CC0 tracks should be saved with the source page; some compositions may be arrangements of older works with separate recording rights."
+      "cautionEn": "Even CC0 tracks should be saved with the source page; some compositions may be arrangements of older works with separate recording rights.",
+      "graphFormats": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "id": "incompetech",
@@ -688,7 +796,16 @@
       "licenseNameEn": "CC BY 4.0",
       "reviewStatus": "ok",
       "summaryEn": "Kevin MacLeod’s large production-music library, familiar in online video and podcasts; broad mood coverage under CC BY 4.0.",
-      "cautionEn": "Credit “Kevin MacLeod (incompetech.com), CC BY 4.0” and keep the licence link; do not claim the music as original."
+      "cautionEn": "Credit “Kevin MacLeod (incompetech.com), CC BY 4.0” and keep the licence link; do not claim the music as original.",
+      "graphFormats": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "id": "bensound",
@@ -726,7 +843,16 @@
       "licenseNameEn": "Bensound Free License",
       "reviewStatus": "ok",
       "summaryEn": "Polished royalty-free music cues for corporate, vlog and ad use; free tier available under the Bensound Free License.",
-      "cautionEn": "Free-tier tracks require credit and have limits on commercial formats; some tracks need a paid licence for client or broadcast work."
+      "cautionEn": "Free-tier tracks require credit and have limits on commercial formats; some tracks need a paid licence for client or broadcast work.",
+      "graphFormats": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "id": "uppbeat",
@@ -765,7 +891,16 @@
       "licenseNameEn": "Uppbeat Free License",
       "reviewStatus": "reachable-blocked",
       "summaryEn": "Modern royalty-free music library designed for creators, with free tracks and clear mood browsing; convenient for social and YouTube.",
-      "cautionEn": "Free tracks require attribution and may trigger platform claims if the credit is missing; check per-track terms and account limits."
+      "cautionEn": "Free tracks require attribution and may trigger platform claims if the credit is missing; check per-track terms and account limits.",
+      "graphFormats": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "id": "free-music-archive",
@@ -806,7 +941,16 @@
       "licenseNameEn": "CC series (verify each track)",
       "reviewStatus": "ok",
       "summaryEn": "Vast curated archive of Creative Commons, public-domain and netlabel music; excellent for niche moods and independent projects.",
-      "cautionEn": "Each track has its own CC variant or licence; check whether non-commercial, share-alike or attribution terms apply."
+      "cautionEn": "Each track has its own CC variant or licence; check whether non-commercial, share-alike or attribution terms apply.",
+      "graphFormats": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "id": "ccmixter",
@@ -848,7 +992,16 @@
       "licenseNameEn": "CC series (verify each track)",
       "reviewStatus": "ok",
       "summaryEn": "Community remix platform with acappellas, instrumentals and remixed tracks under Creative Commons; good for custom edits and podcast beds.",
-      "cautionEn": "Check each track’s exact CC version; some are non-commercial or share-alike, and remixes may inherit upstream credits."
+      "cautionEn": "Check each track’s exact CC version; some are non-commercial or share-alike, and remixes may inherit upstream credits.",
+      "graphFormats": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "id": "musopen",
@@ -889,7 +1042,16 @@
       "licenseNameEn": "Public Domain / CC (verify each track)",
       "reviewStatus": "reachable-blocked",
       "summaryEn": "Recordings and sheet music of classical works, with many public-domain recordings and educational licences; strong for documentary and period scoring.",
-      "cautionEn": "Rights differ between composition, performance and recording; verify each recording’s licence, not just the composer’s public-domain status."
+      "cautionEn": "Rights differ between composition, performance and recording; verify each recording’s licence, not just the composer’s public-domain status.",
+      "graphFormats": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "id": "chosic",
@@ -927,7 +1089,16 @@
       "licenseNameEn": "Per-track license labels (verify each track)",
       "reviewStatus": "ok",
       "summaryEn": "Music discovery site aggregating Creative Commons and free-licence tracks with mood and genre filters; handy for finding alternatives fast.",
-      "cautionEn": "Chosic is an aggregator, not the rights holder; follow the original track’s licence and credit requirements."
+      "cautionEn": "Chosic is an aggregator, not the rights holder; follow the original track’s licence and credit requirements.",
+      "graphFormats": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "id": "youtube-audio-library",
@@ -964,7 +1135,16 @@
       "licenseNameEn": "YouTube Audio Library terms",
       "reviewStatus": "needs-login",
       "summaryEn": "YouTube Studio’s built-in music and sound-effects library, cleared for use in YouTube videos; convenient for creators publishing on the platform.",
-      "cautionEn": "Terms apply inside YouTube and may not cover downloads, other platforms or client work; check the licence shown per track and avoid Content ID registration."
+      "cautionEn": "Terms apply inside YouTube and may not cover downloads, other platforms or client work; check the licence shown per track and avoid Content ID registration.",
+      "graphFormats": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "id": "mixkit-sfx",
@@ -1005,7 +1185,16 @@
       "licenseNameEn": "Mixkit Sound Effects Free License",
       "reviewStatus": "ok",
       "summaryEn": "Free sound-effect library from Mixkit with clean transitions, whooshes, UI ticks and everyday foley; quick for social and explainer edits.",
-      "cautionEn": "Do not resell effects as a pack; some sounds are derivative of third-party recordings, so avoid claiming exclusive ownership."
+      "cautionEn": "Do not resell effects as a pack; some sounds are derivative of third-party recordings, so avoid claiming exclusive ownership.",
+      "graphFormats": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "id": "pixabay-sfx",
@@ -1046,7 +1235,16 @@
       "licenseNameEn": "Pixabay Content License",
       "reviewStatus": "reachable-blocked",
       "summaryEn": "Free sound effects and ambience under the Pixabay Content License, covering interfaces, nature, transport and household sounds.",
-      "cautionEn": "Do not redistribute raw sounds as a competing library; check whether a sound contains identifiable music or branded audio."
+      "cautionEn": "Do not redistribute raw sounds as a competing library; check whether a sound contains identifiable music or branded audio.",
+      "graphFormats": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "id": "opengameart-cc0-audio",
@@ -1087,7 +1285,16 @@
       "licenseNameEn": "CC0 1.0 (filter item by item)",
       "reviewStatus": "ok",
       "summaryEn": "OpenGameArt’s CC0 audio and music subset offers game-ready effects, loops and retro sounds without attribution; ideal for prototypes and game jams.",
-      "cautionEn": "Filter strictly for CC0 items; other items on the site use CC BY or CC BY-SA and are not covered by this entry."
+      "cautionEn": "Filter strictly for CC0 items; other items on the site use CC BY or CC BY-SA and are not covered by this entry.",
+      "graphFormats": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "id": "kenney-audio",
@@ -1128,7 +1335,16 @@
       "licenseNameEn": "CC0 1.0",
       "reviewStatus": "ok",
       "summaryEn": "Kenney’s CC0 audio packs deliver crisp UI, impact, coin and interface sounds in consistent styles; very fast for game and motion-graphics prototyping.",
-      "cautionEn": "CC0 allows commercial use, but do not present the packs as your own original library or resell unchanged bundles."
+      "cautionEn": "CC0 allows commercial use, but do not present the packs as your own original library or resell unchanged bundles.",
+      "graphFormats": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "id": "freesound",
@@ -1170,7 +1386,16 @@
       "licenseNameEn": "CC series (verify each sound)",
       "reviewStatus": "ok",
       "summaryEn": "Collaborative database of field recordings, foley and synthesized sounds under a mix of Creative Commons licences; strong for detailed sound design.",
-      "cautionEn": "Licences vary per sound, including non-commercial and share-alike; check the individual sound page and credit the uploader."
+      "cautionEn": "Licences vary per sound, including non-commercial and share-alike; check the individual sound page and credit the uploader.",
+      "graphFormats": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "id": "zapsplat",
@@ -1211,7 +1436,16 @@
       "licenseNameEn": "Zapsplat Standard License",
       "reviewStatus": "ok",
       "summaryEn": "Large production sound-effects and music library with a free tier under the Zapsplat Standard License; broad coverage of foley, ambience and transitions.",
-      "cautionEn": "Free accounts need attribution and have restrictions on redistribution and some commercial uses; review the current standard licence."
+      "cautionEn": "Free accounts need attribution and have restrictions on redistribution and some commercial uses; review the current standard licence.",
+      "graphFormats": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "id": "bbc-sfx",
@@ -1252,7 +1486,16 @@
       "licenseNameEn": "RemArc / BBC non-commercial license",
       "reviewStatus": "ok",
       "summaryEn": "Historic and modern BBC sound-effects collection available for personal, educational and research listening; valuable for study and archival reference.",
-      "cautionEn": "Non-commercial licence only; do not use in monetised videos, client work or commercial productions without separate permission."
+      "cautionEn": "Non-commercial licence only; do not use in monetised videos, client work or commercial productions without separate permission.",
+      "graphFormats": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "id": "soundbible",
@@ -1291,7 +1534,16 @@
       "licenseNameEn": "Public Domain / CC BY (verify each item)",
       "reviewStatus": "ok",
       "summaryEn": "Community sound-effect site with public-domain and CC BY recordings, useful for quick effects and classroom audio projects.",
-      "cautionEn": "Each sound has its own licence; verify whether it is public domain or requires attribution before publishing."
+      "cautionEn": "Each sound has its own licence; verify whether it is public domain or requires attribution before publishing.",
+      "graphFormats": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "id": "99sounds",
@@ -1331,7 +1583,16 @@
       "licenseNameEn": "99Sounds Free License",
       "reviewStatus": "ok",
       "summaryEn": "Curated free sound packs from independent sound designers, covering cinematic textures, foley and game audio; strong for layered sound design.",
-      "cautionEn": "Free licence usually forbids resale or redistribution as standalone packs; credit and usage terms vary by pack."
+      "cautionEn": "Free licence usually forbids resale or redistribution as standalone packs; credit and usage terms vary by pack.",
+      "graphFormats": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "id": "archive-sfx",
@@ -1373,7 +1634,16 @@
       "licenseNameEn": "Public Domain / CC (verify each item)",
       "reviewStatus": "ok",
       "summaryEn": "Internet Archive collection of historical sound effects, radio, speeches and field recordings; rich for documentary atmosphere and period audio.",
-      "cautionEn": "Check each recording’s rights; some items are public domain, others are uploaded with uncertain or third-party rights."
+      "cautionEn": "Check each recording’s rights; some items are public domain, others are uploaded with uncertain or third-party rights.",
+      "graphFormats": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "id": "unsplash",
@@ -1413,7 +1683,16 @@
       "licenseNameEn": "Unsplash License",
       "reviewStatus": "reachable-blocked",
       "summaryEn": "High-quality free photo library with a strong editorial and lifestyle look; excellent for thumbnails, moodboards and article headers.",
-      "cautionEn": "Do not sell unaltered photos or build a competing stock service; identifiable people, brands and private property may need additional clearance."
+      "cautionEn": "Do not sell unaltered photos or build a competing stock service; identifiable people, brands and private property may need additional clearance.",
+      "graphFormats": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "pexels-photos",
@@ -1454,7 +1733,16 @@
       "licenseNameEn": "Pexels License",
       "reviewStatus": "reachable-blocked",
       "summaryEn": "Large free photo library covering people, work, travel and food; consistent quality for social posts, presentations and course covers.",
-      "cautionEn": "No resale or redistribution as stock; watch portrait, trademark and sensitive-use limits for people and logos."
+      "cautionEn": "No resale or redistribution as stock; watch portrait, trademark and sensitive-use limits for people and logos.",
+      "graphFormats": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "pixabay-images",
@@ -1496,7 +1784,16 @@
       "licenseNameEn": "Pixabay Content License",
       "reviewStatus": "reachable-blocked",
       "summaryEn": "Broad free image collection with photos, vectors and illustrations under the Pixabay Content License; useful for quick design and blog visuals.",
-      "cautionEn": "Do not redistribute files as a stock library; check recognizable brands, people and artwork within images."
+      "cautionEn": "Do not redistribute files as a stock library; check recognizable brands, people and artwork within images.",
+      "graphFormats": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "burst-shopify",
@@ -1536,7 +1833,16 @@
       "licenseNameEn": "Burst License",
       "reviewStatus": "ok",
       "summaryEn": "Shopify’s Burst library focuses on small-business, product and e-commerce lifestyle photos; practical for store promos and social ads.",
-      "cautionEn": "Free commercial use, but do not resell photos as stock or imply endorsement by the people or brands shown."
+      "cautionEn": "Free commercial use, but do not resell photos as stock or imply endorsement by the people or brands shown.",
+      "graphFormats": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "kaboompics",
@@ -1576,7 +1882,16 @@
       "licenseNameEn": "Kaboompics License",
       "reviewStatus": "ok",
       "summaryEn": "Lifestyle and interior photo collection with warm, minimal styling; good for blogs, moodboards and feminine brand aesthetics.",
-      "cautionEn": "Check per-photo terms for commercial use and attribution; avoid reselling raw files or using people in sensitive contexts."
+      "cautionEn": "Check per-photo terms for commercial use and attribution; avoid reselling raw files or using people in sensitive contexts.",
+      "graphFormats": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "stocksnap",
@@ -1616,7 +1931,16 @@
       "licenseNameEn": "CC0 1.0",
       "reviewStatus": "ok",
       "summaryEn": "CC0 stock-photo library with a clean, modern look across business, nature and lifestyle; no attribution required.",
-      "cautionEn": "Do not resell unchanged photos; models or trademarks inside the image may still carry separate rights."
+      "cautionEn": "Do not resell unchanged photos; models or trademarks inside the image may still carry separate rights.",
+      "graphFormats": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "rawpixel-public-domain",
@@ -1657,7 +1981,16 @@
       "licenseNameEn": "Public Domain (verify each item)",
       "reviewStatus": "ok",
       "summaryEn": "Rawpixel’s public-domain collection of vintage art, posters, illustrations and historical photos; rich for heritage-style design.",
-      "cautionEn": "Some assets are free public domain while others sit behind a paid licence; verify the specific asset label before use."
+      "cautionEn": "Some assets are free public domain while others sit behind a paid licence; verify the specific asset label before use.",
+      "graphFormats": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "smithsonian-open-access",
@@ -1699,7 +2032,16 @@
       "licenseNameEn": "CC0 1.0",
       "reviewStatus": "reachable-blocked",
       "summaryEn": "Smithsonian Open Access provides CC0 images and data from museums, archives and research centres; excellent for history, science and culture visuals.",
-      "cautionEn": "CC0 covers the museum image, but cultural sensitivity, trademarks and rights in depicted artworks or people may still apply."
+      "cautionEn": "CC0 covers the museum image, but cultural sensitivity, trademarks and rights in depicted artworks or people may still apply.",
+      "graphFormats": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "met-open-access",
@@ -1739,7 +2081,16 @@
       "licenseNameEn": "CC0 1.0 (Open Access items)",
       "reviewStatus": "reachable-blocked",
       "summaryEn": "The Metropolitan Museum of Art Open Access images of public-domain artworks under CC0; ideal for art history, thumbnails and classroom decks.",
-      "cautionEn": "Only works marked Open Access are CC0; check the object page because some modern works and photographs remain copyrighted."
+      "cautionEn": "Only works marked Open Access are CC0; check the object page because some modern works and photographs remain copyrighted.",
+      "graphFormats": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "artic-open-access",
@@ -1780,7 +2131,16 @@
       "licenseNameEn": "CC0 1.0",
       "reviewStatus": "reachable-blocked",
       "summaryEn": "Art Institute of Chicago open-access images of public-domain works under CC0; strong for art, design and Chicago-related stories.",
-      "cautionEn": "Confirm the Open Access status on each object page; do not assume all museum images or texts are CC0."
+      "cautionEn": "Confirm the Open Access status on each object page; do not assume all museum images or texts are CC0.",
+      "graphFormats": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "cma-open-access",
@@ -1821,7 +2181,16 @@
       "licenseNameEn": "CC0 1.0",
       "reviewStatus": "ok",
       "summaryEn": "Cleveland Museum of Art Open Access images and metadata under CC0 for public-domain works; useful for art and cultural explainers.",
-      "cautionEn": "Check each object record for Open Access status and respect cultural-sensitivity notes for certain artifacts."
+      "cautionEn": "Check each object record for Open Access status and respect cultural-sensitivity notes for certain artifacts.",
+      "graphFormats": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "nypl-digital",
@@ -1863,7 +2232,16 @@
       "licenseNameEn": "Public Domain / verify each item",
       "reviewStatus": "ok",
       "summaryEn": "New York Public Library Digital Collections with maps, photographs, posters and manuscripts; many public-domain items, others rights-restricted.",
-      "cautionEn": "Rights vary item by item; read the item’s rights statement and do not treat all library scans as public domain."
+      "cautionEn": "Rights vary item by item; read the item’s rights statement and do not treat all library scans as public domain.",
+      "graphFormats": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "wikimedia-commons",
@@ -1906,7 +2284,16 @@
       "licenseNameEn": "Public Domain / CC series (verify each file)",
       "reviewStatus": "ok",
       "summaryEn": "Massive community archive of public-domain and CC-licensed images, audio and video; likely the broadest source for historical and encyclopedic visuals.",
-      "cautionEn": "Every file has its own licence and attribution requirements; verify the file page, author, source and any personality or trademark restrictions."
+      "cautionEn": "Every file has its own licence and attribution requirements; verify the file page, author, source and any personality or trademark restrictions.",
+      "graphFormats": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "openverse",
@@ -1946,7 +2333,16 @@
       "licenseNameEn": "CC series (filter and verify each item)",
       "reviewStatus": "reachable-blocked",
       "summaryEn": "Openverse searches CC-licensed and public-domain images across many sources; convenient for discovering reusable visuals with licence filters.",
-      "cautionEn": "Openverse is a search layer; confirm the original source page and licence, since metadata can be incomplete or changed."
+      "cautionEn": "Openverse is a search layer; confirm the original source page and licence, since metadata can be incomplete or changed.",
+      "graphFormats": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "nasa-images",
@@ -1987,7 +2383,16 @@
       "licenseNameEn": "NASA Media Usage Guidelines (public domain)",
       "reviewStatus": "ok",
       "summaryEn": "NASA Image Library with high-resolution Earth, space, mission and astronaut images; strong for science communication and space-themed motion graphics.",
-      "cautionEn": "NASA insignia, logos and identifiable people are restricted; do not imply NASA endorsement or use images to mislead."
+      "cautionEn": "NASA insignia, logos and identifiable people are restricted; do not imply NASA endorsement or use images to mislead.",
+      "graphFormats": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "pxhere",
@@ -2026,7 +2431,16 @@
       "licenseNameEn": "CC0 1.0",
       "reviewStatus": "reachable-blocked",
       "summaryEn": "CC0 photo library with varied user-contributed photos across nature, city and objects; quick for no-attribution commercial use.",
-      "cautionEn": "CC0 applies to copyright only; recognizable people, trademarks and private locations may still need permission."
+      "cautionEn": "CC0 applies to copyright only; recognizable people, trademarks and private locations may still need permission.",
+      "graphFormats": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "google-fonts",
@@ -2068,7 +2482,16 @@
       "licenseNameEn": "OFL / Apache 2.0 (per font)",
       "reviewStatus": "ok",
       "summaryEn": "Google Fonts hosts open-source font families under OFL or Apache licences, easy to embed in web and video projects; huge range of Latin and CJK choices.",
-      "cautionEn": "Licence varies by family; keep the font’s licence file and do not resell font files or use reserved font names incorrectly."
+      "cautionEn": "Licence varies by family; keep the font’s licence file and do not resell font files or use reserved font names incorrectly.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "graphStages": [
+        "finish"
+      ]
     },
     {
       "id": "fontsource",
@@ -2108,7 +2531,16 @@
       "licenseNameEn": "Per-font license (OFL / Apache etc.)",
       "reviewStatus": "ok",
       "summaryEn": "Fontsource packages open-source fonts for self-hosting with npm and CDN, making licence files and weights easy to manage.",
-      "cautionEn": "Check each package’s licence (OFL, Apache and others); self-hosting does not remove attribution or reserved-name rules."
+      "cautionEn": "Check each package’s licence (OFL, Apache and others); self-hosting does not remove attribution or reserved-name rules.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "graphStages": [
+        "finish"
+      ]
     },
     {
       "id": "noto-sans-sc",
@@ -2150,7 +2582,16 @@
       "licenseNameEn": "SIL Open Font License 1.1",
       "reviewStatus": "ok",
       "summaryEn": "Noto Sans SC (Source Han Sans Simplified Chinese) is a comprehensive sans-serif family with broad weights, ideal for subtitles, UI and body text.",
-      "cautionEn": "SIL OFL 1.1 allows commercial use and embedding, but do not resell the font by itself or use reserved font names on modified versions."
+      "cautionEn": "SIL OFL 1.1 allows commercial use and embedding, but do not resell the font by itself or use reserved font names on modified versions.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "graphStages": [
+        "finish"
+      ]
     },
     {
       "id": "noto-serif-sc",
@@ -2192,7 +2633,16 @@
       "licenseNameEn": "SIL Open Font License 1.1",
       "reviewStatus": "ok",
       "summaryEn": "Noto Serif SC (Source Han Serif Simplified Chinese) offers a full serif family for titles, editorial layouts and traditional-feeling brand work.",
-      "cautionEn": "SIL OFL 1.1 permits commercial use; keep the licence notice with distributed font files and avoid selling the font standalone."
+      "cautionEn": "SIL OFL 1.1 permits commercial use; keep the licence notice with distributed font files and avoid selling the font standalone.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "graphStages": [
+        "finish"
+      ]
     },
     {
       "id": "source-han-sans",
@@ -2234,7 +2684,16 @@
       "licenseNameEn": "SIL Open Font License 1.1",
       "reviewStatus": "ok",
       "summaryEn": "Source Han Sans is Adobe’s pan-CJK sans-serif family with matched Japanese, Korean and Chinese glyph sets; reliable for multilingual video graphics.",
-      "cautionEn": "SIL OFL 1.1 requires keeping copyright and licence notices; modified versions must not use reserved font names."
+      "cautionEn": "SIL OFL 1.1 requires keeping copyright and licence notices; modified versions must not use reserved font names.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "graphStages": [
+        "finish"
+      ]
     },
     {
       "id": "source-han-serif",
@@ -2276,7 +2735,16 @@
       "licenseNameEn": "SIL Open Font License 1.1",
       "reviewStatus": "ok",
       "summaryEn": "Source Han Serif gives a pan-CJK serif family with consistent weights across languages; suited to documentary titles, books and formal brand systems.",
-      "cautionEn": "SIL OFL 1.1 allows commercial use and embedding but not standalone resale; retain licence files."
+      "cautionEn": "SIL OFL 1.1 allows commercial use and embedding but not standalone resale; retain licence files.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "graphStages": [
+        "finish"
+      ]
     },
     {
       "id": "smiley-sans",
@@ -2318,7 +2786,16 @@
       "licenseNameEn": "SIL Open Font License 1.1",
       "reviewStatus": "ok",
       "summaryEn": "Smiley Sans (DingTalk JinBuTi) is a lively Chinese display sans with condensed, poster-like forms; great for short-video covers and event titles.",
-      "cautionEn": "SIL OFL 1.1 permits commercial use; check that the latest release still uses OFL and keep the licence file with distributed assets."
+      "cautionEn": "SIL OFL 1.1 permits commercial use; check that the latest release still uses OFL and keep the licence file with distributed assets.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "graphStages": [
+        "finish"
+      ]
     },
     {
       "id": "lxgw-wenkai",
@@ -2359,7 +2836,16 @@
       "licenseNameEn": "SIL Open Font License 1.1",
       "reviewStatus": "ok",
       "summaryEn": "LXGW WenKai is a warm Chinese Kai-style font family derived from open-source Klee One; works well for cultural, food and lifestyle titles.",
-      "cautionEn": "SIL OFL 1.1 applies; do not resell the font files or use reserved names on modified versions."
+      "cautionEn": "SIL OFL 1.1 applies; do not resell the font files or use reserved names on modified versions.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "graphStages": [
+        "finish"
+      ]
     },
     {
       "id": "sarasa-gothic",
@@ -2400,7 +2886,16 @@
       "licenseNameEn": "SIL Open Font License 1.1",
       "reviewStatus": "ok",
       "summaryEn": "Sarasa Gothic is a monospaced-friendly pan-CJK family combining Inter and Iosevka with Chinese, Japanese and Korean glyphs; excellent for code and subtitles.",
-      "cautionEn": "SIL OFL 1.1 allows commercial use and embedding; keep the licence notice when distributing the font files."
+      "cautionEn": "SIL OFL 1.1 allows commercial use and embedding; keep the licence notice when distributing the font files.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "graphStages": [
+        "finish"
+      ]
     },
     {
       "id": "harmonyos-sans",
@@ -2441,7 +2936,16 @@
       "licenseNameEn": "HarmonyOS Sans Font License",
       "reviewStatus": "ok",
       "summaryEn": "HarmonyOS Sans is a clean modern Chinese sans-serif released by Huawei for UI and display use; good for tech and product videos.",
-      "cautionEn": "Use is governed by the HarmonyOS Sans font licence, not OFL; read the official terms for commercial use, modification and redistribution."
+      "cautionEn": "Use is governed by the HarmonyOS Sans font licence, not OFL; read the official terms for commercial use, modification and redistribution.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "graphStages": [
+        "finish"
+      ]
     },
     {
       "id": "misans",
@@ -2482,7 +2986,16 @@
       "licenseNameEn": "MiSans Font License",
       "reviewStatus": "ok",
       "summaryEn": "MiSans is Xiaomi’s multi-weight Chinese sans-serif with a neutral, readable look for interfaces, captions and titles.",
-      "cautionEn": "Governed by the MiSans font licence; check official terms for commercial use, embedding and redistribution before shipping."
+      "cautionEn": "Governed by the MiSans font licence; check official terms for commercial use, embedding and redistribution before shipping.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "graphStages": [
+        "finish"
+      ]
     },
     {
       "id": "blender-studio-assets",
@@ -2524,7 +3037,19 @@
       "licenseNameEn": "CC BY 4.0",
       "reviewStatus": "ok",
       "summaryEn": "Blender Studio shares production files, rigs and assets from its open films under CC BY 4.0; valuable for learning 3D workflow and building scenes.",
-      "cautionEn": "Credit Blender Studio and the original production; some included music, textures or characters may carry separate attribution terms."
+      "cautionEn": "Credit Blender Studio and the original production; some included music, textures or characters may carry separate attribution terms.",
+      "graphFormats": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "graphStages": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ]
     },
     {
       "id": "kenney-assets",
@@ -2567,7 +3092,19 @@
       "licenseNameEn": "CC0 1.0",
       "reviewStatus": "ok",
       "summaryEn": "Kenney’s huge CC0 library of 2D, 3D, UI, audio and game kits with cohesive cartoon styles; fastest route to consistent game prototypes.",
-      "cautionEn": "CC0 allows commercial use, but do not resell or redistribute the raw packs as your own asset library."
+      "cautionEn": "CC0 allows commercial use, but do not resell or redistribute the raw packs as your own asset library.",
+      "graphFormats": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "graphStages": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ]
     },
     {
       "id": "opengameart-assets",
@@ -2610,7 +3147,19 @@
       "licenseNameEn": "CC series (verify each item)",
       "reviewStatus": "ok",
       "summaryEn": "OpenGameArt hosts community 2D, 3D and audio game assets under mixed CC licences; broad choice for indie prototypes and jam projects.",
-      "cautionEn": "Check each asset’s licence (CC0, CC BY, CC BY-SA, GPL) and keep author credits; some packs combine multiple licences."
+      "cautionEn": "Check each asset’s licence (CC0, CC BY, CC BY-SA, GPL) and keep author credits; some packs combine multiple licences.",
+      "graphFormats": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "graphStages": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ]
     },
     {
       "id": "mixkit-templates",
@@ -2652,7 +3201,19 @@
       "licenseNameEn": "Mixkit Template Free License",
       "reviewStatus": "ok",
       "summaryEn": "Mixkit’s free video templates for Premiere Pro, After Effects and DaVinci Resolve, covering intros, lower thirds and social openers.",
-      "cautionEn": "Free licence may restrict resale or redistribution of template files; check whether third-party fonts or music inside need separate licences."
+      "cautionEn": "Free licence may restrict resale or redistribution of template files; check whether third-party fonts or music inside need separate licences.",
+      "graphFormats": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "graphStages": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ]
     },
     {
       "id": "freshluts",
@@ -2693,7 +3254,19 @@
       "licenseNameEn": "Per-author license labels (verify each item)",
       "reviewStatus": "ok",
       "summaryEn": "FreshLUTs is a community library of free LUTs with previews and per-creator licence labels; useful for experimenting with colour looks.",
-      "cautionEn": "Each LUT has its own author licence; check commercial-use permission and avoid assuming every download is unrestricted."
+      "cautionEn": "Each LUT has its own author licence; check commercial-use permission and avoid assuming every download is unrestricted.",
+      "graphFormats": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "graphStages": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ]
     },
     {
       "id": "iwltbap-free-luts",
@@ -2733,7 +3306,19 @@
       "licenseNameEn": "IWLTBAP Free LUT License",
       "reviewStatus": "ok",
       "summaryEn": "IWLTBAP offers a small set of free cinematic LUTs with a dedicated free licence; easy starting points for log footage looks.",
-      "cautionEn": "Free LUT licence covers use in your own video projects but may limit resale or redistribution; keep the licence page with the download."
+      "cautionEn": "Free LUT licence covers use in your own video projects but may limit resale or redistribution; keep the licence page with the download.",
+      "graphFormats": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "graphStages": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ]
     },
     {
       "id": "tvcn-studio-templates",
@@ -2776,7 +3361,19 @@
       "reviewStatus": "ok",
       "summaryEn": "TVCN’s own editable record templates for shot lists, call sheets and delivery checks, released under CC BY-SA 4.0; designed to adapt to small video teams.",
       "cautionEn": "CC BY-SA 4.0 requires credit and share-alike for adapted templates; do not claim the original as your own proprietary product.",
-      "sourceUrlEn": "https://learn.tvcn.org/en/"
+      "sourceUrlEn": "https://learn.tvcn.org/en/",
+      "graphFormats": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "graphStages": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ]
     },
     {
       "id": "mazwai",
@@ -2816,7 +3413,16 @@
       "licenseNameEn": "Mazwai / Magnific video license (verify each clip)",
       "reviewStatus": "reachable-blocked",
       "summaryEn": "Mazwai curates cinematic free stock footage from selected filmmakers; strong for moody establishing shots and travel sequences.",
-      "cautionEn": "Each clip follows the Mazwai/Magnific licence; check commercial use, attribution and whether people or locations add restrictions."
+      "cautionEn": "Each clip follows the Mazwai/Magnific licence; check commercial use, attribution and whether people or locations add restrictions.",
+      "graphFormats": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "loc-free-to-use",
@@ -2857,7 +3463,16 @@
       "licenseNameEn": "Public Domain / Rights Checked",
       "reviewStatus": "ok",
       "summaryEn": "Library of Congress “Free to Use” sets gather public-domain and rights-cleared photos, posters and prints; excellent for US history and archival design.",
-      "cautionEn": "The Library of Congress notes that rights review is not legal clearance; verify each item for privacy, publicity or third-party rights."
+      "cautionEn": "The Library of Congress notes that rights review is not legal clearance; verify each item for privacy, publicity or third-party rights.",
+      "graphFormats": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "zcool-kuaile",
@@ -2898,7 +3513,16 @@
       "licenseNameEn": "ZCOOL Free Commercial Font License",
       "reviewStatus": "ok",
       "summaryEn": "ZCOOL KuaiLe is a playful Chinese display font with rounded, cartoon-like strokes; ideal for children, food and casual short-video covers.",
-      "cautionEn": "Free commercial licences from ZCOOL still have terms; confirm the current official licence and avoid reselling the font files."
+      "cautionEn": "Free commercial licences from ZCOOL still have terms; confirm the current official licence and avoid reselling the font files.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "graphStages": [
+        "finish"
+      ]
     },
     {
       "id": "renderforest-free",
@@ -2938,7 +3562,19 @@
       "licenseNameEn": "Renderforest Free Plan Terms",
       "reviewStatus": "ok",
       "summaryEn": "Renderforest’s free plan offers online template-based intros, explainers and slideshows; convenient for quick drafts without local software.",
-      "cautionEn": "Free-plan exports may include watermark or resolution limits and restrictions on commercial use; review the current free-plan terms."
+      "cautionEn": "Free-plan exports may include watermark or resolution limits and restrictions on commercial use; review the current free-plan terms.",
+      "graphFormats": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "graphStages": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ]
     },
     {
       "id": "kdenlive-templates",
@@ -2978,7 +3614,19 @@
       "licenseNameEn": "GPL-2.0-or-later",
       "reviewStatus": "ok",
       "summaryEn": "Kdenlive project templates are open-licensed editing layouts for the free Kdenlive editor; useful for quick lower thirds and multi-track setups.",
-      "cautionEn": "Template files use GPL-2.0-or-later; check whether bundled graphics, fonts or music carry separate licences."
+      "cautionEn": "Template files use GPL-2.0-or-later; check whether bundled graphics, fonts or music carry separate licences.",
+      "graphFormats": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "graphStages": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ]
     },
     {
       "id": "polyhaven-models",
@@ -3020,7 +3668,16 @@
       "licenseNameEn": "CC0 1.0",
       "reviewStatus": "ok",
       "summaryEn": "Poly Haven provides high-quality CC0 3D models with clean topology and PBR textures; ready for commercial rendering and game scenes.",
-      "cautionEn": "CC0 removes copyright barriers, but do not imply the asset was created by your studio; check heavy download sizes."
+      "cautionEn": "CC0 removes copyright barriers, but do not imply the asset was created by your studio; check heavy download sizes.",
+      "graphFormats": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop",
+        "product-ecommerce"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "smithsonian-3d",
@@ -3062,7 +3719,16 @@
       "licenseNameEn": "CC0 1.0",
       "reviewStatus": "reachable-blocked",
       "summaryEn": "Smithsonian 3D offers CC0 scans of artifacts, fossils and museum objects; ideal for educational explainers and virtual exhibits.",
-      "cautionEn": "CC0 covers the scan; respect cultural-sensitivity notes and do not present reconstructed colour or missing parts as fact."
+      "cautionEn": "CC0 covers the scan; respect cultural-sensitivity notes and do not present reconstructed colour or missing parts as fact.",
+      "graphFormats": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop",
+        "documentary-archive"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "nasa-3d",
@@ -3104,7 +3770,16 @@
       "licenseNameEn": "NASA Media Usage Guidelines",
       "reviewStatus": "ok",
       "summaryEn": "NASA 3D Resources provides models of spacecraft, satellites and terrain for educational and visualisation work; good for space explainers.",
-      "cautionEn": "NASA media guidelines apply; do not use NASA logos or imply endorsement, and check individual model credits."
+      "cautionEn": "NASA media guidelines apply; do not use NASA logos or imply endorsement, and check individual model credits.",
+      "graphFormats": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "sketchfab-cc",
@@ -3146,7 +3821,15 @@
       "licenseNameEn": "CC 系列",
       "reviewStatus": "ok",
       "summaryEn": "Sketchfab hosts downloadable Creative Commons 3D models from independent artists; huge range from props to scanned environments.",
-      "cautionEn": "Each model has its own CC licence; check downloads for CC BY, CC BY-SA or CC BY-NC and credit the author."
+      "cautionEn": "Each model has its own CC licence; check downloads for CC BY, CC BY-SA or CC BY-NC and credit the author.",
+      "graphFormats": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "blenderkit-free",
@@ -3187,7 +3870,15 @@
       "licenseNameEn": "BlenderKit License",
       "reviewStatus": "ok",
       "summaryEn": "BlenderKit’s free asset library offers Blender-native models, materials and brushes with in-app browsing.",
-      "cautionEn": "Free assets use the BlenderKit licence and usually require keeping the asset for its intended use; check attribution and resale restrictions."
+      "cautionEn": "Free assets use the BlenderKit licence and usually require keeping the asset for its intended use; check attribution and resale restrictions.",
+      "graphFormats": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "ambientcg",
@@ -3229,7 +3920,15 @@
       "licenseNameEn": "CC0 1.0",
       "reviewStatus": "ok",
       "summaryEn": "ambientCG delivers large CC0 PBR material packs—wood, metal, concrete, fabric and more—with consistent tileable maps.",
-      "cautionEn": "CC0 allows commercial use; avoid redistributing the raw material library as a competing download."
+      "cautionEn": "CC0 allows commercial use; avoid redistributing the raw material library as a competing download.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "polyhaven-textures",
@@ -3271,7 +3970,16 @@
       "licenseNameEn": "CC0 1.0",
       "reviewStatus": "ok",
       "summaryEn": "Poly Haven PBR textures include 4K/8K maps for surfaces, walls and ground, all under CC0; reliable for realistic renders.",
-      "cautionEn": "CC0 applies, but heavy file sizes may slow scenes; credit is optional and always appreciated."
+      "cautionEn": "CC0 applies, but heavy file sizes may slow scenes; credit is optional and always appreciated.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic",
+        "product-ecommerce"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "nasa-visible-earth",
@@ -3312,7 +4020,16 @@
       "licenseNameEn": "NASA Media Usage Guidelines",
       "reviewStatus": "ok",
       "summaryEn": "NASA Visible Earth offers global satellite imagery, Blue Marble maps and Earth observation textures for scientific and editorial visuals.",
-      "cautionEn": "NASA guidelines apply; do not imply endorsement or alter images in ways that misrepresent scientific data."
+      "cautionEn": "NASA guidelines apply; do not imply endorsement or alter images in ways that misrepresent scientific data.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "wikimedia-textures",
@@ -3354,7 +4071,15 @@
       "licenseNameEn": "CC 系列 / 公共领域",
       "reviewStatus": "ok",
       "summaryEn": "Wikimedia Commons hosts patterns, seamless textures and background images under mixed public-domain and CC licences.",
-      "cautionEn": "Check each file page for licence and attribution; some scans may contain third-party patterns or logos."
+      "cautionEn": "Check each file page for licence and attribution; some scans may contain third-party patterns or logos.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "opengameart-textures",
@@ -3395,7 +4120,16 @@
       "licenseNameEn": "CC 系列",
       "reviewStatus": "ok",
       "summaryEn": "OpenGameArt texture packs cover stylised ground, walls and sci-fi surfaces under mixed CC licences, popular in indie games.",
-      "cautionEn": "Licences vary by pack; verify commercial use, attribution and share-alike before shipping."
+      "cautionEn": "Licences vary by pack; verify commercial use, attribution and share-alike before shipping.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic",
+        "game-tech-trailer"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "openmoji",
@@ -3436,7 +4170,16 @@
       "licenseNameEn": "CC BY-SA 4.0",
       "reviewStatus": "ok",
       "summaryEn": "OpenMoji is an open-source emoji set with SVG and PNG styles under CC BY-SA 4.0; great for playful infographics and slides.",
-      "cautionEn": "CC BY-SA 4.0 requires attribution and share-alike for adapted icons; include the licence and author credit."
+      "cautionEn": "CC BY-SA 4.0 requires attribution and share-alike for adapted icons; include the licence and author credit.",
+      "graphFormats": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service",
+        "kids-storybook"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "lucide",
@@ -3477,7 +4220,15 @@
       "licenseNameEn": "ISC License",
       "reviewStatus": "ok",
       "summaryEn": "Lucide is a clean open-source icon family (ISC licence) with consistent stroke style and framework packages; ideal for UI and diagrams.",
-      "cautionEn": "ISC requires keeping the copyright notice; do not register the icons as your own trademark."
+      "cautionEn": "ISC requires keeping the copyright notice; do not register the icons as your own trademark.",
+      "graphFormats": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "twemoji",
@@ -3518,7 +4269,15 @@
       "licenseNameEn": "CC BY 4.0",
       "reviewStatus": "ok",
       "summaryEn": "Twemoji is Twitter/X’s open-source emoji set under CC BY 4.0, covering Unicode emoji in SVG and PNG.",
-      "cautionEn": "CC BY 4.0 requires attribution; do not use Twitter/X trademarks or imply endorsement."
+      "cautionEn": "CC BY 4.0 requires attribution; do not use Twitter/X trademarks or imply endorsement.",
+      "graphFormats": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "undraw",
@@ -3559,7 +4318,16 @@
       "licenseNameEn": "unDraw License",
       "reviewStatus": "ok",
       "summaryEn": "unDraw offers customisable SVG illustrations under a permissive licence, with a consistent flat style and colour editing; good for explainers and decks.",
-      "cautionEn": "Do not resell or redistribute illustrations as a competing library; avoid implying endorsement by the illustrator."
+      "cautionEn": "Do not resell or redistribute illustrations as a competing library; avoid implying endorsement by the illustrator.",
+      "graphFormats": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service",
+        "animation-comic"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "storyset",
@@ -3600,7 +4368,16 @@
       "licenseNameEn": "Freepik Free License",
       "reviewStatus": "ok",
       "summaryEn": "Storyset by Freepik provides editable vector illustrations and concept scenes with animation options; useful for websites and explainers.",
-      "cautionEn": "Free use requires attribution to Storyset/Freepik; check whether the free licence permits client work and avoid reselling the illustrations."
+      "cautionEn": "Free use requires attribution to Storyset/Freepik; check whether the free licence permits client work and avoid reselling the illustrations.",
+      "graphFormats": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service",
+        "animation-comic"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "vidsplay",
@@ -3641,7 +4418,16 @@
       "licenseNameEn": "Vidsplay License",
       "reviewStatus": "ok",
       "summaryEn": "Vidsplay offers free stock video clips for personal and commercial projects; simple catalogue of nature, city and abstract footage.",
-      "cautionEn": "Attribution is generally required and some clips may not be redistributed; check the Vidsplay licence per clip."
+      "cautionEn": "Attribution is generally required and some clips may not be redistributed; check the Vidsplay licence per clip.",
+      "graphFormats": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "vimeo-cc",
@@ -3681,7 +4467,16 @@
       "licenseNameEn": "CC 系列",
       "reviewStatus": "ok",
       "summaryEn": "Vimeo Creative Commons search lets creators filter videos by CC licence for reuse and remix; strong for documentary and experimental footage.",
-      "cautionEn": "Each video’s CC licence governs reuse; check whether it is BY, BY-SA or BY-NC, and respect people and music inside."
+      "cautionEn": "Each video’s CC licence governs reuse; check whether it is BY, BY-SA or BY-NC, and respect people and music inside.",
+      "graphFormats": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "soundcloud-cc",
@@ -3721,7 +4516,16 @@
       "licenseNameEn": "CC 系列",
       "reviewStatus": "ok",
       "summaryEn": "SoundCloud Creative Commons filter surfaces tracks that allow reuse under CC licences; useful for finding indie music and spoken audio.",
-      "cautionEn": "Each track has a specific CC licence; some are non-commercial or no-derivatives, and embedded players do not grant download rights."
+      "cautionEn": "Each track has a specific CC licence; some are non-commercial or no-derivatives, and embedded players do not grant download rights.",
+      "graphFormats": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "id": "jamendo",
@@ -3762,7 +4566,16 @@
       "licenseNameEn": "CC 系列 / Jamendo 授权",
       "reviewStatus": "ok",
       "summaryEn": "Jamendo offers free and licensed music from independent artists, with many Creative Commons tracks for video and podcast use.",
-      "cautionEn": "Free tracks have per-track CC terms, while commercial use may require a Jamendo licence; check the track page carefully."
+      "cautionEn": "Free tracks have per-track CC terms, while commercial use may require a Jamendo licence; check the track page carefully.",
+      "graphFormats": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "id": "sonniss-gdc",
@@ -3802,7 +4615,16 @@
       "licenseNameEn": "Sonniss GDC License",
       "reviewStatus": "ok",
       "summaryEn": "Sonniss releases massive free game-audio bundles from GDC with thousands of high-quality sound effects under the Sonniss GDC licence.",
-      "cautionEn": "The licence allows use in games and media but likely prohibits reselling or redistributing raw files; keep the licence file with the download."
+      "cautionEn": "The licence allows use in games and media but likely prohibits reselling or redistributing raw files; keep the licence file with the download.",
+      "graphFormats": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "id": "freetousesounds",
@@ -3843,7 +4665,16 @@
       "licenseNameEn": "Free To Use Sounds License",
       "reviewStatus": "ok",
       "summaryEn": "Free To Use Sounds provides field recordings, ambience and travel audio from around the world under a free licence.",
-      "cautionEn": "Check the current free licence for attribution and redistribution limits; some recordings may feature identifiable voices or music."
+      "cautionEn": "Check the current free licence for attribution and redistribution limits; some recordings may feature identifiable voices or music.",
+      "graphFormats": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "id": "nappy",
@@ -3883,7 +4714,16 @@
       "licenseNameEn": "Nappy License",
       "reviewStatus": "reachable-blocked",
       "summaryEn": "Nappy offers warm, diverse lifestyle and business photos under the Nappy License, with a focus on underrepresented people and everyday work.",
-      "cautionEn": "Do not resell raw photos; avoid sensitive or defamatory use of people shown and check whether attribution is requested."
+      "cautionEn": "Do not resell raw photos; avoid sensitive or defamatory use of people shown and check whether attribution is requested.",
+      "graphFormats": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "reshot",
@@ -3924,7 +4764,16 @@
       "status": "retired",
       "reviewStatus": "retired",
       "summaryEn": "Reshot is a curated free photo library with a clean editorial aesthetic across work, nature and lifestyle; easy for websites and social.",
-      "cautionEn": "Free licence may restrict resale and require checking model/property rights; read the current Reshot licence."
+      "cautionEn": "Free licence may restrict resale and require checking model/property rights; read the current Reshot licence.",
+      "graphFormats": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "freepik",
@@ -3966,7 +4815,16 @@
       "licenseNameEn": "Freepik Free License",
       "reviewStatus": "reachable-blocked",
       "summaryEn": "Freepik’s free tier provides vectors, photos, icons and templates for personal and commercial projects with attribution.",
-      "cautionEn": "Free assets require crediting Freepik and the author; check per-asset restrictions and avoid using branded or editorial assets without clearance."
+      "cautionEn": "Free assets require crediting Freepik and the author; check per-asset restrictions and avoid using branded or editorial assets without clearance.",
+      "graphFormats": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "jetbrains-mono",
@@ -4007,7 +4865,16 @@
       "licenseNameEn": "SIL OFL 1.1",
       "reviewStatus": "ok",
       "summaryEn": "JetBrains Mono is a clear open-source monospace font designed for code editors; works for tech video captions and terminal graphics.",
-      "cautionEn": "SIL OFL 1.1 allows commercial use and embedding; do not resell the font alone or use reserved names on modified versions."
+      "cautionEn": "SIL OFL 1.1 allows commercial use and embedding; do not resell the font alone or use reserved names on modified versions.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "graphStages": [
+        "finish"
+      ]
     },
     {
       "id": "inter",
@@ -4048,7 +4915,16 @@
       "licenseNameEn": "SIL OFL 1.1",
       "reviewStatus": "ok",
       "summaryEn": "Inter is a highly legible open-source sans-serif optimised for screens and UI; a safe default for English subtitles and titles.",
-      "cautionEn": "SIL OFL 1.1 applies; keep the licence notice and do not sell the font as a standalone product."
+      "cautionEn": "SIL OFL 1.1 applies; keep the licence notice and do not sell the font as a standalone product.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "graphStages": [
+        "finish"
+      ]
     },
     {
       "id": "ibm-plex",
@@ -4089,7 +4965,16 @@
       "licenseNameEn": "SIL OFL 1.1",
       "reviewStatus": "ok",
       "summaryEn": "IBM Plex is a versatile open-source superfamily with sans, serif, mono and condensed styles; strong for tech and editorial branding.",
-      "cautionEn": "SIL OFL 1.1 allows commercial use; retain licence notices and avoid reselling font files."
+      "cautionEn": "SIL OFL 1.1 allows commercial use; retain licence notices and avoid reselling font files.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "graphStages": [
+        "finish"
+      ]
     },
     {
       "id": "alibaba-puhuiti",
@@ -4130,7 +5015,16 @@
       "licenseNameEn": "Alibaba PuHuiTi License",
       "reviewStatus": "ok",
       "summaryEn": "Alibaba PuHuiTi is a comprehensive Chinese sans-serif family offered free for commercial use by Alibaba; practical for e-commerce and UI.",
-      "cautionEn": "Use follows the Alibaba PuHuiTi licence; check current official terms and do not resell the font files."
+      "cautionEn": "Use follows the Alibaba PuHuiTi licence; check current official terms and do not resell the font files.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "graphStages": [
+        "finish"
+      ]
     },
     {
       "id": "panzoid",
@@ -4170,7 +5064,19 @@
       "licenseNameEn": "Panzoid Terms",
       "reviewStatus": "reachable-blocked",
       "summaryEn": "Panzoid is a browser-based 3D intro and outro maker with community templates; quick for gaming and YouTube channel branding.",
-      "cautionEn": "Free templates may use third-party assets and licences; check commercial use and avoid uploading copyrighted music or logos."
+      "cautionEn": "Free templates may use third-party assets and licences; check commercial use and avoid uploading copyrighted music or logos.",
+      "graphFormats": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "graphStages": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ]
     },
     {
       "id": "canva-free",
@@ -4210,7 +5116,19 @@
       "licenseNameEn": "Canva Free Terms",
       "reviewStatus": "reachable-blocked",
       "summaryEn": "Canva’s free tier includes templates, photos and graphics for quick social and presentation visuals; easy for non-designers.",
-      "cautionEn": "Free elements have their own licences; some require Pro, and you may not resell or redistribute raw elements outside a design."
+      "cautionEn": "Free elements have their own licences; some require Pro, and you may not resell or redistribute raw elements outside a design.",
+      "graphFormats": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "graphStages": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ]
     },
     {
       "id": "quaternius",
@@ -4252,7 +5170,16 @@
       "licenseNameEn": "CC0 1.0",
       "reviewStatus": "ok",
       "summaryEn": "Quaternius creates CC0 low-poly 3D models, characters and nature packs with game-ready stylised looks; great for prototypes and animation.",
-      "cautionEn": "CC0 allows commercial use, but do not resell the raw packs as your own or imply endorsement."
+      "cautionEn": "CC0 allows commercial use, but do not resell the raw packs as your own or imply endorsement.",
+      "graphFormats": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop",
+        "scenery-atmosphere"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "kenney-3d",
@@ -4294,7 +5221,15 @@
       "licenseNameEn": "CC0 1.0",
       "reviewStatus": "ok",
       "summaryEn": "Kenney’s CC0 3D asset packs cover characters, buildings, vehicles and nature in a consistent low-poly style; fast for game scenes.",
-      "cautionEn": "CC0 applies; do not redistribute the raw packs as a competing library."
+      "cautionEn": "CC0 applies; do not redistribute the raw packs as a competing library.",
+      "graphFormats": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "sharetextures",
@@ -4335,7 +5270,15 @@
       "licenseNameEn": "CC0 1.0",
       "reviewStatus": "ok",
       "summaryEn": "ShareTextures provides CC0 PBR materials, textures and models with regular new additions; suitable for realistic renders.",
-      "cautionEn": "CC0 allows commercial use; avoid redistributing the raw library as a stock collection."
+      "cautionEn": "CC0 allows commercial use; avoid redistributing the raw library as a stock collection.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "iconify",
@@ -4376,7 +5319,15 @@
       "licenseNameEn": "Mixed Open Licenses",
       "reviewStatus": "ok",
       "summaryEn": "Iconify aggregates tens of thousands of open-source icons from many sets into one searchable API and toolkit.",
-      "cautionEn": "Each icon set has its own licence; check attribution, share-alike or no-commercial terms for the specific set you use."
+      "cautionEn": "Each icon set has its own licence; check attribution, share-alike or no-commercial terms for the specific set you use.",
+      "graphFormats": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "fontawesome-free",
@@ -4417,7 +5368,15 @@
       "licenseNameEn": "CC BY 4.0 / SIL OFL",
       "reviewStatus": "ok",
       "summaryEn": "Font Awesome Free includes solid, regular and brand icon sets under CC BY 4.0, SIL OFL and MIT depending on the files.",
-      "cautionEn": "Keep attribution and licence notices; brand logos are trademarks, and brand icons may not be used to imply endorsement."
+      "cautionEn": "Keep attribution and licence notices; brand logos are trademarks, and brand icons may not be used to imply endorsement.",
+      "graphFormats": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "heroicons",
@@ -4458,7 +5417,15 @@
       "licenseNameEn": "MIT License",
       "reviewStatus": "ok",
       "summaryEn": "Heroicons is a clean MIT-licensed SVG icon set from the makers of Tailwind CSS, available in outline and solid styles.",
-      "cautionEn": "MIT requires keeping the copyright notice; do not register the icons as your own."
+      "cautionEn": "MIT requires keeping the copyright notice; do not register the icons as your own.",
+      "graphFormats": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "commercialUse": "yes",
@@ -4498,7 +5465,16 @@
       "licenseNameEn": "CC BY 4.0",
       "reviewStatus": "ok",
       "summaryEn": "Scott Buckley’s cinematic and ambient music library is released under CC BY 4.0; rich for documentary, trailer and emotional storytelling.",
-      "cautionEn": "Credit “Music by Scott Buckley – released under CC BY 4.0” and keep the licence link; some tracks may be registered with Content ID."
+      "cautionEn": "Credit “Music by Scott Buckley – released under CC BY 4.0” and keep the licence link; some tracks may be registered with Content ID.",
+      "graphFormats": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "commercialUse": "yes",
@@ -4538,7 +5514,16 @@
       "licenseNameEn": "CC BY 4.0",
       "reviewStatus": "ok",
       "summaryEn": "Silverman Sound Studios provides cinematic and light background music under CC BY 4.0; useful for explainers, ads and short films.",
-      "cautionEn": "Attribution to Silverman Sound Studios and the track title is required; keep the licence link in the description."
+      "cautionEn": "Attribution to Silverman Sound Studios and the track title is required; keep the licence link in the description.",
+      "graphFormats": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "commercialUse": "yes",
@@ -4578,7 +5563,16 @@
       "licenseNameEn": "CC BY 4.0",
       "reviewStatus": "ok",
       "summaryEn": "Audionautix offers genre-diverse production music by Jason Shaw under CC BY 4.0; convenient for vlogs, podcasts and corporate edits.",
-      "cautionEn": "Credit “Audionautix.com” and the track as required; do not claim ownership or register the music with Content ID."
+      "cautionEn": "Credit “Audionautix.com” and the track as required; do not claim ownership or register the music with Content ID.",
+      "graphFormats": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "commercialUse": "yes",
@@ -4619,7 +5613,16 @@
       "licenseNameEn": "CC BY 4.0（附一项限制）",
       "reviewStatus": "ok",
       "summaryEn": "Soundimage.org by Eric Matyas supplies atmospheric and game-style music under CC BY 4.0 with a small attribution condition.",
-      "cautionEn": "Credit Eric Matyas and soundimage.org as specified; check the site’s additional restriction before commercial release."
+      "cautionEn": "Credit Eric Matyas and soundimage.org as specified; check the site’s additional restriction before commercial release.",
+      "graphFormats": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "commercialUse": "conditional",
@@ -4659,7 +5662,16 @@
       "licenseNameEn": "Purple Planet 免费许可（需署名）",
       "reviewStatus": "ok",
       "summaryEn": "Purple Planet provides production music with a free licence requiring attribution; broad moods for video, games and presentations.",
-      "cautionEn": "The free licence requires credit to Purple Planet and restricts some uses; check the official terms for broadcast or client work."
+      "cautionEn": "The free licence requires credit to Purple Planet and restricts some uses; check the official terms for broadcast or client work.",
+      "graphFormats": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "commercialUse": "yes",
@@ -4699,7 +5711,16 @@
       "licenseNameEn": "Mixkit Stock Music Free License",
       "reviewStatus": "ok",
       "summaryEn": "Mixkit’s free stock music is cleared for commercial use without attribution, covering trailers, ambient and upbeat cues.",
-      "cautionEn": "Do not resell tracks or upload them to Content ID; avoid using the music as a standalone product."
+      "cautionEn": "Do not resell tracks or upload them to Content ID; avoid using the music as a standalone product.",
+      "graphFormats": [
+        "music-video",
+        "narrative-short",
+        "animation-comic",
+        "documentary-archive"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "commercialUse": "yes",
@@ -4739,7 +5760,16 @@
       "licenseNameEn": "PacDV Free Sound Effects Terms",
       "reviewStatus": "ok",
       "summaryEn": "PacDV offers a small, long-running library of free sound effects for film, video and games, with straightforward terms.",
-      "cautionEn": "Check the PacDV terms for attribution and redistribution; do not resell raw sounds as a library."
+      "cautionEn": "Check the PacDV terms for attribution and redistribution; do not resell raw sounds as a library.",
+      "graphFormats": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "commercialUse": "yes",
@@ -4779,7 +5809,16 @@
       "licenseNameEn": "SoundJay Terms of Use",
       "reviewStatus": "ok",
       "summaryEn": "SoundJay provides a practical library of free sound effects and production music with simple terms of use.",
-      "cautionEn": "Free use may require attribution and prohibits redistributing sounds as a stock collection; check per-sound notes."
+      "cautionEn": "Free use may require attribution and prohibits redistributing sounds as a stock collection; check per-sound notes.",
+      "graphFormats": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "commercialUse": "conditional",
@@ -4820,7 +5859,16 @@
       "licenseNameEn": "freeSFX End User Licence Agreement",
       "reviewStatus": "ok",
       "summaryEn": "freeSFX offers a wide library of free sound effects and music for film, TV and games under an end-user licence.",
-      "cautionEn": "Free licence may require credit and restrict redistribution; check the EULA for commercial and broadcast use."
+      "cautionEn": "Free licence may require credit and restrict redistribution; check the EULA for commercial and broadcast use.",
+      "graphFormats": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "commercialUse": "conditional",
@@ -4860,7 +5908,16 @@
       "licenseNameEn": "CC BY / CC BY-NC（逐条核对）",
       "reviewStatus": "ok",
       "summaryEn": "Orange Free Sounds provides free sound effects and music under CC BY or CC BY-NC depending on the item.",
-      "cautionEn": "Check whether each item is CC BY or NC; credit the site/author and avoid commercial use of NC items."
+      "cautionEn": "Check whether each item is CC BY or NC; credit the site/author and avoid commercial use of NC items.",
+      "graphFormats": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "commercialUse": "conditional",
@@ -4903,7 +5960,16 @@
       "licenseNameEn": "Public Domain / CC series",
       "reviewStatus": "reachable-blocked",
       "summaryEn": "Wikimedia Commons audio includes public-domain recordings, spoken voice and CC-licensed music and effects; broad historical and language coverage.",
-      "cautionEn": "Every file has its own licence and attribution; verify the file page and any personality or trademark rights in the recording."
+      "cautionEn": "Every file has its own licence and attribution; verify the file page and any personality or trademark rights in the recording.",
+      "graphFormats": [
+        "narrative-short",
+        "animation-comic",
+        "motion-graphics-loop",
+        "brand-corporate"
+      ],
+      "graphStages": [
+        "sound"
+      ]
     },
     {
       "commercialUse": "conditional",
@@ -4944,7 +6010,19 @@
       "licenseNameEn": "Lottie Simple License",
       "reviewStatus": "ok",
       "summaryEn": "LottieFiles hosts lightweight JSON animations for web and apps, with a large free library and preview tools.",
-      "cautionEn": "Free animations use the Lottie Simple License; check author terms, and do not resell animations as your own."
+      "cautionEn": "Free animations use the Lottie Simple License; check author terms, and do not resell animations as your own.",
+      "graphFormats": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "graphStages": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ]
     },
     {
       "commercialUse": "yes",
@@ -4986,7 +6064,19 @@
       "licenseNameEn": "CC BY 4.0",
       "reviewStatus": "ok",
       "summaryEn": "SlidesCarnival offers free presentation templates under CC BY 4.0, with colourful layouts and editable graphics.",
-      "cautionEn": "Credit SlidesCarnival as required; do not resell the templates or remove attribution."
+      "cautionEn": "Credit SlidesCarnival as required; do not resell the templates or remove attribution.",
+      "graphFormats": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "graphStages": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ]
     },
     {
       "commercialUse": "yes",
@@ -5027,7 +6117,19 @@
       "licenseNameEn": "Slidesgo Terms — free tier",
       "reviewStatus": "ok",
       "summaryEn": "Slidesgo provides free Google Slides, PowerPoint and Canva templates with modern layouts and illustrations.",
-      "cautionEn": "Free-tier terms require attribution and limit resale; some templates use Freepik assets with separate conditions."
+      "cautionEn": "Free-tier terms require attribution and limit resale; some templates use Freepik assets with separate conditions.",
+      "graphFormats": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "graphStages": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ]
     },
     {
       "commercialUse": "yes",
@@ -5067,7 +6169,19 @@
       "licenseNameEn": "CC BY-SA 4.0",
       "reviewStatus": "ok",
       "summaryEn": "Lutify.me offers free LUTs released under CC BY-SA 4.0, suitable for quick cinematic looks on log footage.",
-      "cautionEn": "Credit Lutify.me and share adaptations under the same licence; do not resell the LUT files."
+      "cautionEn": "Credit Lutify.me and share adaptations under the same licence; do not resell the LUT files.",
+      "graphFormats": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "graphStages": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ]
     },
     {
       "commercialUse": "yes",
@@ -5109,7 +6223,19 @@
       "licenseNameEn": "PresentationGO Terms (attribution)",
       "reviewStatus": "ok",
       "summaryEn": "PresentationGO offers free diagram and infographic templates for PowerPoint and Google Slides, with editable shapes.",
-      "cautionEn": "Free use requires attribution to PresentationGO; do not resell templates or remove credits."
+      "cautionEn": "Free use requires attribution to PresentationGO; do not resell templates or remove credits.",
+      "graphFormats": [
+        "narrative-short",
+        "brand-corporate",
+        "vertical-drama",
+        "explainer-tutorial"
+      ],
+      "graphStages": [
+        "initiation",
+        "storyboard",
+        "editing",
+        "delivery"
+      ]
     },
     {
       "commercialUse": "yes",
@@ -5150,7 +6276,16 @@
       "licenseNameEn": "SIL Open Font License 1.1",
       "reviewStatus": "ok",
       "summaryEn": "ZCOOL XiaoWei is an elegant Chinese display font with thin, literary strokes; suited to cultural posters, poetry and book titles.",
-      "cautionEn": "SIL OFL 1.1 allows commercial use; keep the licence file and avoid selling the font standalone."
+      "cautionEn": "SIL OFL 1.1 allows commercial use; keep the licence file and avoid selling the font standalone.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "graphStages": [
+        "finish"
+      ]
     },
     {
       "commercialUse": "yes",
@@ -5191,7 +6326,16 @@
       "licenseNameEn": "SIL Open Font License 1.1",
       "reviewStatus": "ok",
       "summaryEn": "Ma Shan Zheng is a brush-style Chinese calligraphy font based on a historical style; strong for festival and traditional titles.",
-      "cautionEn": "SIL OFL 1.1 applies; do not resell font files or use reserved names on modified versions."
+      "cautionEn": "SIL OFL 1.1 applies; do not resell font files or use reserved names on modified versions.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "graphStages": [
+        "finish"
+      ]
     },
     {
       "commercialUse": "yes",
@@ -5232,7 +6376,16 @@
       "licenseNameEn": "SIL Open Font License 1.1",
       "reviewStatus": "ok",
       "summaryEn": "ZCOOL QingKe HuangYou is a bold, rounded Chinese display font with a retro poster feel; good for food and event titles.",
-      "cautionEn": "SIL OFL 1.1 allows commercial use; retain the licence notice when distributing fonts."
+      "cautionEn": "SIL OFL 1.1 allows commercial use; retain the licence notice when distributing fonts.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "graphStages": [
+        "finish"
+      ]
     },
     {
       "commercialUse": "yes",
@@ -5273,7 +6426,16 @@
       "licenseNameEn": "SIL Open Font License 1.1",
       "reviewStatus": "ok",
       "summaryEn": "Long Cang is a handwritten Chinese script font with loose brush energy; useful for personal, food and cultural titles.",
-      "cautionEn": "SIL OFL 1.1 applies; keep the licence file and avoid reselling the font standalone."
+      "cautionEn": "SIL OFL 1.1 applies; keep the licence file and avoid reselling the font standalone.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "brand-corporate",
+        "explainer-tutorial",
+        "public-service"
+      ],
+      "graphStages": [
+        "finish"
+      ]
     },
     {
       "commercialUse": "conditional",
@@ -5313,7 +6475,15 @@
       "licenseNameEn": "CC0 1.0 / CC BY 3.0（逐模型标注）",
       "reviewStatus": "ok",
       "summaryEn": "Poly Pizza aggregates low-poly 3D models from multiple creators, many CC0 and some CC BY; quick for stylised scenes and games.",
-      "cautionEn": "Licences vary per model; check whether it is CC0 or CC BY 3.0 and credit the creator when required."
+      "cautionEn": "Licences vary per model; check whether it is CC0 or CC BY 3.0 and credit the creator when required.",
+      "graphFormats": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "commercialUse": "yes",
@@ -5354,7 +6524,16 @@
       "licenseNameEn": "无版权限制声明（作者公开声明）",
       "reviewStatus": "ok",
       "summaryEn": "Three D Scans publishes high-resolution 3D scans of public-domain sculptures from museums; excellent for art and history visuals.",
-      "cautionEn": "The site states scans are free of copyright restrictions, but verify the specific scan page and respect museum attribution requests."
+      "cautionEn": "The site states scans are free of copyright restrictions, but verify the specific scan page and respect museum attribution requests.",
+      "graphFormats": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop",
+        "documentary-archive"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "commercialUse": "conditional",
@@ -5396,7 +6575,15 @@
       "licenseNameEn": "逐模型 LICENSE（CC0 / CC BY 4.0 等）",
       "reviewStatus": "ok",
       "summaryEn": "Khronos glTF Sample Assets provides reference models and scenes for testing 3D engines and pipelines; small and well-specified.",
-      "cautionEn": "Each model has its own LICENSE file (CC0, CC BY 4.0 and others); check before commercial redistribution."
+      "cautionEn": "Each model has its own LICENSE file (CC0, CC BY 4.0 and others); check before commercial redistribution.",
+      "graphFormats": [
+        "game-tech-trailer",
+        "animation-comic",
+        "motion-graphics-loop"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "commercialUse": "yes",
@@ -5437,7 +6624,15 @@
       "licenseNameEn": "CGbookcase License（免费无限制）",
       "reviewStatus": "ok",
       "summaryEn": "CGbookcase offers free PBR materials and textures under its own unrestricted licence, covering natural and man-made surfaces.",
-      "cautionEn": "Do not redistribute the raw library as a competing stock site; check the licence page for any attribution request."
+      "cautionEn": "Do not redistribute the raw library as a competing stock site; check the licence page for any attribution request.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "commercialUse": "yes",
@@ -5477,7 +6672,15 @@
       "licenseNameEn": "Lost and Taken License（免署名商用）",
       "reviewStatus": "ok",
       "summaryEn": "Lost and Taken specialises in high-resolution vintage paper, grunge and texture photos with a free commercial licence.",
-      "cautionEn": "Do not resell the textures as a stock collection; check current terms for attribution and redistribution."
+      "cautionEn": "Do not resell the textures as a stock collection; check current terms for attribution and redistribution.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "commercialUse": "yes",
@@ -5518,7 +6721,16 @@
       "licenseNameEn": "CC0 1.0",
       "reviewStatus": "ok",
       "summaryEn": "3DTextures.me provides CC0 PBR textures with detailed surface maps for realistic rendering.",
-      "cautionEn": "CC0 allows commercial use; avoid redistributing the raw texture library as your own."
+      "cautionEn": "CC0 allows commercial use; avoid redistributing the raw texture library as your own.",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic",
+        "game-tech-trailer"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "polyhaven-hdris",
@@ -5561,7 +6773,15 @@
       "qualityTier": "curated",
       "reviewStatus": "reachable",
       "licenseNameZh": "CC0 1.0（公共领域贡献）",
-      "licenseNameEn": "CC0 1.0"
+      "licenseNameEn": "CC0 1.0",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "ambientcg-hdris",
@@ -5605,7 +6825,15 @@
       "qualityTier": "curated",
       "reviewStatus": "reachable",
       "licenseNameZh": "CC0 1.0（公共领域贡献）",
-      "licenseNameEn": "CC0 1.0"
+      "licenseNameEn": "CC0 1.0",
+      "graphFormats": [
+        "motion-graphics-loop",
+        "scenery-atmosphere",
+        "animation-comic"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "dareful",
@@ -5646,7 +6874,16 @@
       "qualityTier": "curated",
       "reviewStatus": "reachable",
       "licenseNameZh": "Dareful 免费许可（可商用）",
-      "licenseNameEn": "Dareful License"
+      "licenseNameEn": "Dareful License",
+      "graphFormats": [
+        "narrative-short",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "talking-head-ugc"
+      ],
+      "graphStages": [
+        "generation"
+      ]
     },
     {
       "id": "rijksmuseum",
@@ -5688,7 +6925,16 @@
       "qualityTier": "curated",
       "reviewStatus": "reachable",
       "licenseNameZh": "公共领域 / 开放数据",
-      "licenseNameEn": "Public Domain / Open Data"
+      "licenseNameEn": "Public Domain / Open Data",
+      "graphFormats": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "getty-open-content",
@@ -5729,7 +6975,16 @@
       "qualityTier": "curated",
       "reviewStatus": "reachable",
       "licenseNameZh": "盖蒂开放内容计划（公共领域）",
-      "licenseNameEn": "Getty Open Content Program"
+      "licenseNameEn": "Getty Open Content Program",
+      "graphFormats": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "europeana",
@@ -5771,7 +7026,16 @@
       "qualityTier": "curated",
       "reviewStatus": "reachable",
       "licenseNameZh": "公共领域 / CC 许可（逐条核对）",
-      "licenseNameEn": "Public Domain / CC (verify each item)"
+      "licenseNameEn": "Public Domain / CC (verify each item)",
+      "graphFormats": [
+        "photo-memoir",
+        "documentary-archive",
+        "scenery-atmosphere",
+        "kids-storybook"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "tabler-icons",
@@ -5813,7 +7077,15 @@
       "qualityTier": "curated",
       "reviewStatus": "reachable",
       "licenseNameZh": "MIT 许可证",
-      "licenseNameEn": "MIT License"
+      "licenseNameEn": "MIT License",
+      "graphFormats": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "phosphor-icons",
@@ -5855,7 +7127,15 @@
       "qualityTier": "curated",
       "reviewStatus": "reachable",
       "licenseNameZh": "MIT 许可证",
-      "licenseNameEn": "MIT License"
+      "licenseNameEn": "MIT License",
+      "graphFormats": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "remixicon",
@@ -5897,7 +7177,15 @@
       "qualityTier": "curated",
       "reviewStatus": "reachable",
       "licenseNameZh": "Apache 2.0 许可证",
-      "licenseNameEn": "Apache License 2.0"
+      "licenseNameEn": "Apache License 2.0",
+      "graphFormats": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     },
     {
       "id": "bootstrap-icons",
@@ -5939,7 +7227,16 @@
       "qualityTier": "curated",
       "reviewStatus": "reachable",
       "licenseNameZh": "MIT 许可证",
-      "licenseNameEn": "MIT License"
+      "licenseNameEn": "MIT License",
+      "graphFormats": [
+        "explainer-tutorial",
+        "motion-graphics-loop",
+        "public-service",
+        "brand-corporate"
+      ],
+      "graphStages": [
+        "keyframes"
+      ]
     }
   ],
   "schema_version": "5.1",

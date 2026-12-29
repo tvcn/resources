@@ -1,0 +1,333 @@
+{
+  "updatedAt": "2026-12-29",
+  "license": "CC-BY-4.0",
+  "packs": 8,
+  "useCases": [
+    {
+      "id": "M01",
+      "slug": "personal-vlog-travel",
+      "domain": "personal-memory",
+      "nameZh": "个人 Vlog / 旅行 / 纪念空镜",
+      "nameEn": "Personal Vlog / travel / keepsake inserts",
+      "urlZh": "/ai-assets/use-cases/personal-vlog-travel/",
+      "urlEn": "/en/ai-assets/use-cases/personal-vlog-travel/",
+      "themesZh": [
+        "日出日落",
+        "海边",
+        "山野",
+        "城市街景",
+        "雨窗",
+        "咖啡",
+        "逆光光斑"
+      ],
+      "themesEn": [
+        "sunrise/sunset",
+        "seaside",
+        "mountains",
+        "city streets",
+        "rainy window",
+        "coffee",
+        "backlight flares"
+      ],
+      "pipelineIds": [
+        "P1",
+        "P4",
+        "P11"
+      ],
+      "sceneIds": [
+        "S01",
+        "S02",
+        "S05",
+        "S30",
+        "S03",
+        "S04"
+      ]
+    },
+    {
+      "id": "M02",
+      "slug": "family-kids-background",
+      "domain": "family-kids",
+      "nameZh": "亲子故事 / 绘本 / 教育背景",
+      "nameEn": "Kids story / picture book / learning backdrop",
+      "urlZh": "/ai-assets/use-cases/family-kids-background/",
+      "urlEn": "/en/ai-assets/use-cases/family-kids-background/",
+      "themesZh": [
+        "童话森林",
+        "海底",
+        "太空",
+        "四季",
+        "云朵",
+        "柔和环境声"
+      ],
+      "themesEn": [
+        "fairy-tale forest",
+        "under the sea",
+        "space",
+        "four seasons",
+        "clouds",
+        "soft ambience"
+      ],
+      "pipelineIds": [
+        "P6",
+        "P7",
+        "P21"
+      ],
+      "sceneIds": [
+        "S07",
+        "S08",
+        "S05",
+        "S06"
+      ]
+    },
+    {
+      "id": "M03",
+      "slug": "knowledge-podcast-pack",
+      "domain": "knowledge-dialogue",
+      "nameZh": "知识课程 / 播客包装",
+      "nameEn": "Course / podcast packaging",
+      "urlZh": "/ai-assets/use-cases/knowledge-podcast-pack/",
+      "urlEn": "/en/ai-assets/use-cases/knowledge-podcast-pack/",
+      "themesZh": [
+        "抽象几何 LOOP",
+        "光斑",
+        "纸张纹理",
+        "数据背景",
+        "轻 BGM"
+      ],
+      "themesEn": [
+        "abstract geometry loops",
+        "light leaks",
+        "paper textures",
+        "data backdrops",
+        "light BGM"
+      ],
+      "pipelineIds": [
+        "P9",
+        "P12",
+        "P15"
+      ],
+      "sceneIds": [
+        "S09",
+        "S10",
+        "S11",
+        "S12"
+      ]
+    },
+    {
+      "id": "M04",
+      "slug": "brand-commerce-local",
+      "domain": "brand-business",
+      "nameZh": "品牌 / 电商 / 本地生活营销",
+      "nameEn": "Brand / e-commerce / local marketing",
+      "urlZh": "/ai-assets/use-cases/brand-commerce-local/",
+      "urlEn": "/en/ai-assets/use-cases/brand-commerce-local/",
+      "themesZh": [
+        "节日氛围空镜",
+        "产品抽象背景",
+        "倒计时/光效转场",
+        "静帧"
+      ],
+      "themesEn": [
+        "seasonal atmosphere",
+        "abstract product backdrops",
+        "countdown/light transitions",
+        "still frames"
+      ],
+      "pipelineIds": [
+        "P3",
+        "P12",
+        "P16",
+        "P19"
+      ],
+      "sceneIds": [
+        "S13",
+        "S14",
+        "S15",
+        "S16",
+        "S17"
+      ]
+    },
+    {
+      "id": "M05",
+      "slug": "music-drama-mood",
+      "domain": "culture-music",
+      "nameZh": "音乐 MV / 短剧情绪镜头",
+      "nameEn": "Music video / drama mood shots",
+      "urlZh": "/ai-assets/use-cases/music-drama-mood/",
+      "urlEn": "/en/ai-assets/use-cases/music-drama-mood/",
+      "themesZh": [
+        "雨夜霓虹",
+        "回忆/梦境",
+        "森林雾",
+        "列车窗",
+        "海面",
+        "空房间"
+      ],
+      "themesEn": [
+        "neon rain night",
+        "memory/dream",
+        "misty forest",
+        "train window",
+        "sea surface",
+        "empty room"
+      ],
+      "pipelineIds": [
+        "P0",
+        "P5",
+        "P7",
+        "P8",
+        "P21"
+      ],
+      "sceneIds": [
+        "S18",
+        "S19",
+        "S20",
+        "S21",
+        "S22",
+        "S23"
+      ]
+    },
+    {
+      "id": "M06",
+      "slug": "event-space-atmosphere",
+      "domain": "event-space",
+      "nameZh": "活动 / 婚礼 / 空间 / 文旅氛围",
+      "nameEn": "Event / wedding / space / tourism atmosphere",
+      "urlZh": "/ai-assets/use-cases/event-space-atmosphere/",
+      "urlEn": "/en/ai-assets/use-cases/event-space-atmosphere/",
+      "themesZh": [
+        "花艺",
+        "蜡烛",
+        "烟花",
+        "庆典",
+        "毕业季",
+        "展厅/空间空镜",
+        "倒计时"
+      ],
+      "themesEn": [
+        "florals",
+        "candles",
+        "fireworks",
+        "celebration",
+        "graduation season",
+        "showroom/space inserts",
+        "countdowns"
+      ],
+      "pipelineIds": [
+        "P1",
+        "P11",
+        "P18",
+        "P20"
+      ],
+      "sceneIds": [
+        "S24",
+        "S25",
+        "S26",
+        "S27"
+      ]
+    },
+    {
+      "id": "M07",
+      "slug": "repurpose-live-pack",
+      "domain": "repurpose",
+      "nameZh": "存量重剪 / 直播包装",
+      "nameEn": "Recut / livestream packaging",
+      "urlZh": "/ai-assets/use-cases/repurpose-live-pack/",
+      "urlEn": "/en/ai-assets/use-cases/repurpose-live-pack/",
+      "themesZh": [
+        "竖屏底图",
+        "字幕条/转场",
+        "章节卡",
+        "封面底图",
+        "短音效",
+        "循环背景"
+      ],
+      "themesEn": [
+        "vertical backplates",
+        "lower thirds/transitions",
+        "chapter cards",
+        "cover backgrounds",
+        "short SFX",
+        "loop backgrounds"
+      ],
+      "pipelineIds": [
+        "P12",
+        "P15",
+        "P16",
+        "P17"
+      ],
+      "sceneIds": [
+        "S28",
+        "S29",
+        "S30",
+        "S31"
+      ]
+    },
+    {
+      "id": "M08",
+      "slug": "game-tech-vtuber-pack",
+      "domain": "game-tech",
+      "nameZh": "游戏 / 科技 / 虚拟主播包装",
+      "nameEn": "Game / tech / VTuber packaging",
+      "urlZh": "/ai-assets/use-cases/game-tech-vtuber-pack/",
+      "urlEn": "/en/ai-assets/use-cases/game-tech-vtuber-pack/",
+      "themesZh": [
+        "科技循环背景",
+        "粒子能量",
+        "界面光效",
+        "UI 音效",
+        "概念氛围"
+      ],
+      "themesEn": [
+        "tech loop backdrops",
+        "particle energy",
+        "UI light effects",
+        "UI SFX",
+        "concept atmosphere"
+      ],
+      "pipelineIds": [
+        "P12",
+        "P13",
+        "P22"
+      ],
+      "sceneIds": [
+        "S32",
+        "S33",
+        "S34",
+        "S35"
+      ]
+    },
+    {
+      "id": "M09",
+      "slug": "public-nonprofit-background",
+      "domain": "public-institution",
+      "nameZh": "公益 / 机构 / 安全宣传背景",
+      "nameEn": "Public good / institution / safety backdrop",
+      "urlZh": "/ai-assets/use-cases/public-nonprofit-background/",
+      "urlEn": "/en/ai-assets/use-cases/public-nonprofit-background/",
+      "themesZh": [
+        "环保自然",
+        "社区/城市空镜",
+        "抽象数据背景",
+        "温暖中性静帧"
+      ],
+      "themesEn": [
+        "environment/nature",
+        "community/city inserts",
+        "abstract data backdrops",
+        "warm neutral stills"
+      ],
+      "pipelineIds": [
+        "P9",
+        "P10",
+        "P12",
+        "P14"
+      ],
+      "sceneIds": [
+        "S36",
+        "S37",
+        "S38"
+      ]
+    }
+  ]
+}
