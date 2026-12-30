@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>这些素材是怎么生成的：5 步本地生产流程与源关键帧复用指南 · TVCN 素材</title>
+<meta name="description" content="通用视觉素材库完整制作过程：20 题材域、104 主题包、528 条母镜与 692 张源关键帧如何由 Qwen-Image 2512 + FFmpeg 2.5D 本地生成、QC、组包；以及直接用成片、用源关键帧做图生视频、跟着管线做三种用法。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="canonical" href="https://res.tvcn.org/ai-assets/how-it-works/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="website">
+<meta property="og:title" content="这些素材是怎么生成的：5 步本地生产流程与源关键帧复用指南 · TVCN 素材">
+<meta property="og:description" content="通用视觉素材库完整制作过程：20 题材域、104 主题包、528 条母镜与 692 张源关键帧如何由 Qwen-Image 2512 + FFmpeg 2.5D 本地生成、QC、组包；以及直接用成片、用源关键帧做图生视频、跟着管线做三种用法。">
+<meta property="og:url" content="https://res.tvcn.org/ai-assets/how-it-works/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"这些素材是怎么生成的：5 步本地生产流程与源关键帧复用指南","description":"通用视觉素材库完整制作过程：20 题材域、104 主题包、528 条母镜与 692 张源关键帧如何由 Qwen-Image 2512 + FFmpeg 2.5D 本地生成、QC、组包；以及直接用成片、用源关键帧做图生视频、跟着管线做三种用法。","inLanguage":"zh-CN","url":"https://res.tvcn.org/ai-assets/how-it-works/","step":[{"@type":"HowToStep","position":1,"name":"选题与提示词"},{"@type":"HowToStep","position":2,"name":"关键帧生成"},{"@type":"HowToStep","position":3,"name":"视觉 QC"},{"@type":"HowToStep","position":4,"name":"2.5D 动效与编码"},{"@type":"HowToStep","position":5,"name":"纯视频包与源关键帧包交付"}],"about":{"@type":"CreativeWork","name":"通用视觉素材库","url":"https://res.tvcn.org/ai-assets/"}}</script>
+<link rel="stylesheet" href="../../assets/tokens.css?v=ecf8f52a">
+<link rel="stylesheet" href="../../assets/v5.css?v=36bf5b9c">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+</head>
+<body class="v5-page v5-standalone v5-site-res ">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="../../" aria-label="TVCN 素材 首页">
+      <span class="v5-brand-badge" aria-hidden="true">🧩</span>
+      <span class="v5-brand-text">素材<small>TVCN · 免费可商用视频素材，按许可分级一步步选</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/"><span aria-hidden="true">☀</span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/" aria-current="page"><span aria-hidden="true">🧩</span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn lang-btn" href="https://res.tvcn.org/en/ai-assets/how-it-works/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="v5-wrap v5-ai-page"><style>
+.vl-hero-stats{display:flex;flex-wrap:wrap;gap:18px;margin:14px 0}.vl-hero-stats b{font-size:22px}.vl-hero-stats span{display:block;font-size:12px;color:var(--v5-ink-2)}
+.vl-card{display:flex;flex-direction:column;padding:0;overflow:hidden}.vl-thumb{display:block;background:#0b1018;aspect-ratio:16/9;overflow:hidden}.vl-thumb img{width:100%;height:100%;object-fit:cover;display:block}.vl-card-body{padding:13px 15px 15px;display:flex;flex-direction:column;gap:8px}.vl-card-body h3{margin:0;font-size:17px;line-height:1.35}.vl-card-body h3 a{color:inherit;text-decoration:none}
+.vl-palrow{display:flex;align-items:center;gap:5px}.vl-dot{display:inline-block;width:13px;height:13px;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.12)}.vl-card-actions{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-top:4px}.vl-packlink{margin-left:auto}
+.vl-search-panel{padding:16px 18px;border:1px solid var(--v5-line,#d9dee6);border-radius:16px;background:var(--v5-bg-soft,#f7f8fa);margin:14px 0 6px}.vl-search-panel input[type=search]{width:100%;padding:12px 14px;border-radius:12px;border:1px solid var(--v5-line,#ccd3dc);font-size:16px;background:#fff;color:inherit}.vl-chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}.vl-chip{cursor:pointer;background:transparent;border:1px solid var(--v5-line,#ccd3dc);border-radius:999px;padding:4px 11px;font-size:12px;color:inherit}.vl-chip.is-active{background:var(--v5-ink,#111);color:#fff;border-color:var(--v5-ink,#111)}
+.vl-domain-card{display:flex;flex-direction:column;gap:8px;padding:0;overflow:hidden}.vl-domain-card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}.vl-domain-body{padding:13px 15px 15px}.vl-domain-body h3{margin:4px 0;font-size:18px}.vl-domain-body p{margin:0;color:var(--v5-ink-2);font-size:13.5px;line-height:1.6}
+.vl-swatch{display:flex;height:34px;border-radius:10px;overflow:hidden;margin:6px 0}.vl-swatch i{flex:1}.vl-clip-card .vl-video{width:100%;aspect-ratio:16/9;background:#000;display:block;border-radius:12px}.vl-credit{background:var(--v5-bg-soft,#f7f8fa);border:1px solid var(--v5-line,#d9dee6);border-radius:12px;padding:10px 12px;font-size:13px;line-height:1.6;display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:6px 0}.vl-credit code{white-space:normal;word-break:break-word}
+.vl-kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}.vl-kpi div{background:var(--v5-bg-soft,#f7f8fa);border:1px solid var(--v5-line,#e1e5eb);border-radius:12px;padding:10px 12px}.vl-kpi b{display:block;font-size:18px}.vl-kpi span{font-size:12px;color:var(--v5-ink-2)}
+.vl-meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}.vl-meta div{background:var(--v5-bg-soft,#f7f8fa);border-radius:10px;padding:9px 11px;font-size:13px;line-height:1.55}.vl-meta b{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--v5-ink-2)}
+.vl-prompt{white-space:pre-wrap;word-break:break-word;font-size:12px;line-height:1.65;background:#0e131c;color:#dce6f2;padding:11px 13px;border-radius:10px;overflow:auto;max-height:220px}
+.vl-video-wrap{max-width:920px}.vl-vertical-wrap{max-width:300px}.vl-taglink{text-decoration:none}
+.vl-steps{margin:0;padding-left:1.25em;display:grid;gap:8px;line-height:1.68;font-size:14px}.vl-steps li b{font-weight:700}
+.vl-process{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:16px;align-items:start}.vl-process figure{margin:0;padding:12px}.vl-process figure img{width:100%;height:auto;border-radius:10px;display:block;background:#0b1018}.vl-process figcaption{margin-top:10px;font-size:13px;line-height:1.6;color:var(--v5-ink-2)}
+.vl-shot-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;align-items:start}.vl-shot-pair figure{margin:0;padding:12px}.vl-shot-pair img,.vl-shot-pair video{width:100%;height:auto;border-radius:10px;display:block;background:#0b1018}.vl-shot-pair figcaption{margin-top:8px;font-size:13px;line-height:1.6;color:var(--v5-ink-2)}
+.vl-leaf{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:600;color:#1f6f4a;background:#eaf7ef;border:1px solid #bfe3cd;border-radius:999px;padding:3px 10px}
+.vl-mini-tag{display:inline-block;font-size:11px;padding:2px 7px;border-radius:999px;border:1px solid var(--v5-line,#d9dee6);color:var(--v5-ink-2)}
+@media(max-width:760px){.vl-process{grid-template-columns:1fr}}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+<nav class="v5-lesson-bar" aria-label="面包屑"><a href="../../ai-assets/">通用视觉素材库</a><span class="v5-tag">制作过程与复用指南</span></nav>
+<header class="v5-hero" style="padding:18px 0 6px">
+  <p class="v5-eyebrow">MAKING-OF &amp; REUSE GUIDE · QWEN-IMAGE 2512 + FFMPEG 2.5D</p>
+  <h1>这些素材是怎么生成的：<em>5 步本地流程 + 3 种复用方式</em></h1>
+  <p class="v5-hero-deck">这里公开通用视觉素材库从 0 到 1 的完整生产过程：20 个题材域、104 个主题包、528 条 1080p 母镜与 692 张源关键帧（656 张 VL + 36 张旧包），全部由本地 Qwen-Image 2512（Apache-2.0）生成关键帧、FFmpeg 9.0.1 做 2.5D 动效，再经多层 QC 与 SHA-256 校验后按 CC BY 4.0 交付。成片可以拿来就用，源关键帧可以拿去当图生视频首帧继续生成，管线教程可以照着做。</p>
+  <div class="vl-kpi" style="margin-top:12px"><div><b>528</b><span>个原子母题 / 1080p 母镜</span></div><div><b>692</b><span>张源关键帧 PNG</span></div><div><b>656</b><span>张 VL 源关键帧（横+竖）</span></div><div><b>36</b><span>张旧 FA 源关键帧</span></div><div><b>704</b><span>条可下载视频文件</span></div><div><b>CC BY 4.0</b><span>视频与源关键帧同许可</span></div></div>
+  <div class="v5-filter-bar" style="margin-top:10px"><a class="v5-btn v5-btn-primary" href="#steps">看 5 步生产过程 ↓</a><a class="v5-btn" href="#example">看真实例子（源关键帧 → 成片）</a><a class="v5-btn" href="#reuse">看 3 种复用方式</a><a class="v5-btn" href="../../ai-assets/">← 回素材库</a><a class="v5-btn" href="../../ai-assets/license/">CC BY 4.0 许可与署名 →</a></div>
+</header>
+
+<section class="v5-section" id="steps">
+  <div class="v5-section-head"><div><p class="v5-eyebrow">生产全流程</p><h2>5 步生成 528 条母镜与 692 张源关键帧（旧 FA 12 包按同一流程补跑）</h2><p>每一步都有可查的数据、命令与审计记录；不是“黑盒出图”，也不是把视频扩散模型的结果冒充实跑。</p></div></div>
+  <div class="v5-grid v5-grid-2"><article class="v5-card" style="padding:16px 18px"><span class="vl-leaf">STEP 1</span><h3 style="margin:8px 0 6px;font-size:18px">选题与提示词：20 域 → 104 二级主题 → 528 原子母题</h3><p style="margin:0;line-height:1.72;font-size:14px;color:var(--v5-ink-2)">先把“用户会缺什么空镜”拆成 20 个题材域（天空天气、山海湖川、动植物、城市建筑、工业科技、太空、食物、材质、抽象光效、日常文化、运动与遗产等），再拆成 104 个二级主题和 528 个不可再拆的原子母题。每条母题在 <code>visual-library-catalog.json</code> 里固定记录：中文标题、英文标题、画面描述、正向 prompt、负向 prompt（no people / no text / no logo / no brand / no watermark）、seed、workflow 版本，以及 12 情绪 MO、12 色彩 PA、12 用途 M、12 色彩调性、时段/天气/季节/光线/景别/运镜/功能标签。你可以在主题包页逐条展开看到这些记录。</p></article>
+<article class="v5-card" style="padding:16px 18px"><span class="vl-leaf">STEP 2</span><h3 style="margin:8px 0 6px;font-size:18px">关键帧：本地 ComfyUI + Qwen-Image 2512 四步生成 1280×720 / 720×1280 PNG</h3><p style="margin:0;line-height:1.72;font-size:14px;color:var(--v5-ink-2)">在 TVCN 本地 ComfyUI 中载入 <code>qwen-image-2512-t2i-1280x720.json</code>（Qwen-Image 2512，Apache-2.0，TVCN 许可登记 allowed 零条件桶，4-step Lightning），以每条母题的 prompt、负向 prompt、seed 生成 <strong>1280×720 无损 PNG</strong>。对 128 个适合竖构图的母题（V01、V03、V04、V06、V14、V16、V17 等域）另写竖版 prompt（去掉 16:9 构图词并追加竖版约束，seed + 500000）再生成 <strong>720×1280 原生竖版 PNG</strong>，不是把横图裁成竖图。原始关键帧不放大，直接作为独立源关键帧包交付；成片才按 Lanczos 上采样到 1080p。</p></article>
+<article class="v5-card" style="padding:16px 18px"><span class="vl-leaf">STEP 3</span><h3 style="margin:8px 0 6px;font-size:18px">视觉 QC：技术检查 + 图像指标 + AI 多模态复核 + 独立脚本复检</h3><p style="margin:0;line-height:1.72;font-size:14px;color:var(--v5-ink-2)">每一张关键帧与成片都要过四道门：① 技术检查（ffprobe 规格、完整解码、黑场/时长/帧率）；② 图像指标（关键词覆盖率、主体居中、边缘能量、色彩丰富度、平均亮度/对比度、Safe-Area、图像哈希近重复）；③ AI 多模态接触表复核（把 528 条按 27 张 contact sheet 逐张看，查人物、手、文字/招牌/品牌、宗教政治符号、构图与题材匹配）；④ 独立脚本二次复检（检查缺口与资产清单）。结果：528/528 pass；22 条问题关键帧重抽（3 条二次重抽），全部写入 <code>archive/visual-library/qc/visual-review.json</code>。</p></article>
+<article class="v5-card" style="padding:16px 18px"><span class="vl-leaf">STEP 4</span><h3 style="margin:8px 0 6px;font-size:18px">2.5D 动效与编码：FFmpeg 9.0.1 缓慢推拉/平移，输出 1080p</h3><p style="margin:0;line-height:1.72;font-size:14px;color:var(--v5-ink-2)">拿起通过 QC 的关键帧，用 FFmpeg 9.0.1 做缓慢的推近（push）、拉远（pull）、左/右平移（panLeft/panRight）、上移（driftUp）或斜向（diag）运动；V17 抽象光效/流体/纹理域使用可循环运动（seamlessLoop）。输出：横版 <strong>1920×1080 · 24fps · 6–8 秒 · H.264 High · yuv420p · 无音轨</strong>；竖版 <strong>1080×1920 · 24fps · 6 秒</strong>。没有视频扩散模型参与，所以动物、昆虫、流水、火焰等题材是静帧 2.5D 微动，我们在页面与验收报告都如实写明。</p></article>
+<article class="v5-card" style="padding:16px 18px"><span class="vl-leaf">STEP 5</span><h3 style="margin:8px 0 6px;font-size:18px">两份独立交付：纯视频 ZIP + 源关键帧 ZIP，逐文件 SHA-256</h3><p style="margin:0;line-height:1.72;font-size:14px;color:var(--v5-ink-2)">视频包只放 MP4 与元数据（<code>videos/</code>、<code>items/</code>、manifest、README、LICENSE、checksums），<strong>包内、ZIP 内、checksums 内均零图片</strong>；每包另有独立源关键帧包（<code>keyframes/*.png</code>、manifest、README、LICENSE、checksums 与 <code>&lt;slug&gt;-stills.zip</code>）。站内封面缩略图（VL 528 张 WebP + 旧包 48 张 JPG）单独放在 <code>ai-assets/previews/</code>，只作页面封面与播放器占位，不提供下载。所有视频与源关键帧都记录 SHA-256 和字节数，构建后由审计脚本逐文件核对。</p></article>
+<article class="v5-card" style="padding:16px 18px"><span class="vl-leaf">STEP 6</span><h3 style="margin:8px 0 6px;font-size:18px">旧 FA01–FA12 同步升级（同一流程的小规模补跑）</h3><p style="margin:0;line-height:1.72;font-size:14px;color:var(--v5-ink-2)">旧 12 个用途包保留原 2 条 1280×720 6s 视频与旧 URL，另用同一套 Qwen-Image 2512 工作流补齐：1 条 1920×1080 8s 延展母镜（第一张 16:9 原始关键帧）与 1 条原生 720×1280 竖版关键帧 → 1080×1920 6s 竖版成片，并把 2 张横版 + 1 张竖版原始关键帧打包成各包独立源关键帧 ZIP。旧包视频清单与旧包源关键帧包分开，封面的 JPG 仍只作站内预览。</p></article></div>
+  <details style="margin-top:14px"><summary style="cursor:pointer;font-weight:700">仓库内可复现命令（生成 → QC → 组包 → 审计）</summary><pre class="vl-prompt" style="margin-top:10px"># 1) 关键帧（本地 ComfyUI，Qwen-Image 2512 4-step Lightning）
+node generator/v5/visual-library/generate-keyframes.mjs
+node generator/v5/visual-library/generate-vertical-keyframes.mjs
+
+# 2) 2.5D 动效与编码（FFmpeg 9.0.1）
+node generator/v5/visual-library/encode-clips.mjs --stage master
+node generator/v5/visual-library/encode-clips.mjs --stage vertical
+
+# 3) 视觉 QC 与接触表复核
+node generator/v5/visual-library/qc-visual-clips.mjs
+node generator/v5/visual-library/make_contact_sheets.py
+
+# 4) 纯视频包 + 独立源关键帧包 + Release 待上传清单
+node generator/v5/visual-library/build-visual-packs.mjs
+node generator/v5/visual-library/build-stills-packs.mjs
+
+# 5) 站点构建与全量门禁（视频包零图片、源关键帧只进独立包、预览 uiOnly）
+npm run build
+npm run audit:free-assets &amp;&amp; npm run audit:visual-library &amp;&amp; npm run audit:multidim
+npm run verify:full</pre></details>
+</section>
+
+<section class="v5-section" id="example">
+  <div class="v5-section-head"><div><p class="v5-eyebrow">真实例子 · V01-01-01</p><h2>同一张原始关键帧：左边下载它，右边看成片</h2><p>下面不是示意图，而是素材库里真实的一条母镜：左侧是生成时保存的 1280×720 源关键帧，右侧是同一张图经 FFmpeg 2.5D 运动后的 1080p 成片。每条母镜页都提供同样的“制作过程”区块。</p></div></div>
+  <div class="vl-shot-pair">
+    <figure class="v5-card">
+      <img src="https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v01-01-dawn-dusk--keyframes--V01-01-01-keyframe-1280x720.png" alt="日出地平线 原始源关键帧 1280×720" width="1280" height="720" loading="lazy">
+      <figcaption><b>① 原始源关键帧 1280×720 PNG（可下载，作 I2V 首帧）</b><br>V01-01-01 · Qwen-Image 2512 · seed  · workflow qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1<div class="v5-filter-bar" style="margin-top:8px"><a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v01-01-dawn-dusk--keyframes--V01-01-01-keyframe-1280x720.png" download>下载源关键帧 PNG</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../ai-assets/vl-v01-01-dawn-dusk/#how-made">看该主题包与源关键帧 ZIP →</a></div></figcaption>
+    </figure>
+    <figure class="v5-card">
+      <video controls playsinline preload="metadata" poster="https://res.tvcn.org/ai-assets/previews/vl-v01-01-dawn-dusk/V01-01-01-thumb.webp" width="1920" height="1080" aria-label="日出地平线 成片"><source src="https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-library--vl-v01-01-dawn-dusk--v01-01-01-sunrise-over-the-open-sea-horizon--master-1080p.mp4" type="video/mp4"></video>
+      <figcaption><b>② FFmpeg 2.5D 成片 1920×1080 MP4（可下载）</b><br>运动：push · 8s · 24fps · H.264 · 无音轨<div class="v5-filter-bar" style="margin-top:8px"><a class="v5-btn v5-btn-sm" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-library--vl-v01-01-dawn-dusk--v01-01-01-sunrise-over-the-open-sea-horizon--master-1080p.mp4" download>下载成片 MP4</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../ai-assets/clip/V01-01-01/">进母镜页看完整过程 →</a></div></figcaption>
+    </figure>
+  </div>
+  <details style="margin-top:14px"><summary style="cursor:pointer;font-weight:700">这一条的真实 prompt 与参数</summary><div class="vl-prompt" style="margin-top:10px">High-end editorial stock photograph of sunrise over the open sea horizon, dramatic sky gradient, crisp horizon, calm atmosphere, wide establishing shot, high-end atmospheric landscape photography, crisp horizon, natural sky texture, volumetric light. warm natural golden-hour light, soft shadows. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.</div><p class="v5-small v5-muted" style="margin:8px 0 0">seed  · V01-01-01 · 完整负向 prompt 与 prompt 版本见母镜页。</p></details>
+</section>
+
+<section class="v5-section" id="reuse">
+  <div class="v5-section-head"><div><p class="v5-eyebrow">三种复用方式</p><h2>同一个管线，成片、源关键帧、过程知识都能用</h2></div></div>
+  <div class="v5-grid v5-grid-3"><article class="v5-card"><span class="vl-leaf">用法 A · 直接成片</span><h3 style="margin:8px 0 6px">拿来就用：下载 MP4 或纯视频 ZIP</h3><p style="margin:0;line-height:1.65;font-size:14px">全库 704 条视频：104 个 VL 包 528 条 1080p 母镜 + 128 条原生 9:16 竖版，旧 12 包 48 条（含 720p 原片、1080p 延展与竖版）。在母镜页或主题包页点“下载 MP4”/“下载纯视频 ZIP”即可；剪进你的成片时按 CC BY 4.0 署名 TVCN 并注明已修改。</p><div style="margin-top:12px"><a class="v5-btn v5-btn-sm" href="../../ai-assets/">回素材库挑成片 →</a></div></article>
+<article class="v5-card"><span class="vl-leaf">用法 B · 源关键帧再生成</span><h3 style="margin:8px 0 6px">用源关键帧当图生视频首帧，做自己的视频</h3><p style="margin:0;line-height:1.65;font-size:14px">全库 692 张原始关键帧 PNG：VL 包 528 张横版 1280×720 + 128 张原生竖版 720×1280；旧包 24 张横版 + 12 张原生竖版。单张可在母镜页下载，整包可在主题包页下载 <code>*-stills.zip</code>。这些图本来就是成片的源图像，不是海报；拿来当首帧，配合原 prompt 或你自己的运动描述即可继续生成。</p><div style="margin-top:12px"><a class="v5-btn v5-btn-sm v5-btn-primary" href="../../ai-assets/vl-v01-01-dawn-dusk/#how-made">看示例主题包的源关键帧 ZIP →</a></div></article>
+<article class="v5-card"><span class="vl-leaf">用法 C · 跟着管线做</span><h3 style="margin:8px 0 6px">照着 24 条本地 AI 视频管线自己做</h3><p style="margin:0;line-height:1.65;font-size:14px">如果你想把整套流程搬到自己机器上，24 条管线页逐步写明模型、工作流、硬件档位、样片与诚实边界；素材库按管线也有聚合页，直接列出该管线适用的主题包、成片与源关键帧。</p><div style="margin-top:12px"><a class="v5-btn v5-btn-sm" href="https://ai.tvcn.org/pipelines/">看 24 条 AI 视频管线 →</a> <a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../ai-assets/#by-pipeline">按管线找素材 →</a></div></article></div>
+  <div class="v5-card" style="margin-top:14px">
+    <p class="v5-eyebrow">用源关键帧做图生视频：5 步实操</p>
+    <ol class="vl-steps" style="margin-top:8px">
+      <li><b>选一条想延续的母镜</b>：在素材库按题材、情绪、色彩或管线找到它；先看成片确认构图与题材。</li>
+      <li><b>下载原始源关键帧</b>：母镜页下载横版 1280×720 PNG（有竖版的也提供 720×1280 PNG），或在主题包页下载整包 <code>*-stills.zip</code>。</li>
+      <li><b>确认分辨率再导入</b>：原始分辨率就是 1280×720（竖版 720×1280），没有 AI 放大；如果你的图生视频工具要求 1080p 或更高，先做高质量放大再喂入。</li>
+      <li><b>把它设为图生视频首帧</b>：导入任意支持首帧/图生视频功能的本地或在线工具，运动描述可以用 manifest 里的原 prompt，也可以改写你的镜头、光线、速度与时长；原 seed 仅用于复现静帧，图生视频的随机性由该工具控制。</li>
+      <li><b>导出、署名、合规</b>：新视频属于对源关键帧的改编，公开发布时请署名“TVCN（来源链接），CC BY 4.0，已修改”，并遵守你所使用的图生视频工具/模型的许可与内容政策。</li>
+    </ol>
+  </div>
+  <p class="v5-small v5-muted" style="margin-top:12px">这条示例母镜适合的管线：<a href="https://ai.tvcn.org/pipelines/scenery-atmosphere/">P1 风景 / 氛围 / 旅拍</a> · <a href="https://ai.tvcn.org/pipelines/talking-head-ugc/">P4 口播 / 数字人 / UGC 带货</a> · <a href="https://ai.tvcn.org/pipelines/photo-memoir/">P11 照片叙事 / 纪念相册</a> · <a href="https://ai.tvcn.org/pipelines/public-service/">P14 公益 / 安全 / 政策宣传</a> · <a href="https://ai.tvcn.org/pipelines/">全部 24 条管线 →</a></p>
+</section>
+
+<section class="v5-section"><div class="v5-note"><b>诚实边界与许可说明</b> ① 本库全部成片为静帧 2.5D 微动，不是视频扩散生成；② 源关键帧严格保持 Qwen-Image 2512 生成的 1280×720（原生竖版 720×1280）分辨率，不放大、不冒充海报；③ 站内封面缩略图与旧包 JPG 仅用于页面预览，不提供下载；④ 画面与 QC 为 AI 生产 + AI 多模态交叉审核，未做真人逐条审片；⑤ 视频成片与源关键帧均按 CC BY 4.0 提供，可免费商用、改编与再分发，须署名 TVCN、附来源与许可链接并注明修改；⑥ 许可与模型条款说明不构成法律担保，使用第三方图生视频工具前请自行核对其条款。</div></section>
+</div>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🧩</span><span>素材 · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">免费可商用视频素材，按许可分级一步步选</p>
+      <p class="v5-small v5-muted" style="margin:0">小光陪你从「想看」走到「会拍、会做、会判断」。</p>
+    </div>
+    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
+    <div><h3>学习与工具</h3><ul>
+      <li><a href="https://tvcn.org/finder/">按需求找（98 成片场景 · 12 素材用途）</a></li>
+      <li><a href="https://tvcn.org/formats/">按片型找（24 种）</a></li>
+      <li><a href="https://tvcn.org/stages/">按工位找（10 站）</a></li>
+      <li><a href="https://res.tvcn.org/ai-assets/">免费 AI 原创素材（CC BY 4.0）</a></li>
+      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
+      <li><a href="https://ai.tvcn.org/">AI 做视频工作库</a></li>
+    </ul></div>
+    <div><h3>关于与帮助</h3><ul>
+      <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/glossary/">术语表</a></li>
+      <li><a href="https://tvcn.org/topics/">主题索引</a></li>
+      <li><a href="https://tvcn.org/recent/">近期更新</a></li>
+      <li><a href="https://tvcn.org/articles/">全部文章</a></li>
+      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
+      <li><a href="https://github.com/tvcn/free-video-resources/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>开源内容仓</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 学视频课程</a>
+    <a href="https://github.com/tvcn/local-ai-video-production" target="_blank" rel="noopener">🤖 AI 做视频（本地实战片场）</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ 影像史知识</a>
+    <a href="https://github.com/tvcn/video-watch-guide" target="_blank" rel="noopener">📺 看视频指南与直播/短剧数据</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 免费视频素材与许可</a>
+    <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>内容与目录 CC BY-SA 4.0（五个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>更新 2026-12-30 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab" href="https://his.tvcn.org/" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab is-active" href="https://res.tvcn.org/" aria-current="page" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
+<script src="../../assets/v5.js?v=e59b7b65" defer></script>
+
+</body>
+</html>

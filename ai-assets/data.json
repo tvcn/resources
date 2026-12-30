@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "license": "CC-BY-4.0",
-  "packs": 8,
+  "packs": 116,
   "useCases": [
     {
       "id": "M01",
@@ -40,7 +40,11 @@
         "S05",
         "S30",
         "S03",
-        "S04"
+        "S04",
+        "S39",
+        "S40",
+        "S41",
+        "S42"
       ]
     },
     {
@@ -76,7 +80,11 @@
         "S07",
         "S08",
         "S05",
-        "S06"
+        "S06",
+        "S43",
+        "S44",
+        "S45",
+        "S46"
       ]
     },
     {
@@ -110,7 +118,11 @@
         "S09",
         "S10",
         "S11",
-        "S12"
+        "S12",
+        "S47",
+        "S48",
+        "S49",
+        "S50"
       ]
     },
     {
@@ -144,7 +156,10 @@
         "S14",
         "S15",
         "S16",
-        "S17"
+        "S17",
+        "S51",
+        "S52",
+        "S53"
       ]
     },
     {
@@ -184,7 +199,10 @@
         "S20",
         "S21",
         "S22",
-        "S23"
+        "S23",
+        "S54",
+        "S55",
+        "S56"
       ]
     },
     {
@@ -223,7 +241,12 @@
         "S24",
         "S25",
         "S26",
-        "S27"
+        "S27",
+        "S57",
+        "S58",
+        "S59",
+        "S60",
+        "S61"
       ]
     },
     {
@@ -260,7 +283,11 @@
         "S28",
         "S29",
         "S30",
-        "S31"
+        "S31",
+        "S62",
+        "S63",
+        "S64",
+        "S65"
       ]
     },
     {
@@ -294,39 +321,179 @@
         "S32",
         "S33",
         "S34",
-        "S35"
+        "S35",
+        "S66",
+        "S67",
+        "S68",
+        "S69"
       ]
     },
     {
       "id": "M09",
-      "slug": "public-nonprofit-background",
+      "slug": "public-good-community",
       "domain": "public-institution",
-      "nameZh": "公益 / 机构 / 安全宣传背景",
-      "nameEn": "Public good / institution / safety backdrop",
-      "urlZh": "/ai-assets/use-cases/public-nonprofit-background/",
-      "urlEn": "/en/ai-assets/use-cases/public-nonprofit-background/",
+      "nameZh": "公益 / 公共机构 / 安全宣传空镜与背景",
+      "nameEn": "Public-good, institution and safety inserts & backgrounds",
+      "urlZh": "/ai-assets/use-cases/public-good-community/",
+      "urlEn": "/en/ai-assets/use-cases/public-good-community/",
       "themesZh": [
         "环保自然",
-        "社区/城市空镜",
-        "抽象数据背景",
-        "温暖中性静帧"
+        "城市清晨",
+        "抽象数据纹理",
+        "温暖中性静帧与循环"
       ],
       "themesEn": [
-        "environment/nature",
-        "community/city inserts",
-        "abstract data backdrops",
-        "warm neutral stills"
+        "environment and nature",
+        "city morning",
+        "abstract data texture",
+        "warm neutral stills and loops"
       ],
       "pipelineIds": [
-        "P9",
-        "P10",
+        "P14",
+        "P1",
         "P12",
-        "P14"
+        "P9"
       ],
       "sceneIds": [
         "S36",
         "S37",
-        "S38"
+        "S38",
+        "S70",
+        "S71",
+        "S72",
+        "S73",
+        "S74"
+      ]
+    },
+    {
+      "id": "M10",
+      "slug": "health-lifestyle-light",
+      "domain": "health-lifestyle",
+      "nameZh": "健康运动与生活方式 · 晨光 / 呼吸 / 轻食 / 低刺激背景",
+      "nameEn": "Health & lifestyle: morning light, breath, light food and low-stimulation backgrounds",
+      "urlZh": "/ai-assets/use-cases/health-lifestyle-light/",
+      "urlEn": "/en/ai-assets/use-cases/health-lifestyle-light/",
+      "themesZh": [
+        "晨跑与晨光",
+        "呼吸与水面",
+        "轻食与木桌",
+        "低刺激渐变与轻 BGM"
+      ],
+      "themesEn": [
+        "morning run and light",
+        "breath and water",
+        "light food and wood table",
+        "low-stimulation gradients and light BGM"
+      ],
+      "pipelineIds": [
+        "P9",
+        "P4",
+        "P18",
+        "P22",
+        "P1",
+        "P16",
+        "P19",
+        "P3",
+        "P12",
+        "P23",
+        "P21",
+        "P6",
+        "P14"
+      ],
+      "sceneIds": [
+        "S75",
+        "S76",
+        "S77",
+        "S78",
+        "S79",
+        "S80",
+        "S81",
+        "S82"
+      ]
+    },
+    {
+      "id": "M11",
+      "slug": "work-career-clean-grid",
+      "domain": "work-career",
+      "nameZh": "职场与专业教育 · 网格 / 数据纹理 / 办公光线 / 课程片头",
+      "nameEn": "Work & professional education: grids, data textures, office light and course openers",
+      "urlZh": "/ai-assets/use-cases/work-career-clean-grid/",
+      "urlEn": "/en/ai-assets/use-cases/work-career-clean-grid/",
+      "themesZh": [
+        "极简网格",
+        "数据纹理",
+        "办公窗光",
+        "课程片头与低干扰背景"
+      ],
+      "themesEn": [
+        "minimal grids",
+        "data textures",
+        "office window light",
+        "course openers and low-distraction beds"
+      ],
+      "pipelineIds": [
+        "P4",
+        "P2",
+        "P11",
+        "P9",
+        "P15",
+        "P12",
+        "P18",
+        "P16",
+        "P3"
+      ],
+      "sceneIds": [
+        "S83",
+        "S84",
+        "S85",
+        "S86",
+        "S87",
+        "S88",
+        "S89",
+        "S90"
+      ]
+    },
+    {
+      "id": "M12",
+      "slug": "commerce-growth-product-bg",
+      "domain": "commerce-growth",
+      "nameZh": "电商增长与跨境 · 产品抽象背景 / 节庆光效 / 倒计时转场 / 多语底图",
+      "nameEn": "E-commerce growth & cross-border: product abstract backgrounds, festive light, countdown transitions and multilingual plates",
+      "urlZh": "/ai-assets/use-cases/commerce-growth-product-bg/",
+      "urlEn": "/en/ai-assets/use-cases/commerce-growth-product-bg/",
+      "themesZh": [
+        "产品抽象台面",
+        "节庆暖金光效",
+        "倒计时与转场",
+        "多语字幕安全底图"
+      ],
+      "themesEn": [
+        "abstract product surfaces",
+        "warm festive light",
+        "countdowns and transitions",
+        "safe multilingual caption plates"
+      ],
+      "pipelineIds": [
+        "P3",
+        "P17",
+        "P19",
+        "P4",
+        "P16",
+        "P12",
+        "P2",
+        "P23",
+        "P13",
+        "P9"
+      ],
+      "sceneIds": [
+        "S91",
+        "S92",
+        "S93",
+        "S94",
+        "S95",
+        "S96",
+        "S97",
+        "S98"
       ]
     }
   ]

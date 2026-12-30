@@ -1,0 +1,677 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-29",
+  "counts": {
+    "domains": 20,
+    "subfamilies": 104,
+    "motifs": 528,
+    "packs": 104
+  },
+  "domains": [
+    {
+      "id": "V01",
+      "slug": "sky-weather",
+      "titleZh": "天空、天象与天气",
+      "titleEn": "Sky, celestial & weather",
+      "count": 36,
+      "shard": "shards/v01.json"
+    },
+    {
+      "id": "V02",
+      "slug": "mountains-landforms",
+      "titleZh": "山岳与陆地形貌",
+      "titleEn": "Mountains & landforms",
+      "count": 30,
+      "shard": "shards/v02.json"
+    },
+    {
+      "id": "V03",
+      "slug": "water-ocean",
+      "titleZh": "海洋、水体与水文",
+      "titleEn": "Ocean, water & hydrology",
+      "count": 30,
+      "shard": "shards/v03.json"
+    },
+    {
+      "id": "V04",
+      "slug": "plants-forests",
+      "titleZh": "植物、森林与花卉",
+      "titleEn": "Plants, forests & flowers",
+      "count": 32,
+      "shard": "shards/v04.json"
+    },
+    {
+      "id": "V05",
+      "slug": "animals-wildlife",
+      "titleZh": "动物与野生生态",
+      "titleEn": "Animals & wildlife",
+      "count": 64,
+      "shard": "shards/v05.json"
+    },
+    {
+      "id": "V06",
+      "slug": "macro-micro",
+      "titleZh": "微距与微观",
+      "titleEn": "Macro & micro",
+      "count": 22,
+      "shard": "shards/v06.json"
+    },
+    {
+      "id": "V07",
+      "slug": "seasons-light",
+      "titleZh": "季节、光影与自然氛围",
+      "titleEn": "Seasons, light & nature moods",
+      "count": 22,
+      "shard": "shards/v07.json"
+    },
+    {
+      "id": "V08",
+      "slug": "cities-settlements",
+      "titleZh": "城市与聚落",
+      "titleEn": "Cities & settlements",
+      "count": 28,
+      "shard": "shards/v08.json"
+    },
+    {
+      "id": "V09",
+      "slug": "architecture-interiors",
+      "titleZh": "建筑与室内空间",
+      "titleEn": "Architecture & interiors",
+      "count": 28,
+      "shard": "shards/v09.json"
+    },
+    {
+      "id": "V10",
+      "slug": "transport-infrastructure",
+      "titleZh": "交通、桥路与基础设施",
+      "titleEn": "Transport & infrastructure",
+      "count": 24,
+      "shard": "shards/v10.json"
+    },
+    {
+      "id": "V11",
+      "slug": "agriculture-countryside",
+      "titleZh": "农业、乡村与田野",
+      "titleEn": "Agriculture & countryside",
+      "count": 20,
+      "shard": "shards/v11.json"
+    },
+    {
+      "id": "V12",
+      "slug": "industry-making",
+      "titleZh": "工业、能源与制造",
+      "titleEn": "Industry, energy & making",
+      "count": 20,
+      "shard": "shards/v12.json"
+    },
+    {
+      "id": "V13",
+      "slug": "tech-future",
+      "titleZh": "科技、网络与未来",
+      "titleEn": "Tech, networks & future",
+      "count": 20,
+      "shard": "shards/v13.json"
+    },
+    {
+      "id": "V14",
+      "slug": "space-cosmos",
+      "titleZh": "太空、星球与宇宙",
+      "titleEn": "Space, planets & cosmos",
+      "count": 24,
+      "shard": "shards/v14.json"
+    },
+    {
+      "id": "V15",
+      "slug": "food-table",
+      "titleZh": "食物、饮品与餐桌",
+      "titleEn": "Food, drinks & table",
+      "count": 22,
+      "shard": "shards/v15.json"
+    },
+    {
+      "id": "V16",
+      "slug": "materials-textures",
+      "titleZh": "器物、材质与纹理",
+      "titleEn": "Objects, materials & textures",
+      "count": 24,
+      "shard": "shards/v16.json"
+    },
+    {
+      "id": "V17",
+      "slug": "abstract-fx",
+      "titleZh": "抽象背景、特效与转场",
+      "titleEn": "Abstract, FX & transitions",
+      "count": 24,
+      "shard": "shards/v17.json"
+    },
+    {
+      "id": "V18",
+      "slug": "everyday-culture",
+      "titleZh": "人文生活、节庆与文化意象",
+      "titleEn": "Everyday life, festivals & culture",
+      "count": 24,
+      "shard": "shards/v18.json"
+    },
+    {
+      "id": "V19",
+      "slug": "sports-venues",
+      "titleZh": "运动、场地与活力",
+      "titleEn": "Sports, venues & energy",
+      "count": 18,
+      "shard": "shards/v19.json"
+    },
+    {
+      "id": "V20",
+      "slug": "heritage-history",
+      "titleZh": "历史遗迹与遗产意象",
+      "titleEn": "Heritage & historical imagery",
+      "count": 16,
+      "shard": "shards/v20.json"
+    }
+  ],
+  "facets": {
+    "moods": [
+      {
+        "id": "MO01",
+        "zh": "宁静",
+        "en": "Serene",
+        "slug": "serene"
+      },
+      {
+        "id": "MO02",
+        "zh": "治愈",
+        "en": "Healing",
+        "slug": "healing"
+      },
+      {
+        "id": "MO03",
+        "zh": "温暖",
+        "en": "Warm",
+        "slug": "warm"
+      },
+      {
+        "id": "MO04",
+        "zh": "浪漫",
+        "en": "Romantic",
+        "slug": "romantic"
+      },
+      {
+        "id": "MO05",
+        "zh": "清新",
+        "en": "Fresh",
+        "slug": "fresh"
+      },
+      {
+        "id": "MO06",
+        "zh": "活力",
+        "en": "Energetic",
+        "slug": "energetic"
+      },
+      {
+        "id": "MO07",
+        "zh": "壮阔",
+        "en": "Epic",
+        "slug": "epic"
+      },
+      {
+        "id": "MO08",
+        "zh": "神秘",
+        "en": "Mysterious",
+        "slug": "mysterious"
+      },
+      {
+        "id": "MO09",
+        "zh": "冷峻",
+        "en": "Stark",
+        "slug": "stark"
+      },
+      {
+        "id": "MO10",
+        "zh": "怀旧",
+        "en": "Nostalgic",
+        "slug": "nostalgic"
+      },
+      {
+        "id": "MO11",
+        "zh": "庄重",
+        "en": "Solemn",
+        "slug": "solemn"
+      },
+      {
+        "id": "MO12",
+        "zh": "未来感",
+        "en": "Futuristic",
+        "slug": "futuristic"
+      }
+    ],
+    "palettes": [
+      {
+        "id": "PA01",
+        "zh": "暖金",
+        "en": "Warm Gold",
+        "slug": "warm-gold"
+      },
+      {
+        "id": "PA02",
+        "zh": "橙粉",
+        "en": "Peach",
+        "slug": "peach"
+      },
+      {
+        "id": "PA03",
+        "zh": "冷蓝",
+        "en": "Cool Blue",
+        "slug": "cool-blue"
+      },
+      {
+        "id": "PA04",
+        "zh": "青绿",
+        "en": "Teal Green",
+        "slug": "teal-green"
+      },
+      {
+        "id": "PA05",
+        "zh": "莫兰迪低饱和",
+        "en": "Muted Morandi",
+        "slug": "muted-morandi"
+      },
+      {
+        "id": "PA06",
+        "zh": "黑白灰",
+        "en": "Monochrome",
+        "slug": "monochrome"
+      },
+      {
+        "id": "PA07",
+        "zh": "霓虹高对比",
+        "en": "Neon Contrast",
+        "slug": "neon-contrast"
+      },
+      {
+        "id": "PA08",
+        "zh": "大地棕",
+        "en": "Earth Tones",
+        "slug": "earth-tones"
+      },
+      {
+        "id": "PA09",
+        "zh": "马卡龙",
+        "en": "Pastel",
+        "slug": "pastel"
+      },
+      {
+        "id": "PA10",
+        "zh": "紫霞",
+        "en": "Violet Dusk",
+        "slug": "violet-dusk"
+      },
+      {
+        "id": "PA11",
+        "zh": "极简白",
+        "en": "Minimal White",
+        "slug": "minimal-white"
+      },
+      {
+        "id": "PA12",
+        "zh": "自然真实色",
+        "en": "Natural Color",
+        "slug": "natural-color"
+      }
+    ],
+    "times": [
+      {
+        "id": "T01",
+        "zh": "黎明前",
+        "en": "Pre-dawn"
+      },
+      {
+        "id": "T02",
+        "zh": "日出",
+        "en": "Sunrise"
+      },
+      {
+        "id": "T03",
+        "zh": "清晨",
+        "en": "Early Morning"
+      },
+      {
+        "id": "T04",
+        "zh": "上午",
+        "en": "Morning"
+      },
+      {
+        "id": "T05",
+        "zh": "正午",
+        "en": "Midday"
+      },
+      {
+        "id": "T06",
+        "zh": "午后",
+        "en": "Afternoon"
+      },
+      {
+        "id": "T07",
+        "zh": "黄金时刻",
+        "en": "Golden Hour"
+      },
+      {
+        "id": "T08",
+        "zh": "日落",
+        "en": "Sunset"
+      },
+      {
+        "id": "T09",
+        "zh": "蓝调时刻",
+        "en": "Blue Hour"
+      },
+      {
+        "id": "T10",
+        "zh": "夜晚",
+        "en": "Night"
+      },
+      {
+        "id": "T11",
+        "zh": "深夜/星空",
+        "en": "Starry Night"
+      }
+    ],
+    "weather": [
+      {
+        "id": "W01",
+        "zh": "晴",
+        "en": "Clear"
+      },
+      {
+        "id": "W02",
+        "zh": "薄云",
+        "en": "Thin Cloud"
+      },
+      {
+        "id": "W03",
+        "zh": "多云",
+        "en": "Cloudy"
+      },
+      {
+        "id": "W04",
+        "zh": "阴",
+        "en": "Overcast"
+      },
+      {
+        "id": "W05",
+        "zh": "雾",
+        "en": "Fog"
+      },
+      {
+        "id": "W06",
+        "zh": "小雨",
+        "en": "Light Rain"
+      },
+      {
+        "id": "W07",
+        "zh": "大雨/暴雨",
+        "en": "Heavy Rain"
+      },
+      {
+        "id": "W08",
+        "zh": "雷雨",
+        "en": "Thunderstorm"
+      },
+      {
+        "id": "W09",
+        "zh": "雪",
+        "en": "Snow"
+      },
+      {
+        "id": "W10",
+        "zh": "暴风雪",
+        "en": "Blizzard"
+      },
+      {
+        "id": "W11",
+        "zh": "风",
+        "en": "Wind"
+      },
+      {
+        "id": "W12",
+        "zh": "雨后",
+        "en": "After Rain"
+      },
+      {
+        "id": "W13",
+        "zh": "彩虹",
+        "en": "Rainbow"
+      },
+      {
+        "id": "W14",
+        "zh": "霜/露",
+        "en": "Frost & Dew"
+      },
+      {
+        "id": "W15",
+        "zh": "极光",
+        "en": "Aurora"
+      },
+      {
+        "id": "W16",
+        "zh": "室内/无天气",
+        "en": "Indoor / Neutral"
+      }
+    ],
+    "seasons": [
+      {
+        "id": "SE01",
+        "zh": "春",
+        "en": "Spring"
+      },
+      {
+        "id": "SE02",
+        "zh": "夏",
+        "en": "Summer"
+      },
+      {
+        "id": "SE03",
+        "zh": "秋",
+        "en": "Autumn"
+      },
+      {
+        "id": "SE04",
+        "zh": "冬",
+        "en": "Winter"
+      },
+      {
+        "id": "SE05",
+        "zh": "无季节",
+        "en": "Seasonless"
+      },
+      {
+        "id": "SE06",
+        "zh": "季节过渡",
+        "en": "Seasonal Transition"
+      }
+    ],
+    "lights": [
+      {
+        "id": "L01",
+        "zh": "顺光",
+        "en": "Front Light"
+      },
+      {
+        "id": "L02",
+        "zh": "侧光",
+        "en": "Side Light"
+      },
+      {
+        "id": "L03",
+        "zh": "逆光",
+        "en": "Backlight"
+      },
+      {
+        "id": "L04",
+        "zh": "顶光",
+        "en": "Top Light"
+      },
+      {
+        "id": "L05",
+        "zh": "黄金光",
+        "en": "Golden Light"
+      },
+      {
+        "id": "L06",
+        "zh": "蓝调光",
+        "en": "Blue Hour"
+      },
+      {
+        "id": "L07",
+        "zh": "月光",
+        "en": "Moonlight"
+      },
+      {
+        "id": "L08",
+        "zh": "霓虹/城市光",
+        "en": "Neon / City Light"
+      },
+      {
+        "id": "L09",
+        "zh": "室内柔光",
+        "en": "Soft Interior Light"
+      },
+      {
+        "id": "L10",
+        "zh": "自发光/荧光线",
+        "en": "Glow / Luminescence"
+      }
+    ],
+    "shots": [
+      {
+        "id": "SH01",
+        "zh": "大远景/航拍",
+        "en": "Wide / Aerial"
+      },
+      {
+        "id": "SH02",
+        "zh": "全景",
+        "en": "Wide Shot"
+      },
+      {
+        "id": "SH03",
+        "zh": "中景",
+        "en": "Medium Shot"
+      },
+      {
+        "id": "SH04",
+        "zh": "近景/特写",
+        "en": "Close-up"
+      },
+      {
+        "id": "SH05",
+        "zh": "微距",
+        "en": "Macro"
+      },
+      {
+        "id": "SH06",
+        "zh": "低机位/贴地",
+        "en": "Low Angle"
+      },
+      {
+        "id": "SH07",
+        "zh": "仰视",
+        "en": "Looking Up"
+      },
+      {
+        "id": "SH08",
+        "zh": "俯拍/垂直俯视",
+        "en": "Top-down"
+      }
+    ],
+    "cameras": [
+      {
+        "id": "CM01",
+        "zh": "固定机位",
+        "en": "Static"
+      },
+      {
+        "id": "CM02",
+        "zh": "缓推",
+        "en": "Slow Push-in"
+      },
+      {
+        "id": "CM03",
+        "zh": "缓拉",
+        "en": "Slow Pull-out"
+      },
+      {
+        "id": "CM04",
+        "zh": "横移",
+        "en": "Lateral Pan"
+      },
+      {
+        "id": "CM05",
+        "zh": "纵摇",
+        "en": "Tilt"
+      },
+      {
+        "id": "CM06",
+        "zh": "环绕",
+        "en": "Orbit"
+      },
+      {
+        "id": "CM07",
+        "zh": "航拍前进",
+        "en": "Aerial Forward"
+      },
+      {
+        "id": "CM08",
+        "zh": "漂浮/微移",
+        "en": "Floating Drift"
+      },
+      {
+        "id": "CM09",
+        "zh": "延时",
+        "en": "Time-lapse"
+      },
+      {
+        "id": "CM10",
+        "zh": "慢动作",
+        "en": "Slow Motion"
+      }
+    ],
+    "functions": [
+      {
+        "id": "UF01",
+        "zh": "建立镜头",
+        "en": "Establishing",
+        "slug": "establishing"
+      },
+      {
+        "id": "UF02",
+        "zh": "B-roll 空镜",
+        "en": "B-roll",
+        "slug": "b-roll"
+      },
+      {
+        "id": "UF03",
+        "zh": "背景底",
+        "en": "Background Plate",
+        "slug": "background-plate"
+      },
+      {
+        "id": "UF04",
+        "zh": "调性叠加层",
+        "en": "Mood Overlay",
+        "slug": "mood-overlay"
+      },
+      {
+        "id": "UF05",
+        "zh": "转场/纹理",
+        "en": "Transition / Texture",
+        "slug": "transition-texture"
+      },
+      {
+        "id": "UF06",
+        "zh": "静物/特写",
+        "en": "Insert",
+        "slug": "insert"
+      }
+    ]
+  }
+}
