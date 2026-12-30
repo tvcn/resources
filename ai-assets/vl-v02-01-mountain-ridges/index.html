@@ -72,7 +72,7 @@
 </header>
 <section class="v5-section">
   <div class="v5-note"><b>包署名（复制即用）：</b><code data-credit-text>“山岳与山脊 · 山岳与陆地形貌” by TVCN（https://res.tvcn.org/ai-assets/vl-v02-01-mountain-ridges/），CC BY 4.0（https://creativecommons.org/licenses/by/4.0/），AI 生成，已修改（如适用）。</code> <button type="button" class="v5-btn v5-btn-sm" data-copy-credit data-credit-target="[data-credit-text]" data-lang="zh">复制署名</button></div>
-  <p class="v5-small v5-muted" style="margin-top:10px">来源模型：Qwen-Image 2512（Apache-2.0，TVCN 本地 allowed 零条件桶）；工具：FFmpeg 9.0.1 2.5D 缓慢推拉/平移；源关键帧 1280×720（竖版 720×1280 原生），母镜输出 1920×1080（竖版 1080×1920），24fps、6–8 秒、H.264、无音轨；并非视频扩散生成。包内含 manifest.json、README.md（中英）、LICENSE、checksums.sha256、items/*.json、videos/ 母带与整包 ZIP；封面缩略图仅作站内预览，不在包内、不提供下载。另提供独立的源关键帧 ZIP（7 张 1280×720 横版 + 0 张原生 720×1280 竖版，共 7 张 PNG，11.3 MB）：它是原始关键帧，可作为图生视频首帧，不在视频 ZIP 内、也不是海报或封面缩略图。</p>
+  <p class="v5-small v5-muted" style="margin-top:10px">模型 Qwen-Image 2512（Apache-2.0，TVCN 本地登记 allowed 零条件桶）+ FFmpeg 9.0.1 2.5D；母镜 1920×1080（竖版 1080×1920）· 24fps · 6–8s · H.264 · 无音轨；源关键帧 1280×720（竖版 720×1280）。视频 ZIP 仅含 MP4 与元数据；源关键帧另放独立 ZIP（7 张横版 + 0 张竖版，共 7 张 PNG），封面缩略图仅作站内预览，不在任一 ZIP 内。</p>
 </section>
 <section class="v5-section" id="how-made">
   <div class="v5-section-head"><div><p class="v5-eyebrow">制作过程</p><h2>这 7 条母镜是怎么生成的：从「山岳与山脊」到可复用视频与源关键帧</h2><p>提示词、seed、workflow、QC 结论与源关键帧全部公开；你可以直接下载成片，也可以用原始源关键帧作为图生视频首帧继续生成。</p></div></div>
@@ -85,14 +85,13 @@
     </ol></div>
     <div class="v5-card">
       <p class="v5-eyebrow">用源关键帧继续做视频</p>
-      <p style="margin:0 0 10px;line-height:1.7;font-size:14px">源关键帧是生成这条母镜时真正使用的原始图像，不是海报缩放图：把它作为首帧导入支持图生视频的本地或在线工具，配合你改写或原样的 prompt 控制运动、时长与镜头，就能继续做自己的视频。原始分辨率 1280×720（竖版 720×1280）；如工具要求 1080p，请先高质量放大。</p>
+      <p style="margin:0 0 10px;line-height:1.7;font-size:14px">源关键帧是生成母镜时实际使用的原始图像（1280×720，竖版 720×1280），不是海报缩放图；可导入支持图生视频的工具作为首帧，配合自己的 prompt 控制运动、时长与镜头。工具要求 1080p 时，请先高质量放大。</p>
       <div class="v5-filter-bar"><a class="v5-btn v5-btn-primary" href="https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-stills--vl-v02-01-mountain-ridges-stills.zip" download>下载源关键帧 ZIP（7 张 PNG）</a><a class="v5-btn" href="../../ai-assets/how-it-works/">看完整制作过程与复用指南 →</a><a class="v5-btn" href="https://ai.tvcn.org/pipelines/">去 AI 管线页学着做 →</a></div>
-      <p class="v5-small v5-muted" style="margin:10px 0 0">用源关键帧生成新视频属于改编：公开发布时请署名 TVCN、附许可链接并注明已修改（CC BY 4.0），同时遵守你所用图生视频工具/模型的条款。</p>
     </div>
   </div>
 </section>
 <section class="v5-section" id="clips">
-  <div class="v5-section-head"><div><p class="v5-eyebrow">包内母镜</p><h2>7 条 1080p 母镜：点击播放（不自动加载视频）</h2><p>每条都附中英署名、母镜下载、源关键帧 PNG 下载、5 色色板与可复现 prompt/seed；站内缩略封面仅用于预览，不提供图片下载。外部播放器默认不加载视频，只有点击播放或进入母镜页才请求文件。</p></div></div>
+  <div class="v5-section-head"><div><p class="v5-eyebrow">包内母镜</p><h2>7 条 1080p 母镜：点击播放（不自动加载视频）</h2><p>每条附中英署名、母镜与源关键帧下载、5 色色板、可复现 prompt/seed；封面缩略图仅作预览，不提供下载。视频默认不加载，点击播放才请求文件。</p></div></div>
   <div class="v5-grid v5-grid-2"><article class="v5-card vl-clip-card" id="V02-01-01" data-clip-id="V02-01-01" style="padding:0;overflow:hidden">
       <video class="vl-video" controls playsinline preload="none" poster="https://res.tvcn.org/ai-assets/previews/vl-v02-01-mountain-ridges/V02-01-01-thumb.webp" width="1920" height="1080" aria-label="雪山主峰：山岳与山脊主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。"><source src="https://github.com/tvcn/ai-video/releases/download/ai-visual-w1-20261229/visual-library--vl-v02-01-mountain-ridges--v02-01-01-snow-covered-mountain-summit--master-1080p.mp4" type="video/mp4"></video>
       <div class="vl-card-body">
@@ -187,7 +186,7 @@
 <section class="v5-section"><div class="v5-grid v5-grid-3"><div class="v5-card"><p class="v5-eyebrow">所属题材域</p><h3 style="margin:6px 0"><a href="../../ai-assets/domain/mountains-landforms/" style="color:inherit;text-decoration:none">山岳与陆地形貌 →</a></h3><p class="v5-small v5-muted" style="margin:0">V02 · 山岳与山脊</p></div>
 <div class="v5-card"><p class="v5-eyebrow">相关情绪与色彩</p><div class="vl-chips"><a class="vl-chip" style="text-decoration:none" href="../../ai-assets/mood/serene/">宁静</a><a class="vl-chip" style="text-decoration:none" href="../../ai-assets/mood/epic/">壮阔</a><a class="vl-chip" style="text-decoration:none" href="../../ai-assets/mood/stark/">冷峻</a><a class="vl-chip" style="text-decoration:none" href="../../ai-assets/mood/mysterious/">神秘</a><a class="vl-chip" style="text-decoration:none" href="../../ai-assets/mood/romantic/">浪漫</a><a class="vl-chip" style="text-decoration:none" href="../../ai-assets/mood/healing/">治愈</a><a class="vl-chip" style="text-decoration:none" href="../../ai-assets/mood/fresh/">清新</a><a class="vl-chip" style="text-decoration:none" href="../../ai-assets/palette/cool-blue/">冷蓝</a><a class="vl-chip" style="text-decoration:none" href="../../ai-assets/palette/earth-tones/">大地棕</a><a class="vl-chip" style="text-decoration:none" href="../../ai-assets/palette/minimal-white/">极简白</a><a class="vl-chip" style="text-decoration:none" href="../../ai-assets/palette/natural-color/">自然真实色</a><a class="vl-chip" style="text-decoration:none" href="../../ai-assets/palette/peach/">橙粉</a><a class="vl-chip" style="text-decoration:none" href="../../ai-assets/palette/pastel/">马卡龙</a><a class="vl-chip" style="text-decoration:none" href="../../ai-assets/palette/muted-morandi/">莫兰迪低饱和</a></div></div>
 <div class="v5-card"><p class="v5-eyebrow">相邻主题包</p><div class="v5-filter-bar"><a class="v5-btn v5-btn-sm" href="../../ai-assets/vl-v02-02-canyons-cliffs/">VL-V02-02 →</a></div></div></div></section>
-<div class="v5-note" style="margin:18px 0">许可：本包的视频成片与源关键帧均按 CC BY 4.0（署名 4.0 国际）提供，可免费商用、改编与再分发，必须署名 TVCN、附许可链接并注明修改；用源关键帧做图生视频属于改编，请注明已修改并遵守你所用工具的条款。站内封面缩略图仅作预览，不提供下载、不在视频 ZIP 内。素材站原有编译、分类与编辑说明仍按 CC BY-SA 4.0 提供。AI 生成披露：关键帧由 Qwen-Image 2512 生成，动效为 FFmpeg 2.5D 程序化推拉/平移；不含可识别真人、品牌、商标或受版权保护角色。</div>
+<div class="v5-note" style="margin:18px 0">许可：视频成片与源关键帧为 CC BY 4.0（可免费商用、改编与再分发；须署名 TVCN、附许可链接并注明修改）。用源关键帧做图生视频属于改编，须注明已修改并遵守所用工具条款。封面缩略图仅作预览，不在任一包内。素材站原有编译与编辑说明为 CC BY-SA 4.0。AI 生成披露：关键帧由 Qwen-Image 2512 生成，动效为 FFmpeg 2.5D；不含可识别真人、品牌、商标或受版权保护角色。</div>
 </div>
 </main>
 <footer class="static-footer v5-footer">
@@ -217,6 +216,7 @@
       <li><a href="https://tvcn.org/search/">全站搜索</a></li>
       <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
       <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
+      <li><a href="https://tvcn.org/legal/">许可、隐私与免责声明</a></li>
       <li><a href="https://github.com/tvcn/free-video-resources/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
     </ul></div>
   </div>
@@ -230,7 +230,7 @@
     <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
   </div>
   <div class="v5-footer-note">
-    <span>内容与目录 CC BY-SA 4.0（五个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>内容与目录 CC BY-SA 4.0（五个开源内容仓）· AI 原创素材 CC BY 4.0 · 网站代码 MIT · 直播与短剧仅导航至官方来源 · <a href="https://tvcn.org/legal/">许可、隐私与免责声明</a></span>
     <span>更新 2026-12-30 · TVCN V5</span>
   </div>
 </footer>
