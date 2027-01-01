@@ -87,7 +87,7 @@
   <div style="margin-top:16px"><p class="v5-eyebrow">原生竖版 9:16 · 1080×1920 · 6s</p><div class="vl-vertical-wrap"><video controls playsinline preload="none" poster="https://res.tvcn.org/ai-assets/previews/vl-v04-01-forests-groves/V04-01-02-thumb.webp" width="1080" height="1920" style="width:100%;aspect-ratio:9/16;border-radius:12px;background:#000;display:block" aria-label="竹林摇曳 竖版"><source src="https://github.com/tvcn/ai-video/releases/download/ai-visual-w2-20261229/visual-library--vl-v04-01-forests-groves--v04-01-02-swaying-bamboo-grove--vertical-1080x1920.mp4" type="video/mp4"></video></div></div>
 </section>
 <section class="v5-section" id="how-made">
-  <div class="v5-section-head"><div><p class="v5-eyebrow">制作过程 · 它怎么生成</p><h2>从源关键帧到成片</h2><p>下图是生成时实际使用的原始关键帧（1280×720 PNG，未放大）；上方成片是它以 FFmpeg 2.5D 缓慢运动后的结果。</p></div></div>
+  <div class="v5-section-head"><div><p class="v5-eyebrow">制作过程 · 它怎么生成</p><h2>一张静帧，怎样变成 6 秒镜头</h2><p>下图是生成时实际使用的原始关键帧（1280×720 PNG，未放大）；上方成片是它以 FFmpeg 2.5D 缓慢运动后的结果。</p></div></div>
   <div class="vl-process">
     <figure class="v5-card">
       <img src="https://github.com/tvcn/ai-video/releases/download/ai-visual-w2-20261229/visual-stills--vl-v04-01-forests-groves--keyframes--V04-01-02-keyframe-1280x720.png" alt="竹林摇曳 原始源关键帧 1280×720" width="1280" height="720" loading="lazy">
@@ -99,7 +99,7 @@
         <li><b>母题与提示词</b>：<code>V04-01-02</code>「竹林摇曳」位于 20 题材域的「植物、森林与花卉 → 森林与树群」；记录正向/负向 prompt、seed、prompt 版本 <code>vl-prompt-v1</code> 与 workflow <code>qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1</code>（完整 prompt 见下方“正向 prompt”）。</li>
         <li><b>关键帧生成</b>：本地 ComfyUI 载入 <code>qwen-image-2512-t2i-1280x720.json</code>（Qwen-Image 2512，Apache-2.0，TVCN allowed 零条件白名单，4-step Lightning），seed <code>264595</code>，输出 1280×720 无损 PNG。原生竖版另用竖版 prompt（seed + 500000 = 764595）生成 720×1280 PNG。</li>
         <li><b>视觉 QC</b>：解码与黑场技术检查 + 图像指标 + AI 多模态接触表复核 + 独立脚本复检，结论 pass；画面不含可识别人物、文字、商标或品牌。</li>
-        <li><b>2.5D 动效与编码</b>：FFmpeg 9.0.1 对关键帧执行 <code>push</code> 缓慢运动（非循环），Lanczos 上采样编码为 1920×1080 · 24fps · 6s · H.264 High · yuv420p · 无音轨。原生竖版由竖版关键帧输出 1080×1920 · 6s。这是静帧 2.5D 微动，不是视频扩散生成。</li>
+        <li><b>2.5D 动效与编码</b>：FFmpeg 9.0.1 对关键帧执行 <code>push</code> 缓慢运动（非循环），Lanczos 上采样编码为 1920×1080 · 24fps · 6s · H.264 High · yuv420p · 无音轨。原生竖版由竖版关键帧输出 1080×1920 · 6s。成片为 6 秒 2.5D 微动（非扩散视频）。</li>
       </ol>
       <div class="v5-filter-bar" style="margin-top:12px"><a class="v5-btn v5-btn-sm" href="../../../ai-assets/how-it-works/">看完整制作过程与复用指南 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="../../../ai-assets/vl-v04-01-forests-groves/#how-made">看本包制作过程 →</a><a class="v5-btn v5-btn-sm v5-btn-ghost" href="https://ai.tvcn.org/pipelines/">去 AI 管线页学着做 →</a></div>
     </div>
@@ -111,7 +111,7 @@
   <p class="v5-small v5-muted" style="margin-top:8px">许可 CC BY 4.0：可免费商用、改编与再分发；须署名 TVCN、附来源与许可链接并注明是否修改。用源关键帧做图生视频属于改编，亦须遵守所用工具条款。素材站原有编译与编辑说明为 CC BY-SA 4.0。</p>
 </section>
 <section class="v5-section">
-  <div class="v5-section-head"><div><p class="v5-eyebrow">母镜规格与来源</p><h2>可复现元数据</h2></div></div>
+  <div class="v5-section-head"><div><p class="v5-eyebrow">母镜规格与来源</p><h2>参数与出处</h2></div></div>
   <div class="vl-meta">
     <div><b>母镜 ID / 主题包</b>V04-01-02 · <a href="../../../ai-assets/vl-v04-01-forests-groves/#V04-01-02">VL-V04-01</a></div>
     <div><b>题材域 / 二级主题</b><a href="../../../ai-assets/domain/plants-forests/">植物、森林与花卉</a> · 森林与树群</div>
@@ -120,13 +120,13 @@
     <div><b>workflow / prompt 版本</b>qwen-image-2512-t2i-1280x720+ffmpeg-2.5d-v1 · vl-prompt-v1</div>
     <div><b>seed / 生成日期</b>264595 · 2026-12-29</div>
     <div><b>循环 / 画幅</b>noLoop · 16:9 / 9:16</div>
-    <div><b>QC 结论</b>pass · standard · 评分: subject 4, motion 4, clean 5, composition 4, utility 4 · 方法：规则技审 + AI 视觉清单复核 + 独立脚本复核（未验证维度见验收报告）</div>
+    <div><b>QC 结论</b>pass · standard · 评分: subject 4, motion 4, clean 5, composition 4, utility 4 · 方法：规则技审 + AI 视觉清单复核 + 独立脚本复核</div>
   </div>
   <div class="vl-palrow" style="margin-top:12px"><i class="vl-dot" style="background:#2F422D" title="#2F422D"></i><i class="vl-dot" style="background:#1D2B1E" title="#1D2B1E"></i><i class="vl-dot" style="background:#455C3C" title="#455C3C"></i><i class="vl-dot" style="background:#6C8851" title="#6C8851"></i><i class="vl-dot" style="background:#AFC18C" title="#AFC18C"></i><span class="v5-small v5-muted">主导 5 色色板：#2F422D · #1D2B1E · #455C3C · #6C8851 · #AFC18C</span></div>
   <div class="vl-meta" style="margin-top:12px"><div><b>心情</b><a class="v5-tag" style="margin:2px;text-decoration:none" href="../../../ai-assets/mood/healing/">治愈</a><a class="v5-tag" style="margin:2px;text-decoration:none" href="../../../ai-assets/mood/fresh/">清新</a></div><div><b>色彩</b><a class="v5-tag" style="margin:2px;text-decoration:none" href="../../../ai-assets/palette/teal-green/">青绿</a><a class="v5-tag" style="margin:2px;text-decoration:none" href="../../../ai-assets/palette/muted-morandi/">莫兰迪低饱和</a></div><div><b>时段</b><span class="v5-tag" style="margin:2px">T03</span><span class="v5-tag" style="margin:2px">T06</span></div><div><b>天气</b><span class="v5-tag" style="margin:2px">W01</span></div><div><b>季节</b><span class="v5-tag" style="margin:2px">SE01</span></div><div><b>光线</b><span class="v5-tag" style="margin:2px">L02</span></div><div><b>景别</b><span class="v5-tag" style="margin:2px">SH03</span><span class="v5-tag" style="margin:2px">SH05</span></div><div><b>运镜</b><span class="v5-tag" style="margin:2px">CM02</span><span class="v5-tag" style="margin:2px">CM03</span></div><div><b>功能</b><span class="v5-tag" style="margin:2px">UF02</span><span class="v5-tag" style="margin:2px">UF06</span></div><div><b>用途</b><a class="v5-tag" style="margin:2px;text-decoration:none" href="../../../ai-assets/use-cases/personal-vlog-travel/">M01 个人 Vlog / 旅行 / 纪念空镜</a><a class="v5-tag" style="margin:2px;text-decoration:none" href="../../../ai-assets/use-cases/family-kids-background/">M02 亲子故事 / 绘本 / 教育背景</a><a class="v5-tag" style="margin:2px;text-decoration:none" href="../../../ai-assets/use-cases/music-drama-mood/">M05 音乐 MV / 短剧情绪镜头</a><a class="v5-tag" style="margin:2px;text-decoration:none" href="../../../ai-assets/use-cases/event-space-atmosphere/">M06 活动 / 婚礼 / 空间 / 文旅氛围</a><a class="v5-tag" style="margin:2px;text-decoration:none" href="../../../ai-assets/use-cases/public-good-community/">M09 公益 / 公共机构 / 安全宣传空镜与背景</a><a class="v5-tag" style="margin:2px;text-decoration:none" href="../../../ai-assets/use-cases/health-lifestyle-light/">M10 健康运动与生活方式 · 晨光 / 呼吸 / 轻食 / 低刺激背景</a></div></div>
   <details style="margin-top:12px" open><summary style="cursor:pointer;font-weight:700">正向 prompt（可复现）</summary><div class="vl-prompt">High-end editorial stock photograph of swaying bamboo grove, dense natural forest, layered trunks and canopy, atmospheric depth, wide shot, botanical editorial photography, natural detail, soft bokeh, fresh organic colors. soft natural directional daylight. Crisp subject detail, realistic textures, balanced composition with subtle negative space for titles, natural color grading, 16:9 widescreen, no people, no text, no letters, no watermark, no logo, no brand, no signboard.</div></details>
   <details style="margin-top:10px"><summary style="cursor:pointer;font-weight:700">负向 prompt</summary><div class="vl-prompt">people, person, human, face, hands, fingers, child, crowd, readable text, letters, words, numbers, typography, caption, subtitle, watermark, logo, brand name, signboard, readable signage, trademark, copyrighted character, UI, chart, border, frame, violence, blood, gore, war, flag, political symbol, religious symbol, deformed, extra limbs, extra fingers, fused objects, duplicate subject, blurry, low resolution, oversaturated, cartoon, illustration, painting, plastic texture</div></details>
-  <p class="v5-small v5-muted" style="margin-top:10px">制作方式：Qwen-Image 2512 关键帧 + FFmpeg 2.5D 推拉/平移，不是视频扩散；动物、昆虫、食物、手工艺等为静帧微动，不声称真实动态。源关键帧 1280×720 无损 PNG，成片 Lanczos 放大至 1920×1080。素材按 CC BY 4.0 提供并标注 AI 生成；图生视频新内容属你的改编，需遵守所用工具条款。本页不构成法律担保。</p>
+  <p class="v5-small v5-muted" style="margin-top:10px">关键帧由 Qwen-Image 2512 生成，成片由 FFmpeg 2.5D 推拉/平移得到，不是实拍动态；源关键帧为 1280×720 无损 PNG，成片 Lanczos 放大至 1920×1080。素材按 CC BY 4.0 提供并标注 AI 生成；图生视频新内容属你的改编，需遵守所用工具条款。</p>
 </section>
 <section class="v5-section">
   <div class="v5-grid v5-grid-2">
@@ -135,7 +135,7 @@
   </div>
 </section>
 <section class="v5-section">
-  <div class="v5-section-head"><div><p class="v5-eyebrow">相关母镜</p><h2>同包与同题材域的其他母镜</h2></div></div>
+  <div class="v5-section-head"><div><p class="v5-eyebrow">相关母镜</p><h2>同主题的其他镜头</h2></div></div>
   <div class="v5-grid v5-grid-3"><article class="v5-card vl-card" data-clip-id="V04-01-01" >
     <a class="vl-thumb" href="../../../ai-assets/clip/V04-01-01/"><img src="https://res.tvcn.org/ai-assets/previews/vl-v04-01-forests-groves/V04-01-01-thumb.webp" alt="松林晨雾：森林与树群主题的 AI 生成通用视觉素材，适合作为空镜、背景或调性镜头；画面无人物、无文字、无品牌。" width="480" height="270" loading="lazy"></a>
     <div class="vl-card-body"><div class="v5-res-meta"><span class="v5-tag">V04-01-01</span><a class="v5-tag v5-tag-yellow vl-taglink" href="../../../ai-assets/mood/healing/">治愈</a><a class="v5-tag v5-tag-yellow vl-taglink" href="../../../ai-assets/mood/fresh/">清新</a><span class="v5-tag">8s · 1080p</span></div>
