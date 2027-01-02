@@ -28,7 +28,7 @@
 <meta name="twitter:image" content="https://res.tvcn.org/assets/og-cover-res.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"TVCN 素材","url":"https://res.tvcn.org/","inLanguage":"zh-CN"}</script>
 <link rel="stylesheet" href="./assets/tokens.css?v=ecf8f52a">
-<link rel="stylesheet" href="./assets/v5.css?v=da3a574a">
+<link rel="stylesheet" href="./assets/v5.css?v=215b3e3f">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0E0F1C':'#F7F9F4');}catch(e){}})();</script>
 
 </head>
@@ -47,7 +47,7 @@
     </a>
     <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-main"/></svg></span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-watch"/></svg></span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-learn"/></svg></span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-ai"/></svg></span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-his"/></svg></span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/" aria-current="page"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-res"/></svg></span>素材</a></nav>
     <div class="v5-actions">
-      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-search"/></svg></span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/?site=res" aria-label="搜索全站"><span aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-search"/></svg></span><span class="v5-pill-label">搜索</span></a>
       <a class="v5-pill-btn lang-btn" href="https://res.tvcn.org/en/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
       <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true"><svg class="v5-ico ic-moon" aria-hidden="true"><use href="#v5-i-moon"/></svg><svg class="v5-ico ic-sun" aria-hidden="true"><use href="#v5-i-main"/></svg></span><span class="v5-pill-label">明暗</span></button>
     </div>
@@ -81,6 +81,10 @@
 
 <section class="v5-section" id="wizard">
   <div class="v5-wizard" data-wizard>
+    <div class="v5-wizard-top">
+      <a class="v5-btn v5-btn-primary v5-btn-sm" href="sources/" data-wizard-all>先看全部 141 条来源 →</a>
+      <span class="v5-small v5-muted">141 条逐条标注许可；不想筛就直接看全表，想按步骤缩小范围就从下面第 1 步开始。</span>
+    </div>
     <div class="v5-wizard-steps" data-steps>
       <span class="v5-wizard-step is-current" data-step-label="1">1 大类</span>
       <span class="v5-wizard-step" data-step-label="2">2 用途</span>
@@ -278,9 +282,12 @@
 (function(){
   var dataEl=document.getElementById('res-data'); if(!dataEl)return;
   var D=JSON.parse(dataEl.textContent); var root=document.querySelector('[data-wizard]'); if(!root)return;
+  var WKEY='tvcn.res.wizard.'+(document.documentElement.lang==='en'?'en':'zh');
   var panel=root.querySelector('[data-wizard-panel]'); var steps=root.querySelectorAll('[data-step-label]');
   var back=root.querySelector('[data-wizard-back]'); var reset=root.querySelector('[data-wizard-reset]');
   var state={step:1,cat:'',use:'',level:'',format:''};
+  try{var saved=JSON.parse(localStorage.getItem(WKEY)||'{}');if(saved&&typeof saved==='object'){state.step=Math.max(1,Math.min(5,Number(saved.step)||1));state.cat=String(saved.cat||'');state.use=String(saved.use||'');state.level=String(saved.level||'');state.format=String(saved.format||'');}}catch(e){}
+  function saveWizard(){try{localStorage.setItem(WKEY,JSON.stringify(state));}catch(e){}}
   var uses=[
     {id:'video',name:'做视频 / 短片',hint:'空镜、配乐、音效、模板都看看'},
     {id:'social',name:'社媒与自媒体',hint:'图片、短视频配乐、轻量素材'},
@@ -306,14 +313,14 @@
   var useMap={video:['video','music','sfx','template'],social:['video','image','music'],teaching:['video','image','font','template'],brand:['image','font','video','music'],game:['sfx','image','template','video'],any:null};
   var fmtMatch={MP4:['MP4'],JPG:['JPG','PNG'],MP3:['MP3','WAV'],TTF:['TTF','WOFF2'],CUBE:['CUBE','BLEND','SVG','ZIP','AEP','MOGRT']};
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-  function setStep(n){state.step=Math.max(1,Math.min(5,n));render();}
+  function setStep(n){state.step=Math.max(1,Math.min(5,n));saveWizard();render();var mob=window.matchMedia&&window.matchMedia('(max-width:760px)').matches;if(mob&&panel&&panel.scrollIntoView){setTimeout(function(){panel.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'nearest'});},0);}}
   function chip(label,active,fn){var b=document.createElement('button');b.type='button';b.className='v5-wizard-opt'+(active?' is-selected':'');b.textContent=label;b.addEventListener('click',fn);return b;}
   function render(){
     steps.forEach(function(s){var n=Number(s.getAttribute('data-step-label'));s.classList.toggle('is-current',n===state.step);s.classList.toggle('is-done',n<state.step);});
     panel.innerHTML='';
     if(state.step===1){
       var q=document.createElement('p');q.className='v5-wizard-q';q.textContent='第 1 步：你想找哪一类素材？';panel.appendChild(q);
-      var box=document.createElement('div');box.className='v5-wizard-opts';
+      var box=document.createElement('div');box.className='v5-wizard-opts v5-wizard-cats';
       D.categories.forEach(function(c){box.appendChild(chip(c.name+'（'+c.count+'）',state.cat===c.id,function(){state.cat=c.id;setStep(2);}));});
       panel.appendChild(box);
       var tip=document.createElement('p');tip.className='v5-note';tip.textContent='小提示：每一类都标注了许可等级，A 级免署名、B 级需署名、C 级需读条件、D 级仅非商用。';panel.appendChild(tip);
@@ -363,7 +370,7 @@
     }
   }
   back.addEventListener('click',function(){setStep(state.step-1);});
-  reset.addEventListener('click',function(){state={step:1,cat:'',use:'',level:'',format:''};render();});
+  reset.addEventListener('click',function(){state={step:1,cat:'',use:'',level:'',format:''};try{localStorage.removeItem(WKEY);}catch(e){}render();});
   render();
 })();
 </script>

@@ -28,7 +28,7 @@
 <meta name="twitter:image" content="https://res.tvcn.org/assets/og-cover-res.jpg">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"TVCN Resources","url":"https://res.tvcn.org/en/","inLanguage":"en"}</script>
 <link rel="stylesheet" href="../assets/tokens.css?v=ecf8f52a">
-<link rel="stylesheet" href="../assets/v5.css?v=da3a574a">
+<link rel="stylesheet" href="../assets/v5.css?v=215b3e3f">
 <script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0E0F1C':'#F7F9F4');}catch(e){}})();</script>
 
 </head>
@@ -47,7 +47,7 @@
     </a>
     <nav class="v5-nav" aria-label="Site navigation"><a class="v5-nav-link" href="https://tvcn.org/en/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-main"/></svg></span>Home</a><a class="v5-nav-link" href="https://watch.tvcn.org/en/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-watch"/></svg></span>Watch</a><a class="v5-nav-link" href="https://learn.tvcn.org/en/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-learn"/></svg></span>Learn</a><a class="v5-nav-link" href="https://ai.tvcn.org/en/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-ai"/></svg></span>AI Video</a><a class="v5-nav-link" href="https://his.tvcn.org/en/"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-his"/></svg></span>History</a><a class="v5-nav-link" href="https://res.tvcn.org/en/" aria-current="page"><span class="v5-nav-ico" aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-res"/></svg></span>Resources</a></nav>
     <div class="v5-actions">
-      <a class="v5-pill-btn search-btn" href="https://tvcn.org/en/search/" aria-label="Search"><span aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-search"/></svg></span><span class="v5-pill-label">Search</span></a>
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/en/search/?site=res" aria-label="Search"><span aria-hidden="true"><svg class="v5-ico" aria-hidden="true"><use href="#v5-i-search"/></svg></span><span class="v5-pill-label">Search</span></a>
       <a class="v5-pill-btn lang-btn" href="https://res.tvcn.org/" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中</a>
       <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme"><span class="v5-theme-icon" aria-hidden="true"><svg class="v5-ico ic-moon" aria-hidden="true"><use href="#v5-i-moon"/></svg><svg class="v5-ico ic-sun" aria-hidden="true"><use href="#v5-i-main"/></svg></span><span class="v5-pill-label">Theme</span></button>
     </div>
@@ -81,6 +81,10 @@
 
 <section class="v5-section" id="wizard">
   <div class="v5-wizard" data-wizard>
+    <div class="v5-wizard-top">
+      <a class="v5-btn v5-btn-primary v5-btn-sm" href="sources/" data-wizard-all>Browse all 141 sources →</a>
+      <span class="v5-small v5-muted">141 entries with licences on each page. Skip the steps for the full table, or narrow it down from step 1.</span>
+    </div>
     <div class="v5-wizard-steps" data-steps>
       <span class="v5-wizard-step is-current" data-step-label="1">1 Category</span>
       <span class="v5-wizard-step" data-step-label="2">2 Use</span>
@@ -278,9 +282,12 @@
 (function(){
   var dataEl=document.getElementById('res-data'); if(!dataEl)return;
   var D=JSON.parse(dataEl.textContent); var root=document.querySelector('[data-wizard]'); if(!root)return;
+  var WKEY='tvcn.res.wizard.'+(document.documentElement.lang==='en'?'en':'zh');
   var panel=root.querySelector('[data-wizard-panel]'); var steps=root.querySelectorAll('[data-step-label]');
   var back=root.querySelector('[data-wizard-back]'); var reset=root.querySelector('[data-wizard-reset]');
   var state={step:1,cat:'',use:'',level:'',format:''};
+  try{var saved=JSON.parse(localStorage.getItem(WKEY)||'{}');if(saved&&typeof saved==='object'){state.step=Math.max(1,Math.min(5,Number(saved.step)||1));state.cat=String(saved.cat||'');state.use=String(saved.use||'');state.level=String(saved.level||'');state.format=String(saved.format||'');}}catch(e){}
+  function saveWizard(){try{localStorage.setItem(WKEY,JSON.stringify(state));}catch(e){}}
   var uses=[
     {id:'video',name:'Video & short film',hint:'B-roll, music, SFX and templates'},
     {id:'social',name:'Social media & creator content',hint:'Images, short-video music and lightweight assets'},
@@ -295,14 +302,14 @@
   var fmtMatch={MP4:['MP4'],JPG:['JPG','PNG'],MP3:['MP3','WAV'],TTF:['TTF','WOFF2'],CUBE:['CUBE','BLEND','SVG','ZIP','AEP','MOGRT']};
   var levelShort={A:'No attribution required',B:'Attribution required',C:'Conditional commercial use',D:'Non-commercial only'};
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-  function setStep(n){state.step=Math.max(1,Math.min(5,n));render();}
+  function setStep(n){state.step=Math.max(1,Math.min(5,n));saveWizard();render();var mob=window.matchMedia&&window.matchMedia('(max-width:760px)').matches;if(mob&&panel&&panel.scrollIntoView){setTimeout(function(){panel.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'nearest'});},0);}}
   function chip(label,active,fn){var b=document.createElement('button');b.type='button';b.className='v5-wizard-opt'+(active?' is-selected':'');b.textContent=label;b.addEventListener('click',fn);return b;}
   function render(){
     steps.forEach(function(s){var n=Number(s.getAttribute('data-step-label'));s.classList.toggle('is-current',n===state.step);s.classList.toggle('is-done',n<state.step);});
     panel.innerHTML='';
     if(state.step===1){
       var q=document.createElement('p');q.className='v5-wizard-q';q.textContent='Step 1: What kind of asset are you looking for?';panel.appendChild(q);
-      var box=document.createElement('div');box.className='v5-wizard-opts';
+      var box=document.createElement('div');box.className='v5-wizard-opts v5-wizard-cats';
       D.categories.forEach(function(c){box.appendChild(chip(c.name+' ('+c.count+')',state.cat===c.id,function(){state.cat=c.id;setStep(2);}));});
       panel.appendChild(box);
       var tip=document.createElement('p');tip.className='v5-note';tip.textContent='Tip: every source is labeled with a license level — A needs no attribution, B requires credit, C has conditions, D is non-commercial only.';panel.appendChild(tip);
@@ -352,7 +359,7 @@
     }
   }
   back.addEventListener('click',function(){setStep(state.step-1);});
-  reset.addEventListener('click',function(){state={step:1,cat:'',use:'',level:'',format:''};render();});
+  reset.addEventListener('click',function(){state={step:1,cat:'',use:'',level:'',format:''};try{localStorage.removeItem(WKEY);}catch(e){}render();});
   render();
 })();
 </script>
